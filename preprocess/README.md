@@ -14,6 +14,7 @@ Full write-up: `reports/preprocessing_report.md`.
  "annotation_confidence": "explicit", "qc": {"flags": [], "targets_reliable": true, ...}}
 ```
 
+- Released manifests: `data/processed/fsc_aaft_full.jsonl` (30,043 recordings) and `fsc_aaft_pilot.jsonl` (100).
 - `audio_path` is relative to `data/raw/fluent_speech_commands_dataset/`; all times are in seconds.
 - `attention_targets`: adjacent target words (gap ≤ 0.1 s) are merged. Empty list = no target
   (slot is `none`, or no word expresses it) — skip the attention loss for that slot.
