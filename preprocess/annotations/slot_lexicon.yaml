@@ -1,0 +1,53 @@
+# Rules for mapping words in a phrase to the slot they express.
+# Lookup is conditioned on the recording's gold label, so a cue word only
+# counts for the value the phrase is labeled with.
+#
+# Criteria (same as annotations/prompts/slot_matching_v2.yaml)
+#  1. Minimum set: mark only words that carry the information distinguishing the
+#     label from other values of the same slot.
+#  2. Substitution test: a word belongs to a slot if replacing it would change the label.
+#  3. Deletion test: a word belongs to a slot if deleting it leaves the label unclear;
+#     not if another word already carries it.
+#  4. General verbs (turn, make, put, go, switch + on/off) are not marked; the particle
+#     or adjective carrying the meaning is. Verbs with their own meaning are marked.
+#  5. Modifiers of an object word are not marked: in a run of adjacent object words
+#     only the head (last) is marked ("audio volume" -> volume). Generic words that do
+#     not contribute to the slot value are never marked ("settings", "levels", "different").
+#  6. A word may express several slots ("resume" = activate + music).
+#  7. Implicit object cues are used only if no explicit object word exists.
+#  8. Pronouns and function words are never marked; a slot labeled "none" is empty.
+# Phrases without a lexical cue are in overrides.yaml; manual review decisions
+# (annotations/manual_slot_review/slot_review_decisions.csv) are applied last.
+
+action:
+  activate: ["on", play, resume, start]
+  deactivate: ["off", pause, stop]
+  increase: [up, increase, louder, hotter, more, max]
+  decrease: [down, decrease, lower, reduce, quieter, cooler, softer, less, mute]
+  bring: [bring, fetch, get]
+  change language: [change, switch, set, language, languages, allow, use]
+
+object:
+  explicit:
+    lights: [lights]
+    lamp: [lamp]
+    heat: [heat, heating, temperature]
+    volume: [volume, sound, audio]
+    music: [music]
+    newspaper: [newspaper]
+    juice: [juice]
+    socks: [socks]
+    shoes: [shoes]
+    Chinese: [chinese]
+    Korean: [korean]
+    English: [english]
+    German: [german]
+  implicit:
+    heat: [hotter, cooler]
+    volume: [louder, quieter, softer, loud, quiet]
+    music: [play, resume, pause, stop]
+
+location:
+  bedroom: [bedroom]
+  kitchen: [kitchen]
+  washroom: [washroom, bathroom]

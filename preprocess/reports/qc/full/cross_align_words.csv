@@ -1,0 +1,1315 @@
+utt_id,phrase,word_idx,word,slots,mfa_start,mfa_end,mms_start,mms_end,d_start,d_end
+11581600-454b-11e9-aa52-bf2189a03a60,bedroom heat up,0,bedroom,location,0.38,0.76,0.384,0.749,0.004,-0.011
+11581600-454b-11e9-aa52-bf2189a03a60,bedroom heat up,1,heat,object,0.76,1.05,0.829,1.072,0.069,0.022
+11581600-454b-11e9-aa52-bf2189a03a60,bedroom heat up,2,up,action,1.09,1.47,1.173,1.335,0.083,-0.135
+a576ef60-4531-11e9-b1e4-e5985dca719e,too loud,0,too,action,0.76,0.95,0.765,0.926,0.005,-0.024
+a576ef60-4531-11e9-b1e4-e5985dca719e,too loud,1,loud,action+object,0.95,1.28,0.966,1.268,0.016,-0.012
+9d206640-452a-11e9-a843-8db76f4b5e29,ok now switch the main language to chinese,0,ok,,0.32,0.65,0.363,0.504,0.043,-0.146
+9d206640-452a-11e9-a843-8db76f4b5e29,ok now switch the main language to chinese,1,now,,0.65,0.81,0.685,0.826,0.035,0.016
+9d206640-452a-11e9-a843-8db76f4b5e29,ok now switch the main language to chinese,2,switch,action,0.81,1.14,0.866,1.088,0.056,-0.052
+9d206640-452a-11e9-a843-8db76f4b5e29,ok now switch the main language to chinese,3,the,,1.14,1.23,1.148,1.229,0.008,-0.001
+9d206640-452a-11e9-a843-8db76f4b5e29,ok now switch the main language to chinese,4,main,,1.23,1.52,1.289,1.511,0.059,-0.009
+9d206640-452a-11e9-a843-8db76f4b5e29,ok now switch the main language to chinese,5,language,action,1.52,1.92,1.551,1.914,0.031,-0.006
+9d206640-452a-11e9-a843-8db76f4b5e29,ok now switch the main language to chinese,6,to,,1.92,2.0,1.934,1.995,0.014,-0.005
+9d206640-452a-11e9-a843-8db76f4b5e29,ok now switch the main language to chinese,7,chinese,object,2.0,2.64,2.055,2.599,0.055,-0.041
+e5476640-4551-11e9-aa52-bf2189a03a60,turn down the temperature in the bedroom,0,turn,action,0.63,0.84,0.643,0.823,0.013,-0.017
+e5476640-4551-11e9-aa52-bf2189a03a60,turn down the temperature in the bedroom,1,down,action,0.84,1.02,0.883,1.024,0.043,0.004
+e5476640-4551-11e9-aa52-bf2189a03a60,turn down the temperature in the bedroom,2,the,,1.02,1.11,1.044,1.104,0.024,-0.006
+e5476640-4551-11e9-aa52-bf2189a03a60,turn down the temperature in the bedroom,3,temperature,object,1.11,1.62,1.165,1.646,0.055,0.026
+e5476640-4551-11e9-aa52-bf2189a03a60,turn down the temperature in the bedroom,4,in,,1.62,1.76,1.687,1.747,0.067,-0.013
+e5476640-4551-11e9-aa52-bf2189a03a60,turn down the temperature in the bedroom,5,the,,1.76,1.84,1.767,1.847,0.007,0.007
+e5476640-4551-11e9-aa52-bf2189a03a60,turn down the temperature in the bedroom,6,bedroom,location,1.84,2.37,1.867,2.269,0.027,-0.101
+41d6b890-44d3-11e9-a8b6-e96f2628bf65,decrease the heating in the bathroom,0,decrease,action,0.19,0.66,0.202,0.685,0.012,0.025
+41d6b890-44d3-11e9-a8b6-e96f2628bf65,decrease the heating in the bathroom,1,the,,0.66,0.79,0.726,0.806,0.066,0.016
+41d6b890-44d3-11e9-a8b6-e96f2628bf65,decrease the heating in the bathroom,2,heating,object,0.79,1.16,0.847,1.149,0.057,-0.011
+41d6b890-44d3-11e9-a8b6-e96f2628bf65,decrease the heating in the bathroom,3,in,,1.16,1.24,1.189,1.23,0.029,-0.01
+41d6b890-44d3-11e9-a8b6-e96f2628bf65,decrease the heating in the bathroom,4,the,,1.24,1.31,1.25,1.33,0.01,0.02
+41d6b890-44d3-11e9-a8b6-e96f2628bf65,decrease the heating in the bathroom,5,bathroom,location,1.31,2.02,1.351,1.955,0.041,-0.065
+0798d8c0-44ce-11e9-a8b6-e96f2628bf65,increase the sound volume,0,increase,action,0.42,0.78,0.444,0.787,0.024,0.007
+0798d8c0-44ce-11e9-a8b6-e96f2628bf65,increase the sound volume,1,the,,0.78,0.86,0.807,0.888,0.027,0.028
+0798d8c0-44ce-11e9-a8b6-e96f2628bf65,increase the sound volume,2,sound,object,0.86,1.22,0.929,1.211,0.069,-0.009
+0798d8c0-44ce-11e9-a8b6-e96f2628bf65,increase the sound volume,3,volume,object,1.22,1.63,1.252,1.635,0.032,0.005
+3b338420-4521-11e9-a843-8db76f4b5e29,turn the temperature in the bedroom down,0,turn,action,1.18,1.32,1.186,1.306,0.006,-0.014
+3b338420-4521-11e9-a843-8db76f4b5e29,turn the temperature in the bedroom down,1,the,,1.32,1.41,1.346,1.407,0.026,-0.003
+3b338420-4521-11e9-a843-8db76f4b5e29,turn the temperature in the bedroom down,2,temperature,object,1.41,1.87,1.447,1.889,0.037,0.019
+3b338420-4521-11e9-a843-8db76f4b5e29,turn the temperature in the bedroom down,3,in,,1.87,1.95,1.909,1.949,0.039,-0.001
+3b338420-4521-11e9-a843-8db76f4b5e29,turn the temperature in the bedroom down,4,the,,1.95,2.03,1.99,2.07,0.04,0.04
+3b338420-4521-11e9-a843-8db76f4b5e29,turn the temperature in the bedroom down,5,bedroom,location,2.03,2.4,2.07,2.331,0.04,-0.069
+3b338420-4521-11e9-a843-8db76f4b5e29,turn the temperature in the bedroom down,6,down,action,2.4,2.74,2.432,2.653,0.032,-0.087
+69e82a50-4594-11e9-9600-8f19ade2128c,turn the bedroom lights on,0,turn,action,0.39,0.6,0.404,0.586,0.014,-0.014
+69e82a50-4594-11e9-9600-8f19ade2128c,turn the bedroom lights on,1,the,,0.6,0.67,0.606,0.687,0.006,0.017
+69e82a50-4594-11e9-9600-8f19ade2128c,turn the bedroom lights on,2,bedroom,location,0.67,1.15,0.748,1.132,0.078,-0.018
+69e82a50-4594-11e9-9600-8f19ade2128c,turn the bedroom lights on,3,lights,object,1.15,1.43,1.192,1.435,0.042,0.005
+69e82a50-4594-11e9-9600-8f19ade2128c,turn the bedroom lights on,4,on,action,1.43,1.8,1.516,1.677,0.086,-0.123
+975698f0-4517-11e9-9035-7943ec3b842a,change language,0,change,action,0.13,0.41,0.121,0.443,-0.009,0.033
+975698f0-4517-11e9-9035-7943ec3b842a,change language,1,language,action,0.41,1.22,0.484,1.148,0.074,-0.072
+25cd9530-4549-11e9-aa52-bf2189a03a60,turn volume up,0,turn,action,0.61,0.86,0.625,0.847,0.015,-0.013
+25cd9530-4549-11e9-aa52-bf2189a03a60,turn volume up,1,volume,object,0.86,1.25,0.887,1.27,0.027,0.02
+25cd9530-4549-11e9-aa52-bf2189a03a60,turn volume up,2,up,action,1.25,1.63,1.351,1.492,0.101,-0.138
+fe999b90-45ce-11e9-9992-dfba019cb646,bathroom heat down,0,bathroom,location,0.42,0.82,0.424,0.808,0.004,-0.012
+fe999b90-45ce-11e9-9992-dfba019cb646,bathroom heat down,1,heat,object,0.82,1.18,0.889,1.091,0.069,-0.089
+fe999b90-45ce-11e9-9992-dfba019cb646,bathroom heat down,2,down,action,1.18,1.61,1.213,1.496,0.033,-0.114
+4024add0-45ba-11e9-8ec0-7bf21d1cfe30,get me the newspaper,0,get,action,0.51,0.68,0.523,0.664,0.013,-0.016
+4024add0-45ba-11e9-8ec0-7bf21d1cfe30,get me the newspaper,1,me,,0.68,0.78,0.704,0.745,0.024,-0.035
+4024add0-45ba-11e9-8ec0-7bf21d1cfe30,get me the newspaper,2,the,,0.78,0.88,0.805,0.886,0.025,0.006
+4024add0-45ba-11e9-8ec0-7bf21d1cfe30,get me the newspaper,3,newspaper,object,0.88,1.68,0.906,1.489,0.026,-0.191
+43b47990-45e1-11e9-81ce-69b74fd7e64e,switch the lights on,0,switch,action,0.28,0.75,0.403,0.704,0.123,-0.046
+43b47990-45e1-11e9-81ce-69b74fd7e64e,switch the lights on,1,the,,0.75,0.83,0.765,0.845,0.015,0.015
+43b47990-45e1-11e9-81ce-69b74fd7e64e,switch the lights on,2,lights,object,0.83,1.17,0.886,1.167,0.056,-0.003
+43b47990-45e1-11e9-81ce-69b74fd7e64e,switch the lights on,3,on,action,1.17,1.46,1.248,1.369,0.078,-0.091
+92b97e70-4549-11e9-aa52-bf2189a03a60,bring juice,0,bring,action,0.42,0.69,0.442,0.663,0.022,-0.027
+92b97e70-4549-11e9-aa52-bf2189a03a60,bring juice,1,juice,object,0.69,1.25,0.723,1.165,0.033,-0.085
+20ad9da0-4550-11e9-aa52-bf2189a03a60,pause music,0,pause,action,0.41,0.75,0.383,0.725,-0.027,-0.025
+20ad9da0-4550-11e9-aa52-bf2189a03a60,pause music,1,music,object,0.75,1.4,0.806,1.249,0.056,-0.151
+f907c380-44d1-11e9-a8b6-e96f2628bf65,turn on the lights in the bedroom,0,turn,action,0.47,0.69,0.502,0.683,0.032,-0.007
+f907c380-44d1-11e9-a8b6-e96f2628bf65,turn on the lights in the bedroom,1,on,action,0.69,0.81,0.723,0.803,0.033,-0.007
+f907c380-44d1-11e9-a8b6-e96f2628bf65,turn on the lights in the bedroom,2,the,,0.81,0.91,0.823,0.883,0.013,-0.027
+f907c380-44d1-11e9-a8b6-e96f2628bf65,turn on the lights in the bedroom,3,lights,object,0.91,1.23,0.964,1.225,0.054,-0.005
+f907c380-44d1-11e9-a8b6-e96f2628bf65,turn on the lights in the bedroom,4,in,,1.23,1.3,1.245,1.305,0.015,0.005
+f907c380-44d1-11e9-a8b6-e96f2628bf65,turn on the lights in the bedroom,5,the,,1.3,1.4,1.325,1.405,0.025,0.005
+f907c380-44d1-11e9-a8b6-e96f2628bf65,turn on the lights in the bedroom,6,bedroom,location,1.4,2.07,1.446,1.907,0.046,-0.163
+3ccfb4c0-446d-11e9-beaa-1f3e1eab7bff,too quiet,0,too,action,0.47,0.68,0.486,0.669,0.016,-0.011
+3ccfb4c0-446d-11e9-beaa-1f3e1eab7bff,too quiet,1,quiet,action+object,0.68,1.18,0.73,1.135,0.05,-0.045
+bc43ddd0-4508-11e9-9539-7f047cfe24d1,play the music,0,play,action,0.4,0.57,0.385,0.588,-0.015,0.018
+bc43ddd0-4508-11e9-9539-7f047cfe24d1,play the music,1,the,,0.57,0.69,0.628,0.689,0.058,-0.001
+bc43ddd0-4508-11e9-9539-7f047cfe24d1,play the music,2,music,object,0.69,1.13,0.75,1.115,0.06,-0.015
+07c3a370-4438-11e9-beaa-1f3e1eab7bff,kitchen heat down,0,kitchen,location,0.13,0.45,0.142,0.426,0.012,-0.024
+07c3a370-4438-11e9-beaa-1f3e1eab7bff,kitchen heat down,1,heat,object,0.45,0.67,0.486,0.649,0.036,-0.021
+07c3a370-4438-11e9-beaa-1f3e1eab7bff,kitchen heat down,2,down,action,0.67,1.03,0.709,0.953,0.039,-0.077
+e8bc09d0-4631-11e9-bc65-55b32b211b66,far too quiet,0,far,,0.47,0.72,0.505,0.686,0.035,-0.034
+e8bc09d0-4631-11e9-bc65-55b32b211b66,far too quiet,1,too,action,0.72,0.85,0.727,0.848,0.007,-0.002
+e8bc09d0-4631-11e9-bc65-55b32b211b66,far too quiet,2,quiet,action+object,0.85,1.31,0.888,1.252,0.038,-0.058
+12035be0-4524-11e9-a843-8db76f4b5e29,decrease the heating in the washroom,0,decrease,action,0.51,0.87,0.523,0.885,0.013,0.015
+12035be0-4524-11e9-a843-8db76f4b5e29,decrease the heating in the washroom,1,the,,0.87,0.98,0.925,1.006,0.055,0.026
+12035be0-4524-11e9-a843-8db76f4b5e29,decrease the heating in the washroom,2,heating,object,0.98,1.31,1.026,1.308,0.046,-0.002
+12035be0-4524-11e9-a843-8db76f4b5e29,decrease the heating in the washroom,3,in,,1.31,1.4,1.328,1.388,0.018,-0.012
+12035be0-4524-11e9-a843-8db76f4b5e29,decrease the heating in the washroom,4,the,,1.4,1.47,1.408,1.489,0.008,0.019
+12035be0-4524-11e9-a843-8db76f4b5e29,decrease the heating in the washroom,5,washroom,location,1.47,2.05,1.509,1.992,0.039,-0.058
+ee56db80-45ce-11e9-9992-dfba019cb646,turn down the bathroom temperature,0,turn,action,0.55,0.74,0.563,0.724,0.013,-0.016
+ee56db80-45ce-11e9-9992-dfba019cb646,turn down the bathroom temperature,1,down,action,0.74,0.94,0.785,0.925,0.045,-0.015
+ee56db80-45ce-11e9-9992-dfba019cb646,turn down the bathroom temperature,2,the,,0.94,1.02,0.946,1.026,0.006,0.006
+ee56db80-45ce-11e9-9992-dfba019cb646,turn down the bathroom temperature,3,bathroom,location,1.02,1.44,1.046,1.428,0.026,-0.012
+ee56db80-45ce-11e9-9992-dfba019cb646,turn down the bathroom temperature,4,temperature,object,1.44,2.04,1.469,1.952,0.029,-0.088
+69953670-45e3-11e9-81ce-69b74fd7e64e,lights on in the kitchen,0,lights,object,0.43,0.76,0.464,0.746,0.034,-0.014
+69953670-45e3-11e9-81ce-69b74fd7e64e,lights on in the kitchen,1,on,action,0.76,0.95,0.807,0.928,0.047,-0.022
+69953670-45e3-11e9-81ce-69b74fd7e64e,lights on in the kitchen,2,in,,0.95,1.06,0.988,1.049,0.038,-0.011
+69953670-45e3-11e9-81ce-69b74fd7e64e,lights on in the kitchen,3,the,,1.06,1.13,1.069,1.15,0.009,0.02
+69953670-45e3-11e9-81ce-69b74fd7e64e,lights on in the kitchen,4,kitchen,location,1.13,1.77,1.19,1.593,0.06,-0.177
+2d2ce5b0-4553-11e9-aa52-bf2189a03a60,ok now switch the main language to english,0,ok,,0.36,0.68,0.403,0.524,0.043,-0.156
+2d2ce5b0-4553-11e9-aa52-bf2189a03a60,ok now switch the main language to english,1,now,,0.68,0.81,0.705,0.826,0.025,0.016
+2d2ce5b0-4553-11e9-aa52-bf2189a03a60,ok now switch the main language to english,2,switch,action,0.81,1.15,0.886,1.108,0.076,-0.042
+2d2ce5b0-4553-11e9-aa52-bf2189a03a60,ok now switch the main language to english,3,the,,1.15,1.23,1.168,1.249,0.018,0.019
+2d2ce5b0-4553-11e9-aa52-bf2189a03a60,ok now switch the main language to english,4,main,,1.23,1.48,1.289,1.45,0.059,-0.03
+2d2ce5b0-4553-11e9-aa52-bf2189a03a60,ok now switch the main language to english,5,language,action,1.48,1.92,1.511,1.893,0.031,-0.027
+2d2ce5b0-4553-11e9-aa52-bf2189a03a60,ok now switch the main language to english,6,to,,1.92,2.09,1.954,2.014,0.034,-0.076
+2d2ce5b0-4553-11e9-aa52-bf2189a03a60,ok now switch the main language to english,7,english,object,2.09,2.79,2.135,2.578,0.045,-0.212
+4eba8170-451b-11e9-9035-7943ec3b842a,bring me some juice,0,bring,action,0.52,0.72,0.522,0.703,0.002,-0.017
+4eba8170-451b-11e9-9035-7943ec3b842a,bring me some juice,1,me,,0.72,0.85,0.723,0.783,0.003,-0.067
+4eba8170-451b-11e9-9035-7943ec3b842a,bring me some juice,2,some,,0.85,1.13,0.884,1.084,0.034,-0.046
+4eba8170-451b-11e9-9035-7943ec3b842a,bring me some juice,3,juice,object,1.13,1.62,1.165,1.506,0.035,-0.114
+cd3737e0-45c6-11e9-8ec0-7bf21d1cfe30,get me my socks,0,get,action,0.41,0.6,0.424,0.586,0.014,-0.014
+cd3737e0-45c6-11e9-8ec0-7bf21d1cfe30,get me my socks,1,me,,0.6,0.71,0.626,0.666,0.026,-0.044
+cd3737e0-45c6-11e9-8ec0-7bf21d1cfe30,get me my socks,2,my,,0.71,0.87,0.767,0.888,0.057,0.018
+cd3737e0-45c6-11e9-8ec0-7bf21d1cfe30,get me my socks,3,socks,object,0.87,1.58,0.969,1.454,0.099,-0.126
+fd20ed40-4529-11e9-a843-8db76f4b5e29,decrease the heating in the kitchen,0,decrease,action,0.23,0.69,0.241,0.683,0.011,-0.007
+fd20ed40-4529-11e9-a843-8db76f4b5e29,decrease the heating in the kitchen,1,the,,0.69,0.8,0.723,0.803,0.033,0.003
+fd20ed40-4529-11e9-a843-8db76f4b5e29,decrease the heating in the kitchen,2,heating,object,0.8,1.2,0.883,1.205,0.083,0.005
+fd20ed40-4529-11e9-a843-8db76f4b5e29,decrease the heating in the kitchen,3,in,,1.2,1.3,1.225,1.285,0.025,-0.015
+fd20ed40-4529-11e9-a843-8db76f4b5e29,decrease the heating in the kitchen,4,the,,1.3,1.38,1.305,1.385,0.005,0.005
+fd20ed40-4529-11e9-a843-8db76f4b5e29,decrease the heating in the kitchen,5,kitchen,location,1.38,1.88,1.446,1.767,0.066,-0.113
+7000f570-45bc-11e9-8ec0-7bf21d1cfe30,turn up the heat,0,turn,action,0.95,1.14,0.925,1.127,-0.025,-0.013
+7000f570-45bc-11e9-8ec0-7bf21d1cfe30,turn up the heat,1,up,action,1.14,1.4,1.227,1.328,0.087,-0.072
+7000f570-45bc-11e9-8ec0-7bf21d1cfe30,turn up the heat,2,the,,1.4,1.51,1.408,1.509,0.008,-0.001
+7000f570-45bc-11e9-8ec0-7bf21d1cfe30,turn up the heat,3,heat,object,1.51,1.88,1.569,1.831,0.059,-0.049
+5e055130-4450-11e9-beaa-1f3e1eab7bff,decrease the heating,0,decrease,action,0.4,0.86,0.402,0.863,0.002,0.003
+5e055130-4450-11e9-beaa-1f3e1eab7bff,decrease the heating,1,the,,0.86,0.98,0.904,0.964,0.044,-0.016
+5e055130-4450-11e9-beaa-1f3e1eab7bff,decrease the heating,2,heating,object,0.98,1.34,1.004,1.345,0.024,0.005
+89750d90-446b-11e9-beaa-1f3e1eab7bff,turn the temperature up in the bathroom,0,turn,action,0.39,0.6,0.402,0.582,0.012,-0.018
+89750d90-446b-11e9-beaa-1f3e1eab7bff,turn the temperature up in the bathroom,1,the,,0.6,0.68,0.622,0.703,0.022,0.023
+89750d90-446b-11e9-beaa-1f3e1eab7bff,turn the temperature up in the bathroom,2,temperature,object,0.68,1.17,0.743,1.165,0.063,-0.005
+89750d90-446b-11e9-beaa-1f3e1eab7bff,turn the temperature up in the bathroom,3,up,action,1.17,1.35,1.205,1.325,0.035,-0.025
+89750d90-446b-11e9-beaa-1f3e1eab7bff,turn the temperature up in the bathroom,4,in,,1.35,1.44,1.365,1.426,0.015,-0.014
+89750d90-446b-11e9-beaa-1f3e1eab7bff,turn the temperature up in the bathroom,5,the,,1.44,1.52,1.446,1.526,0.006,0.006
+89750d90-446b-11e9-beaa-1f3e1eab7bff,turn the temperature up in the bathroom,6,bathroom,location,1.52,2.06,1.566,1.988,0.046,-0.072
+d388d0b0-4506-11e9-a1ea-79ca03012c0e,switch on the lights in the kitchen,0,switch,action,0.06,0.37,0.141,0.361,0.081,-0.009
+d388d0b0-4506-11e9-a1ea-79ca03012c0e,switch on the lights in the kitchen,1,on,action,0.37,0.5,0.402,0.482,0.032,-0.018
+d388d0b0-4506-11e9-a1ea-79ca03012c0e,switch on the lights in the kitchen,2,the,,0.5,0.56,0.502,0.562,0.002,0.002
+d388d0b0-4506-11e9-a1ea-79ca03012c0e,switch on the lights in the kitchen,3,lights,object,0.56,0.89,0.622,0.863,0.062,-0.027
+d388d0b0-4506-11e9-a1ea-79ca03012c0e,switch on the lights in the kitchen,4,in,,0.89,0.97,0.904,0.964,0.014,-0.006
+d388d0b0-4506-11e9-a1ea-79ca03012c0e,switch on the lights in the kitchen,5,the,,0.97,1.05,0.964,1.044,-0.006,-0.006
+d388d0b0-4506-11e9-a1ea-79ca03012c0e,switch on the lights in the kitchen,6,kitchen,location,1.05,1.51,1.104,1.426,0.054,-0.084
+e93bd080-45d6-11e9-81ce-69b74fd7e64e,lights on,0,lights,object,0.39,0.69,0.402,0.683,0.012,-0.007
+e93bd080-45d6-11e9-81ce-69b74fd7e64e,lights on,1,on,action,0.69,1.1,0.823,0.984,0.133,-0.116
+f9405670-45d3-11e9-9992-dfba019cb646,louder please,0,louder,action+object,0.38,0.74,0.423,0.725,0.043,-0.015
+f9405670-45d3-11e9-9992-dfba019cb646,louder please,1,please,,0.74,1.27,0.785,1.208,0.045,-0.062
+c1118c40-45e9-11e9-b578-494a5b19ab8b,make it quieter,0,make,,0.25,0.5,0.303,0.505,0.053,0.005
+c1118c40-45e9-11e9-b578-494a5b19ab8b,make it quieter,1,it,,0.5,0.62,0.525,0.606,0.025,-0.014
+c1118c40-45e9-11e9-b578-494a5b19ab8b,make it quieter,2,quieter,action+object,0.62,1.29,0.647,1.192,0.027,-0.098
+5372ec50-450e-11e9-9539-7f047cfe24d1,lights on in the bathroom,0,lights,object,0.49,0.78,0.521,0.762,0.031,-0.018
+5372ec50-450e-11e9-9539-7f047cfe24d1,lights on in the bathroom,1,on,action,0.78,0.96,0.822,0.922,0.042,-0.038
+5372ec50-450e-11e9-9539-7f047cfe24d1,lights on in the bathroom,2,in,,0.96,1.05,0.962,1.022,0.002,-0.028
+5372ec50-450e-11e9-9539-7f047cfe24d1,lights on in the bathroom,3,the,,1.05,1.14,1.062,1.142,0.012,0.002
+5372ec50-450e-11e9-9539-7f047cfe24d1,lights on in the bathroom,4,bathroom,location,1.14,1.8,1.182,1.663,0.042,-0.137
+2f31f730-44d4-11e9-a8b6-e96f2628bf65,change system language,0,change,action,0.45,0.96,0.504,0.887,0.054,-0.073
+2f31f730-44d4-11e9-a8b6-e96f2628bf65,change system language,1,system,,0.96,1.36,0.988,1.351,0.028,-0.009
+2f31f730-44d4-11e9-a8b6-e96f2628bf65,change system language,2,language,action,1.36,1.92,1.412,1.815,0.052,-0.105
+9f2f0ee0-4512-11e9-9539-7f047cfe24d1,i need to practice my chinese switch the language,0,i,,0.93,0.99,0.965,0.985,0.035,-0.005
+9f2f0ee0-4512-11e9-9539-7f047cfe24d1,i need to practice my chinese switch the language,1,need,,0.99,1.16,1.026,1.187,0.036,0.027
+9f2f0ee0-4512-11e9-9539-7f047cfe24d1,i need to practice my chinese switch the language,2,to,,1.16,1.25,1.207,1.247,0.047,-0.003
+9f2f0ee0-4512-11e9-9539-7f047cfe24d1,i need to practice my chinese switch the language,3,practice,,1.25,1.64,1.287,1.649,0.037,0.009
+9f2f0ee0-4512-11e9-9539-7f047cfe24d1,i need to practice my chinese switch the language,4,my,,1.64,1.78,1.689,1.79,0.049,0.01
+9f2f0ee0-4512-11e9-9539-7f047cfe24d1,i need to practice my chinese switch the language,5,chinese,object,1.78,2.19,1.83,2.212,0.05,0.022
+9f2f0ee0-4512-11e9-9539-7f047cfe24d1,i need to practice my chinese switch the language,6,switch,action,2.19,2.46,2.232,2.453,0.042,-0.007
+9f2f0ee0-4512-11e9-9539-7f047cfe24d1,i need to practice my chinese switch the language,7,the,,2.46,2.53,2.474,2.534,0.014,0.004
+9f2f0ee0-4512-11e9-9539-7f047cfe24d1,i need to practice my chinese switch the language,8,language,action,2.53,3.06,2.594,2.976,0.064,-0.084
+17866be0-45ea-11e9-b578-494a5b19ab8b,bedroom lights on,0,bedroom,location,0.23,0.58,0.242,0.585,0.012,0.005
+17866be0-45ea-11e9-b578-494a5b19ab8b,bedroom lights on,1,lights,object,0.58,0.9,0.666,0.868,0.086,-0.032
+17866be0-45ea-11e9-b578-494a5b19ab8b,bedroom lights on,2,on,action,0.9,1.31,0.969,1.191,0.069,-0.119
+43477c40-44f7-11e9-a1ea-79ca03012c0e,lamp off,0,lamp,object,0.37,0.61,0.384,0.586,0.014,-0.024
+43477c40-44f7-11e9-a1ea-79ca03012c0e,lamp off,1,off,action,0.61,0.99,0.686,0.868,0.076,-0.122
+07f80080-4612-11e9-bc65-55b32b211b66,i need to practice my english switch the language,0,i,,0.57,0.67,0.663,0.683,0.093,0.013
+07f80080-4612-11e9-bc65-55b32b211b66,i need to practice my english switch the language,1,need,,0.67,0.9,0.723,0.883,0.053,-0.017
+07f80080-4612-11e9-bc65-55b32b211b66,i need to practice my english switch the language,2,to,,0.9,1.05,0.924,0.984,0.024,-0.066
+07f80080-4612-11e9-bc65-55b32b211b66,i need to practice my english switch the language,3,practice,,1.05,1.48,1.064,1.466,0.014,-0.014
+07f80080-4612-11e9-bc65-55b32b211b66,i need to practice my english switch the language,4,my,,1.48,1.59,1.486,1.606,0.006,0.016
+07f80080-4612-11e9-bc65-55b32b211b66,i need to practice my english switch the language,5,english,object,1.59,1.89,1.626,1.948,0.036,0.058
+07f80080-4612-11e9-bc65-55b32b211b66,i need to practice my english switch the language,6,switch,action,1.89,2.27,2.008,2.229,0.118,-0.041
+07f80080-4612-11e9-bc65-55b32b211b66,i need to practice my english switch the language,7,the,,2.27,2.36,2.229,2.349,-0.041,-0.011
+07f80080-4612-11e9-bc65-55b32b211b66,i need to practice my english switch the language,8,language,action,2.36,2.85,2.409,2.811,0.049,-0.039
+4c8e0250-450c-11e9-9539-7f047cfe24d1,turn on the lamp,0,turn,action,0.36,0.78,0.343,0.545,-0.017,-0.235
+4c8e0250-450c-11e9-9539-7f047cfe24d1,turn on the lamp,1,on,action,0.78,0.87,0.606,0.727,-0.174,-0.143
+4c8e0250-450c-11e9-9539-7f047cfe24d1,turn on the lamp,2,the,,0.87,0.93,0.747,0.848,-0.123,-0.082
+4c8e0250-450c-11e9-9539-7f047cfe24d1,turn on the lamp,3,lamp,object,0.93,1.24,0.888,1.272,-0.042,0.032
+775e64b0-4517-11e9-9035-7943ec3b842a,set my phone's language to korean,0,set,action,0.19,0.4,0.243,0.384,0.053,-0.016
+775e64b0-4517-11e9-9035-7943ec3b842a,set my phone's language to korean,1,my,,0.4,0.5,0.404,0.485,0.004,-0.015
+775e64b0-4517-11e9-9035-7943ec3b842a,set my phone's language to korean,2,phone's,,0.5,0.68,0.525,0.707,0.025,0.027
+775e64b0-4517-11e9-9035-7943ec3b842a,set my phone's language to korean,3,language,action,0.68,0.92,0.707,0.99,0.027,0.07
+775e64b0-4517-11e9-9035-7943ec3b842a,set my phone's language to korean,4,to,,0.92,1.06,0.99,1.031,0.07,-0.029
+775e64b0-4517-11e9-9035-7943ec3b842a,set my phone's language to korean,5,korean,object,1.06,1.47,1.071,1.435,0.011,-0.035
+032a3ae0-4609-11e9-bc65-55b32b211b66,turn off the washroom lights,0,turn,action,0.26,0.44,0.262,0.424,0.002,-0.016
+032a3ae0-4609-11e9-bc65-55b32b211b66,turn off the washroom lights,1,off,action,0.44,0.6,0.464,0.586,0.024,-0.014
+032a3ae0-4609-11e9-bc65-55b32b211b66,turn off the washroom lights,2,the,,0.6,0.67,0.606,0.687,0.006,0.017
+032a3ae0-4609-11e9-bc65-55b32b211b66,turn off the washroom lights,3,washroom,location,0.67,1.08,0.707,1.07,0.037,-0.01
+032a3ae0-4609-11e9-bc65-55b32b211b66,turn off the washroom lights,4,lights,object,1.08,1.5,1.111,1.413,0.031,-0.087
+2dce7ac0-4480-11e9-a9a5-5dbec3b8816a,bedroom lights off,0,bedroom,location,0.41,0.78,0.403,0.725,-0.007,-0.055
+2dce7ac0-4480-11e9-a9a5-5dbec3b8816a,bedroom lights off,1,lights,object,0.78,1.07,0.786,1.068,0.006,-0.002
+2dce7ac0-4480-11e9-a9a5-5dbec3b8816a,bedroom lights off,2,off,action,1.07,1.39,1.128,1.289,0.058,-0.101
+73dca860-4611-11e9-bc65-55b32b211b66,bring shoes,0,bring,action,0.19,0.56,0.284,0.547,0.094,-0.013
+73dca860-4611-11e9-bc65-55b32b211b66,bring shoes,1,shoes,object,0.56,1.11,0.628,0.973,0.068,-0.137
+32637ce0-4528-11e9-a843-8db76f4b5e29,go get me my socks,0,go,action,0.5,0.63,0.484,0.565,-0.016,-0.065
+32637ce0-4528-11e9-a843-8db76f4b5e29,go get me my socks,1,get,action,0.63,0.84,0.686,0.828,0.056,-0.012
+32637ce0-4528-11e9-a843-8db76f4b5e29,go get me my socks,2,me,,0.84,0.94,0.868,0.908,0.028,-0.032
+32637ce0-4528-11e9-a843-8db76f4b5e29,go get me my socks,3,my,,0.94,1.1,0.989,1.11,0.049,0.01
+32637ce0-4528-11e9-a843-8db76f4b5e29,go get me my socks,4,socks,object,1.1,1.63,1.191,1.575,0.091,-0.055
+95530920-4509-11e9-9539-7f047cfe24d1,reduce audio volume,0,reduce,action,0.28,0.63,0.242,0.644,-0.038,0.014
+95530920-4509-11e9-9539-7f047cfe24d1,reduce audio volume,1,audio,object,0.63,0.98,0.704,0.946,0.074,-0.034
+95530920-4509-11e9-9539-7f047cfe24d1,reduce audio volume,2,volume,object,0.98,1.41,1.006,1.389,0.026,-0.021
+aef5a6c0-45e6-11e9-b578-494a5b19ab8b,decrease audio volume,0,decrease,action,0.5,1.04,0.504,0.968,0.004,-0.072
+aef5a6c0-45e6-11e9-b578-494a5b19ab8b,decrease audio volume,1,audio,object,1.04,1.44,1.109,1.371,0.069,-0.069
+aef5a6c0-45e6-11e9-b578-494a5b19ab8b,decrease audio volume,2,volume,object,1.44,2.04,1.492,1.975,0.052,-0.065
+56dc84b0-4530-11e9-b1e4-e5985dca719e,switch off the lights,0,switch,action,0.45,0.79,0.541,0.782,0.091,-0.008
+56dc84b0-4530-11e9-b1e4-e5985dca719e,switch off the lights,1,off,action,0.79,0.99,0.822,0.942,0.032,-0.048
+56dc84b0-4530-11e9-b1e4-e5985dca719e,switch off the lights,2,the,,0.99,1.06,0.982,1.062,-0.008,0.002
+56dc84b0-4530-11e9-b1e4-e5985dca719e,switch off the lights,3,lights,object,1.06,1.62,1.122,1.503,0.062,-0.117
+fd75dae0-45b4-11e9-8ec0-7bf21d1cfe30,go get me some juice,0,go,action,0.38,0.53,0.404,0.464,0.024,-0.066
+fd75dae0-45b4-11e9-8ec0-7bf21d1cfe30,go get me some juice,1,get,action,0.53,0.74,0.585,0.727,0.055,-0.013
+fd75dae0-45b4-11e9-8ec0-7bf21d1cfe30,go get me some juice,2,me,,0.74,0.87,0.767,0.828,0.027,-0.042
+fd75dae0-45b4-11e9-8ec0-7bf21d1cfe30,go get me some juice,3,some,,0.87,1.09,0.929,1.09,0.059,0.0
+fd75dae0-45b4-11e9-8ec0-7bf21d1cfe30,go get me some juice,4,juice,object,1.09,1.52,1.13,1.453,0.04,-0.067
+8cfec400-4480-11e9-a9a5-5dbec3b8816a,could you increase the heating please,0,could,,0.25,0.41,0.262,0.404,0.012,-0.006
+8cfec400-4480-11e9-a9a5-5dbec3b8816a,could you increase the heating please,1,you,,0.41,0.51,0.424,0.485,0.014,-0.025
+8cfec400-4480-11e9-a9a5-5dbec3b8816a,could you increase the heating please,2,increase,action,0.51,0.77,0.505,0.808,-0.005,0.038
+8cfec400-4480-11e9-a9a5-5dbec3b8816a,could you increase the heating please,3,the,,0.77,0.88,0.808,0.868,0.038,-0.012
+8cfec400-4480-11e9-a9a5-5dbec3b8816a,could you increase the heating please,4,heating,object,0.88,1.1,0.888,1.111,0.008,0.011
+8cfec400-4480-11e9-a9a5-5dbec3b8816a,could you increase the heating please,5,please,,1.1,1.53,1.131,1.514,0.031,-0.016
+8ac19630-45e9-11e9-b578-494a5b19ab8b,resume,0,resume,action+object,0.43,1.06,0.443,0.967,0.013,-0.093
+dfd6a150-4531-11e9-b1e4-e5985dca719e,kitchen heat up,0,kitchen,location,0.31,0.7,0.323,0.686,0.013,-0.014
+dfd6a150-4531-11e9-b1e4-e5985dca719e,kitchen heat up,1,heat,object,0.7,0.94,0.746,0.948,0.046,0.008
+dfd6a150-4531-11e9-b1e4-e5985dca719e,kitchen heat up,2,up,action,0.94,1.24,1.008,1.17,0.068,-0.07
+93890080-44a6-11e9-a9a5-5dbec3b8816a,less heat,0,less,action,0.83,1.11,0.845,1.086,0.015,-0.024
+93890080-44a6-11e9-a9a5-5dbec3b8816a,less heat,1,heat,object,1.11,1.52,1.227,1.469,0.117,-0.051
+78e6dd90-45d4-11e9-9992-dfba019cb646,increase the temperature in the kitchen,0,increase,action,0.4,0.8,0.443,0.806,0.043,0.006
+78e6dd90-45d4-11e9-9992-dfba019cb646,increase the temperature in the kitchen,1,the,,0.8,0.89,0.826,0.907,0.026,0.017
+78e6dd90-45d4-11e9-9992-dfba019cb646,increase the temperature in the kitchen,2,temperature,object,0.89,1.51,0.947,1.532,0.057,0.022
+78e6dd90-45d4-11e9-9992-dfba019cb646,increase the temperature in the kitchen,3,in,,1.51,1.64,1.552,1.633,0.042,-0.007
+78e6dd90-45d4-11e9-9992-dfba019cb646,increase the temperature in the kitchen,4,the,,1.64,1.72,1.653,1.734,0.013,0.014
+78e6dd90-45d4-11e9-9992-dfba019cb646,increase the temperature in the kitchen,5,kitchen,location,1.72,2.22,1.774,2.117,0.054,-0.103
+c8c995e0-4508-11e9-9539-7f047cfe24d1,lamp on,0,lamp,object,0.44,0.79,0.484,0.766,0.044,-0.024
+c8c995e0-4508-11e9-9539-7f047cfe24d1,lamp on,1,on,action,0.79,1.13,0.826,0.967,0.036,-0.163
+d6d98d70-4576-11e9-9600-8f19ade2128c,decrease sound levels,0,decrease,action,0.21,0.64,0.201,0.643,-0.009,0.003
+d6d98d70-4576-11e9-9600-8f19ade2128c,decrease sound levels,1,sound,object,0.64,0.99,0.684,0.965,0.044,-0.025
+d6d98d70-4576-11e9-9600-8f19ade2128c,decrease sound levels,2,levels,object,0.99,1.52,1.005,1.448,0.015,-0.072
+fe812dd0-455b-11e9-aa52-bf2189a03a60,turn the heat down in the kitchen,0,turn,action,0.09,0.35,0.101,0.362,0.011,0.012
+fe812dd0-455b-11e9-aa52-bf2189a03a60,turn the heat down in the kitchen,1,the,,0.35,0.46,0.362,0.423,0.012,-0.037
+fe812dd0-455b-11e9-aa52-bf2189a03a60,turn the heat down in the kitchen,2,heat,object,0.46,0.74,0.503,0.704,0.043,-0.036
+fe812dd0-455b-11e9-aa52-bf2189a03a60,turn the heat down in the kitchen,3,down,action,0.74,1.1,0.765,1.067,0.025,-0.033
+fe812dd0-455b-11e9-aa52-bf2189a03a60,turn the heat down in the kitchen,4,in,,1.1,1.24,1.127,1.207,0.027,-0.033
+fe812dd0-455b-11e9-aa52-bf2189a03a60,turn the heat down in the kitchen,5,the,,1.24,1.3,1.228,1.308,-0.012,0.008
+fe812dd0-455b-11e9-aa52-bf2189a03a60,turn the heat down in the kitchen,6,kitchen,location,1.3,1.9,1.389,1.831,0.089,-0.069
+acb124f0-44e9-11e9-a1ea-79ca03012c0e,turn volume down,0,turn,action,0.22,0.51,0.221,0.462,0.001,-0.048
+acb124f0-44e9-11e9-a1ea-79ca03012c0e,turn volume down,1,volume,object,0.51,0.92,0.522,0.884,0.012,-0.036
+acb124f0-44e9-11e9-a1ea-79ca03012c0e,turn volume down,2,down,action,0.92,1.17,0.924,1.125,0.004,-0.045
+c0909420-4533-11e9-b1e4-e5985dca719e,could you decrease the heating please,0,could,,0.31,0.56,0.321,0.501,0.011,-0.059
+c0909420-4533-11e9-b1e4-e5985dca719e,could you decrease the heating please,1,you,,0.56,0.64,0.541,0.641,-0.019,0.001
+c0909420-4533-11e9-b1e4-e5985dca719e,could you decrease the heating please,2,decrease,action,0.64,1.23,0.701,1.242,0.061,0.012
+c0909420-4533-11e9-b1e4-e5985dca719e,could you decrease the heating please,3,the,,1.23,1.34,1.263,1.343,0.033,0.003
+c0909420-4533-11e9-b1e4-e5985dca719e,could you decrease the heating please,4,heating,object,1.34,1.74,1.403,1.703,0.063,-0.037
+c0909420-4533-11e9-b1e4-e5985dca719e,could you decrease the heating please,5,please,,1.77,2.15,1.764,2.104,-0.006,-0.046
+e4fbb5d0-45d6-11e9-81ce-69b74fd7e64e,turn the lights on,0,turn,action,0.23,0.48,0.261,0.462,0.031,-0.018
+e4fbb5d0-45d6-11e9-81ce-69b74fd7e64e,turn the lights on,1,the,,0.48,0.55,0.482,0.562,0.002,0.012
+e4fbb5d0-45d6-11e9-81ce-69b74fd7e64e,turn the lights on,2,lights,object,0.55,0.9,0.602,0.883,0.052,-0.017
+e4fbb5d0-45d6-11e9-81ce-69b74fd7e64e,turn the lights on,3,on,action,0.9,1.21,0.984,1.124,0.084,-0.086
+baec2910-45e4-11e9-b578-494a5b19ab8b,turn down the heat in the kitchen,0,turn,action,0.43,0.7,0.443,0.684,0.013,-0.016
+baec2910-45e4-11e9-b578-494a5b19ab8b,turn down the heat in the kitchen,1,down,action,0.7,0.93,0.724,0.905,0.024,-0.025
+baec2910-45e4-11e9-b578-494a5b19ab8b,turn down the heat in the kitchen,2,the,,0.93,1.02,0.946,1.006,0.016,-0.014
+baec2910-45e4-11e9-b578-494a5b19ab8b,turn down the heat in the kitchen,3,heat,object,1.02,1.28,1.066,1.268,0.046,-0.012
+baec2910-45e4-11e9-b578-494a5b19ab8b,turn down the heat in the kitchen,4,in,,1.28,1.4,1.348,1.388,0.068,-0.012
+baec2910-45e4-11e9-b578-494a5b19ab8b,turn down the heat in the kitchen,5,the,,1.4,1.48,1.408,1.489,0.008,0.009
+baec2910-45e4-11e9-b578-494a5b19ab8b,turn down the heat in the kitchen,6,kitchen,location,1.48,1.99,1.529,1.871,0.049,-0.119
+ce9938d0-4419-11e9-85a0-dd11eb2f13b6,this video sound is too low turn up the volume,0,this,,0.55,0.72,0.542,0.663,-0.008,-0.057
+ce9938d0-4419-11e9-85a0-dd11eb2f13b6,this video sound is too low turn up the volume,1,video,,0.72,1.09,0.703,1.044,-0.017,-0.046
+ce9938d0-4419-11e9-85a0-dd11eb2f13b6,this video sound is too low turn up the volume,2,sound,object,1.09,1.52,1.205,1.486,0.115,-0.034
+ce9938d0-4419-11e9-85a0-dd11eb2f13b6,this video sound is too low turn up the volume,3,is,,1.52,1.65,1.546,1.646,0.026,-0.004
+ce9938d0-4419-11e9-85a0-dd11eb2f13b6,this video sound is too low turn up the volume,4,too,,1.65,1.93,1.707,1.907,0.057,-0.023
+ce9938d0-4419-11e9-85a0-dd11eb2f13b6,this video sound is too low turn up the volume,5,low,,1.93,2.39,2.008,2.269,0.078,-0.121
+ce9938d0-4419-11e9-85a0-dd11eb2f13b6,this video sound is too low turn up the volume,6,turn,action,2.78,3.15,2.791,3.132,0.011,-0.018
+ce9938d0-4419-11e9-85a0-dd11eb2f13b6,this video sound is too low turn up the volume,7,up,action,3.15,3.29,3.192,3.293,0.042,0.003
+ce9938d0-4419-11e9-85a0-dd11eb2f13b6,this video sound is too low turn up the volume,8,the,,3.36,3.43,3.353,3.453,-0.007,0.023
+ce9938d0-4419-11e9-85a0-dd11eb2f13b6,this video sound is too low turn up the volume,9,volume,object,3.43,4.19,3.494,4.136,0.064,-0.054
+c331d470-454a-11e9-aa52-bf2189a03a60,switch on the lights,0,switch,action,0.33,0.67,0.404,0.666,0.074,-0.004
+c331d470-454a-11e9-aa52-bf2189a03a60,switch on the lights,1,on,action,0.67,0.85,0.747,0.828,0.077,-0.022
+c331d470-454a-11e9-aa52-bf2189a03a60,switch on the lights,2,the,,0.85,0.92,0.868,0.929,0.018,0.009
+c331d470-454a-11e9-aa52-bf2189a03a60,switch on the lights,3,lights,object,0.92,1.44,0.969,1.413,0.049,-0.027
+81b2b4d0-457a-11e9-9600-8f19ade2128c,increase the temperature in the bathroom,0,increase,action,0.29,0.66,0.302,0.664,0.012,0.004
+81b2b4d0-457a-11e9-9600-8f19ade2128c,increase the temperature in the bathroom,1,the,,0.66,0.76,0.704,0.785,0.044,0.025
+81b2b4d0-457a-11e9-9600-8f19ade2128c,increase the temperature in the bathroom,2,temperature,object,0.76,1.23,0.825,1.248,0.065,0.018
+81b2b4d0-457a-11e9-9600-8f19ade2128c,increase the temperature in the bathroom,3,in,,1.23,1.31,1.268,1.308,0.038,-0.002
+81b2b4d0-457a-11e9-9600-8f19ade2128c,increase the temperature in the bathroom,4,the,,1.31,1.38,1.328,1.389,0.018,0.009
+81b2b4d0-457a-11e9-9600-8f19ade2128c,increase the temperature in the bathroom,5,bathroom,location,1.38,1.95,1.429,1.892,0.049,-0.058
+8b5829c0-454d-11e9-aa52-bf2189a03a60,lights on in the washroom,0,lights,object,0.23,0.51,0.262,0.483,0.032,-0.027
+8b5829c0-454d-11e9-aa52-bf2189a03a60,lights on in the washroom,1,on,action,0.51,0.66,0.523,0.644,0.013,-0.016
+8b5829c0-454d-11e9-aa52-bf2189a03a60,lights on in the washroom,2,in,,0.66,0.75,0.684,0.745,0.024,-0.005
+8b5829c0-454d-11e9-aa52-bf2189a03a60,lights on in the washroom,3,the,,0.75,0.82,0.765,0.825,0.015,0.005
+8b5829c0-454d-11e9-aa52-bf2189a03a60,lights on in the washroom,4,washroom,location,0.82,1.48,0.886,1.389,0.066,-0.091
+b392a690-457a-11e9-9600-8f19ade2128c,turn down the bedroom heat,0,turn,action,0.29,0.55,0.303,0.506,0.013,-0.044
+b392a690-457a-11e9-9600-8f19ade2128c,turn down the bedroom heat,1,down,action,0.55,0.78,0.566,0.769,0.016,-0.011
+b392a690-457a-11e9-9600-8f19ade2128c,turn down the bedroom heat,2,the,,0.78,0.85,0.789,0.87,0.009,0.02
+b392a690-457a-11e9-9600-8f19ade2128c,turn down the bedroom heat,3,bedroom,location,0.85,1.23,0.89,1.234,0.04,0.004
+b392a690-457a-11e9-9600-8f19ade2128c,turn down the bedroom heat,4,heat,object,1.23,1.52,1.275,1.497,0.045,-0.023
+cb606af0-4598-11e9-bf4b-216bfa333ac2,increase the sound,0,increase,action,0.33,0.84,0.403,0.805,0.073,-0.035
+cb606af0-4598-11e9-bf4b-216bfa333ac2,increase the sound,1,the,,0.84,0.92,0.845,0.926,0.005,0.006
+cb606af0-4598-11e9-bf4b-216bfa333ac2,increase the sound,2,sound,object,0.92,1.52,0.986,1.369,0.066,-0.151
+02a1ba80-45c8-11e9-8ec0-7bf21d1cfe30,set the language,0,set,action,0.2,0.57,0.343,0.545,0.143,-0.025
+02a1ba80-45c8-11e9-8ec0-7bf21d1cfe30,set the language,1,the,,0.57,0.68,0.585,0.666,0.015,-0.014
+02a1ba80-45c8-11e9-8ec0-7bf21d1cfe30,set the language,2,language,action,0.68,1.51,0.726,1.412,0.046,-0.098
+862b65d0-4434-11e9-beaa-1f3e1eab7bff,increase the heating in the bedroom,0,increase,action,0.15,0.54,0.201,0.522,0.051,-0.018
+862b65d0-4434-11e9-beaa-1f3e1eab7bff,increase the heating in the bedroom,1,the,,0.54,0.61,0.542,0.622,0.002,0.012
+862b65d0-4434-11e9-beaa-1f3e1eab7bff,increase the heating in the bedroom,2,heating,object,0.61,0.91,0.663,0.924,0.053,0.014
+862b65d0-4434-11e9-beaa-1f3e1eab7bff,increase the heating in the bedroom,3,in,,0.91,0.99,0.944,0.984,0.034,-0.006
+862b65d0-4434-11e9-beaa-1f3e1eab7bff,increase the heating in the bedroom,4,the,,0.99,1.06,1.004,1.084,0.014,0.024
+862b65d0-4434-11e9-beaa-1f3e1eab7bff,increase the heating in the bedroom,5,bedroom,location,1.06,1.55,1.084,1.466,0.024,-0.084
+05d3c740-446d-11e9-beaa-1f3e1eab7bff,lights off in the kitchen,0,lights,object,0.47,0.77,0.504,0.766,0.034,-0.004
+05d3c740-446d-11e9-beaa-1f3e1eab7bff,lights off in the kitchen,1,off,action,0.77,1.05,0.867,1.008,0.097,-0.042
+05d3c740-446d-11e9-beaa-1f3e1eab7bff,lights off in the kitchen,2,in,,1.05,1.17,1.089,1.15,0.039,-0.02
+05d3c740-446d-11e9-beaa-1f3e1eab7bff,lights off in the kitchen,3,the,,1.17,1.25,1.19,1.271,0.02,0.021
+05d3c740-446d-11e9-beaa-1f3e1eab7bff,lights off in the kitchen,4,kitchen,location,1.25,1.7,1.311,1.654,0.061,-0.046
+e9e1ce60-452f-11e9-b1e4-e5985dca719e,i need to practice my korean switch the language,0,i,,0.52,0.6,0.581,0.602,0.061,0.002
+e9e1ce60-452f-11e9-b1e4-e5985dca719e,i need to practice my korean switch the language,1,need,,0.6,0.78,0.622,0.762,0.022,-0.018
+e9e1ce60-452f-11e9-b1e4-e5985dca719e,i need to practice my korean switch the language,2,to,,0.78,0.85,0.802,0.842,0.022,-0.008
+e9e1ce60-452f-11e9-b1e4-e5985dca719e,i need to practice my korean switch the language,3,practice,,0.85,1.32,0.882,1.303,0.032,-0.017
+e9e1ce60-452f-11e9-b1e4-e5985dca719e,i need to practice my korean switch the language,4,my,,1.32,1.46,1.323,1.444,0.003,-0.016
+e9e1ce60-452f-11e9-b1e4-e5985dca719e,i need to practice my korean switch the language,5,korean,object,1.46,2.05,1.504,1.985,0.044,-0.065
+e9e1ce60-452f-11e9-b1e4-e5985dca719e,i need to practice my korean switch the language,6,switch,action,2.05,2.44,2.085,2.366,0.035,-0.074
+e9e1ce60-452f-11e9-b1e4-e5985dca719e,i need to practice my korean switch the language,7,the,,2.44,2.51,2.426,2.526,-0.014,0.016
+e9e1ce60-452f-11e9-b1e4-e5985dca719e,i need to practice my korean switch the language,8,language,action,2.51,3.15,2.567,3.108,0.057,-0.042
+bf367ef0-45ce-11e9-9992-dfba019cb646,switch the lights off,0,switch,action,0.12,0.39,0.142,0.364,0.022,-0.026
+bf367ef0-45ce-11e9-9992-dfba019cb646,switch the lights off,1,the,,0.39,0.46,0.385,0.445,-0.005,-0.015
+bf367ef0-45ce-11e9-9992-dfba019cb646,switch the lights off,2,lights,object,0.46,0.74,0.486,0.709,0.026,-0.031
+bf367ef0-45ce-11e9-9992-dfba019cb646,switch the lights off,3,off,action,0.74,1.16,0.85,0.992,0.11,-0.168
+120a5e90-4515-11e9-9035-7943ec3b842a,turn the lamp off,0,turn,action,0.15,0.37,0.162,0.344,0.012,-0.026
+120a5e90-4515-11e9-9035-7943ec3b842a,turn the lamp off,1,the,,0.37,0.45,0.364,0.425,-0.006,-0.025
+120a5e90-4515-11e9-9035-7943ec3b842a,turn the lamp off,2,lamp,object,0.45,0.74,0.486,0.729,0.036,-0.011
+120a5e90-4515-11e9-9035-7943ec3b842a,turn the lamp off,3,off,action,0.74,1.1,0.769,1.012,0.029,-0.088
+ccc511f0-45c2-11e9-8ec0-7bf21d1cfe30,turn up the bedroom heat,0,turn,action,0.48,0.71,0.503,0.704,0.023,-0.006
+ccc511f0-45c2-11e9-8ec0-7bf21d1cfe30,turn up the bedroom heat,1,up,action,0.71,0.85,0.724,0.805,0.014,-0.045
+ccc511f0-45c2-11e9-8ec0-7bf21d1cfe30,turn up the bedroom heat,2,the,,0.85,0.92,0.865,0.926,0.015,0.006
+ccc511f0-45c2-11e9-8ec0-7bf21d1cfe30,turn up the bedroom heat,3,bedroom,location,0.92,1.36,0.966,1.328,0.046,-0.032
+ccc511f0-45c2-11e9-8ec0-7bf21d1cfe30,turn up the bedroom heat,4,heat,object,1.36,1.68,1.409,1.65,0.049,-0.03
+f7fa9830-45a0-11e9-bf4b-216bfa333ac2,turn the heat up in the washroom,0,turn,action,0.31,0.53,0.321,0.522,0.011,-0.008
+f7fa9830-45a0-11e9-bf4b-216bfa333ac2,turn the heat up in the washroom,1,the,,0.53,0.6,0.542,0.602,0.012,0.002
+f7fa9830-45a0-11e9-bf4b-216bfa333ac2,turn the heat up in the washroom,2,heat,object,0.6,0.84,0.663,0.843,0.063,0.003
+f7fa9830-45a0-11e9-bf4b-216bfa333ac2,turn the heat up in the washroom,3,up,action,0.84,1.1,0.904,1.004,0.064,-0.096
+f7fa9830-45a0-11e9-bf4b-216bfa333ac2,turn the heat up in the washroom,4,in,,1.1,1.18,1.104,1.165,0.004,-0.015
+f7fa9830-45a0-11e9-bf4b-216bfa333ac2,turn the heat up in the washroom,5,the,,1.18,1.26,1.185,1.265,0.005,0.005
+f7fa9830-45a0-11e9-bf4b-216bfa333ac2,turn the heat up in the washroom,6,washroom,location,1.26,1.86,1.305,1.807,0.045,-0.053
+d86b5cf0-45b6-11e9-8ec0-7bf21d1cfe30,set language to korean,0,set,action,0.58,0.93,0.685,0.887,0.105,-0.043
+d86b5cf0-45b6-11e9-8ec0-7bf21d1cfe30,set language to korean,1,language,action,0.93,1.36,0.947,1.33,0.017,-0.03
+d86b5cf0-45b6-11e9-8ec0-7bf21d1cfe30,set language to korean,2,to,,1.36,1.48,1.39,1.451,0.03,-0.029
+d86b5cf0-45b6-11e9-8ec0-7bf21d1cfe30,set language to korean,3,korean,object,1.48,2.25,1.531,2.095,0.051,-0.155
+94b90250-4525-11e9-a843-8db76f4b5e29,it's too loud turn the volume down,0,it's,,0.61,0.82,0.662,0.802,0.052,-0.018
+94b90250-4525-11e9-a843-8db76f4b5e29,it's too loud turn the volume down,1,too,,0.82,1.06,0.862,1.023,0.042,-0.037
+94b90250-4525-11e9-a843-8db76f4b5e29,it's too loud turn the volume down,2,loud,,1.06,1.47,1.083,1.404,0.023,-0.066
+94b90250-4525-11e9-a843-8db76f4b5e29,it's too loud turn the volume down,3,turn,action,1.47,1.71,1.484,1.684,0.014,-0.026
+94b90250-4525-11e9-a843-8db76f4b5e29,it's too loud turn the volume down,4,the,,1.71,1.78,1.724,1.785,0.014,0.005
+94b90250-4525-11e9-a843-8db76f4b5e29,it's too loud turn the volume down,5,volume,object,1.78,2.18,1.805,2.186,0.025,0.006
+94b90250-4525-11e9-a843-8db76f4b5e29,it's too loud turn the volume down,6,down,action,2.18,2.64,2.226,2.546,0.046,-0.094
+356790b0-45ce-11e9-9992-dfba019cb646,increase the temperature,0,increase,action,0.65,1.05,0.684,1.066,0.034,0.016
+356790b0-45ce-11e9-9992-dfba019cb646,increase the temperature,1,the,,1.05,1.15,1.086,1.167,0.036,0.017
+356790b0-45ce-11e9-9992-dfba019cb646,increase the temperature,2,temperature,object,1.15,1.83,1.207,1.71,0.057,-0.12
+f96bc580-45ce-11e9-9992-dfba019cb646,decrease the temperature in the bathroom,0,decrease,action,0.53,0.91,0.522,0.924,-0.008,0.014
+f96bc580-45ce-11e9-9992-dfba019cb646,decrease the temperature in the bathroom,1,the,,0.91,1.0,0.944,1.004,0.034,0.004
+f96bc580-45ce-11e9-9992-dfba019cb646,decrease the temperature in the bathroom,2,temperature,object,1.0,1.46,1.044,1.466,0.044,0.006
+f96bc580-45ce-11e9-9992-dfba019cb646,decrease the temperature in the bathroom,3,in,,1.46,1.54,1.486,1.546,0.026,0.006
+f96bc580-45ce-11e9-9992-dfba019cb646,decrease the temperature in the bathroom,4,the,,1.54,1.61,1.546,1.626,0.006,0.016
+f96bc580-45ce-11e9-9992-dfba019cb646,decrease the temperature in the bathroom,5,bathroom,location,1.61,2.11,1.646,2.088,0.036,-0.022
+07ca4bc0-454c-11e9-aa52-bf2189a03a60,heat down,0,heat,object,0.08,0.49,0.162,0.404,0.082,-0.086
+07ca4bc0-454c-11e9-aa52-bf2189a03a60,heat down,1,down,action,0.49,1.1,0.505,0.99,0.015,-0.11
+131a9e30-45a6-11e9-bf4b-216bfa333ac2,switch languages,0,switch,action,0.27,0.69,0.363,0.686,0.093,-0.004
+131a9e30-45a6-11e9-bf4b-216bfa333ac2,switch languages,1,languages,action,0.69,1.51,0.767,1.373,0.077,-0.137
+bda43ca0-45c2-11e9-8ec0-7bf21d1cfe30,turn up the heat in the kitchen,0,turn,action,0.49,0.7,0.504,0.685,0.014,-0.015
+bda43ca0-45c2-11e9-8ec0-7bf21d1cfe30,turn up the heat in the kitchen,1,up,action,0.7,0.85,0.726,0.806,0.026,-0.044
+bda43ca0-45c2-11e9-8ec0-7bf21d1cfe30,turn up the heat in the kitchen,2,the,,0.85,0.92,0.847,0.927,-0.003,0.007
+bda43ca0-45c2-11e9-8ec0-7bf21d1cfe30,turn up the heat in the kitchen,3,heat,object,0.92,1.2,0.988,1.189,0.068,-0.011
+bda43ca0-45c2-11e9-8ec0-7bf21d1cfe30,turn up the heat in the kitchen,4,in,,1.2,1.26,1.21,1.27,0.01,0.01
+bda43ca0-45c2-11e9-8ec0-7bf21d1cfe30,turn up the heat in the kitchen,5,the,,1.26,1.33,1.27,1.331,0.01,0.001
+bda43ca0-45c2-11e9-8ec0-7bf21d1cfe30,turn up the heat in the kitchen,6,kitchen,location,1.33,1.98,1.411,1.794,0.081,-0.186
+d09bb740-45d4-11e9-9992-dfba019cb646,turn off the lights in the bedroom,0,turn,action,0.45,0.75,0.441,0.722,-0.009,-0.028
+d09bb740-45d4-11e9-9992-dfba019cb646,turn off the lights in the bedroom,1,off,action,0.75,1.14,0.902,1.063,0.152,-0.077
+d09bb740-45d4-11e9-9992-dfba019cb646,turn off the lights in the bedroom,2,the,,1.14,1.26,1.143,1.223,0.003,-0.037
+d09bb740-45d4-11e9-9992-dfba019cb646,turn off the lights in the bedroom,3,lights,object,1.26,1.69,1.303,1.644,0.043,-0.046
+d09bb740-45d4-11e9-9992-dfba019cb646,turn off the lights in the bedroom,4,in,,1.75,1.94,1.804,1.885,0.054,-0.055
+d09bb740-45d4-11e9-9992-dfba019cb646,turn off the lights in the bedroom,5,the,,1.94,2.01,1.925,2.025,-0.015,0.015
+d09bb740-45d4-11e9-9992-dfba019cb646,turn off the lights in the bedroom,6,bedroom,location,2.01,2.69,2.045,2.506,0.035,-0.184
+7250ec00-45d4-11e9-9992-dfba019cb646,lights on in the bedroom,0,lights,object,0.34,0.71,0.383,0.725,0.043,0.015
+7250ec00-45d4-11e9-9992-dfba019cb646,lights on in the bedroom,1,on,action,0.77,1.15,0.846,1.048,0.076,-0.102
+7250ec00-45d4-11e9-9992-dfba019cb646,lights on in the bedroom,2,in,,1.15,1.39,1.229,1.33,0.079,-0.06
+7250ec00-45d4-11e9-9992-dfba019cb646,lights on in the bedroom,3,the,,1.39,1.46,1.39,1.471,0.0,0.011
+7250ec00-45d4-11e9-9992-dfba019cb646,lights on in the bedroom,4,bedroom,location,1.46,2.17,1.511,1.995,0.051,-0.175
+8cf28a50-45c5-11e9-8ec0-7bf21d1cfe30,turn the volume up,0,turn,action,0.32,0.66,0.321,0.621,0.001,-0.039
+8cf28a50-45c5-11e9-8ec0-7bf21d1cfe30,turn the volume up,1,the,,0.66,0.76,0.682,0.762,0.022,0.002
+8cf28a50-45c5-11e9-8ec0-7bf21d1cfe30,turn the volume up,2,volume,object,0.76,1.33,0.802,1.303,0.042,-0.027
+8cf28a50-45c5-11e9-8ec0-7bf21d1cfe30,turn the volume up,3,up,action,1.36,1.75,1.443,1.604,0.083,-0.146
+f16d6630-4511-11e9-9539-7f047cfe24d1,lights off in the bedroom,0,lights,object,0.35,0.62,0.384,0.627,0.034,0.007
+f16d6630-4511-11e9-9539-7f047cfe24d1,lights off in the bedroom,1,off,action,0.62,0.82,0.668,0.789,0.048,-0.031
+f16d6630-4511-11e9-9539-7f047cfe24d1,lights off in the bedroom,2,in,,0.82,0.93,0.87,0.931,0.05,0.001
+f16d6630-4511-11e9-9539-7f047cfe24d1,lights off in the bedroom,3,the,,0.93,0.99,0.951,1.012,0.021,0.022
+f16d6630-4511-11e9-9539-7f047cfe24d1,lights off in the bedroom,4,bedroom,location,0.99,1.5,1.032,1.416,0.042,-0.084
+89381210-450f-11e9-9539-7f047cfe24d1,turn the bedroom heat up,0,turn,action,0.15,0.28,0.141,0.323,-0.009,0.043
+89381210-450f-11e9-9539-7f047cfe24d1,turn the bedroom heat up,1,the,,0.28,0.5,0.383,0.484,0.103,-0.016
+89381210-450f-11e9-9539-7f047cfe24d1,turn the bedroom heat up,2,bedroom,location,0.5,0.96,0.545,0.928,0.045,-0.032
+89381210-450f-11e9-9539-7f047cfe24d1,turn the bedroom heat up,3,heat,object,0.96,1.28,1.029,1.271,0.069,-0.009
+89381210-450f-11e9-9539-7f047cfe24d1,turn the bedroom heat up,4,up,action,1.28,1.65,1.331,1.493,0.051,-0.157
+33facba0-455d-11e9-aa52-bf2189a03a60,bring me my socks,0,bring,action,0.0,0.25,0.02,0.222,0.02,-0.028
+33facba0-455d-11e9-aa52-bf2189a03a60,bring me my socks,1,me,,0.25,0.36,0.242,0.343,-0.008,-0.017
+33facba0-455d-11e9-aa52-bf2189a03a60,bring me my socks,2,my,,0.36,0.42,0.687,0.747,0.327,0.327
+33facba0-455d-11e9-aa52-bf2189a03a60,bring me my socks,3,socks,object,0.42,1.22,1.151,1.656,0.731,0.436
+6e6b5d30-44ff-11e9-a1ea-79ca03012c0e,lights off in the washroom,0,lights,object,0.22,0.49,0.223,0.486,0.003,-0.004
+6e6b5d30-44ff-11e9-a1ea-79ca03012c0e,lights off in the washroom,1,off,action,0.49,0.73,0.546,0.688,0.056,-0.042
+6e6b5d30-44ff-11e9-a1ea-79ca03012c0e,lights off in the washroom,2,in,,0.73,0.8,0.749,0.789,0.019,-0.011
+6e6b5d30-44ff-11e9-a1ea-79ca03012c0e,lights off in the washroom,3,the,,0.8,0.88,0.83,0.89,0.03,0.01
+6e6b5d30-44ff-11e9-a1ea-79ca03012c0e,lights off in the washroom,4,washroom,location,0.88,1.44,0.931,1.376,0.051,-0.064
+924a5b40-4480-11e9-a9a5-5dbec3b8816a,heat up,0,heat,object,0.44,0.65,0.488,0.65,0.048,0.0
+924a5b40-4480-11e9-a9a5-5dbec3b8816a,heat up,1,up,action,0.65,0.92,0.711,0.833,0.061,-0.087
+15e94790-45f3-11e9-aa19-e96346c3828f,make it louder,0,make,,0.91,1.12,0.944,1.124,0.034,0.004
+15e94790-45f3-11e9-aa19-e96346c3828f,make it louder,1,it,,1.12,1.21,1.144,1.205,0.024,-0.005
+15e94790-45f3-11e9-aa19-e96346c3828f,make it louder,2,louder,action+object,1.21,1.65,1.245,1.586,0.035,-0.064
+791d66e0-4524-11e9-a843-8db76f4b5e29,set language to german,0,set,action,0.29,0.6,0.403,0.565,0.113,-0.035
+791d66e0-4524-11e9-a843-8db76f4b5e29,set language to german,1,language,action,0.6,1.06,0.625,1.008,0.025,-0.052
+791d66e0-4524-11e9-a843-8db76f4b5e29,set language to german,2,to,,1.06,1.13,1.049,1.13,-0.011,-0.0
+791d66e0-4524-11e9-a843-8db76f4b5e29,set language to german,3,german,object,1.13,1.78,1.19,1.614,0.06,-0.166
+33c6a1e0-44d1-11e9-a8b6-e96f2628bf65,decrease the temperature in the washroom,0,decrease,action,0.67,1.06,0.661,1.062,-0.009,0.002
+33c6a1e0-44d1-11e9-a8b6-e96f2628bf65,decrease the temperature in the washroom,1,the,,1.06,1.2,1.102,1.182,0.042,-0.018
+33c6a1e0-44d1-11e9-a8b6-e96f2628bf65,decrease the temperature in the washroom,2,temperature,object,1.2,1.66,1.222,1.663,0.022,0.003
+33c6a1e0-44d1-11e9-a8b6-e96f2628bf65,decrease the temperature in the washroom,3,in,,1.66,1.76,1.703,1.743,0.043,-0.017
+33c6a1e0-44d1-11e9-a8b6-e96f2628bf65,decrease the temperature in the washroom,4,the,,1.76,1.86,1.763,1.843,0.003,-0.017
+33c6a1e0-44d1-11e9-a8b6-e96f2628bf65,decrease the temperature in the washroom,5,washroom,location,1.86,2.5,1.883,2.404,0.023,-0.096
+78636380-4515-11e9-9035-7943ec3b842a,decrease the temperature,0,decrease,action,0.14,0.51,0.141,0.525,0.001,0.015
+78636380-4515-11e9-9035-7943ec3b842a,decrease the temperature,1,the,,0.51,0.64,0.525,0.606,0.015,-0.034
+78636380-4515-11e9-9035-7943ec3b842a,decrease the temperature,2,temperature,object,0.64,1.3,0.646,1.232,0.006,-0.068
+0fc36040-45cf-11e9-9992-dfba019cb646,turn down the heat,0,turn,action,0.28,0.56,0.301,0.522,0.021,-0.038
+0fc36040-45cf-11e9-9992-dfba019cb646,turn down the heat,1,down,action,0.56,0.88,0.602,0.843,0.042,-0.037
+0fc36040-45cf-11e9-9992-dfba019cb646,turn down the heat,2,the,,0.88,0.95,0.883,0.964,0.003,0.014
+0fc36040-45cf-11e9-9992-dfba019cb646,turn down the heat,3,heat,object,0.95,1.37,1.024,1.285,0.074,-0.085
+ff6d7110-45f4-11e9-aa19-e96346c3828f,bring my socks,0,bring,action,1.06,1.31,1.062,1.283,0.002,-0.027
+ff6d7110-45f4-11e9-aa19-e96346c3828f,bring my socks,1,my,,1.31,1.46,1.323,1.463,0.013,0.003
+ff6d7110-45f4-11e9-aa19-e96346c3828f,bring my socks,2,socks,object,1.46,2.02,1.543,1.924,0.083,-0.096
+2d859240-447d-11e9-a9a5-5dbec3b8816a,make it cooler,0,make,,0.25,0.68,0.323,0.727,0.073,0.047
+2d859240-447d-11e9-a9a5-5dbec3b8816a,make it cooler,1,it,,0.68,0.92,0.727,0.868,0.047,-0.052
+2d859240-447d-11e9-a9a5-5dbec3b8816a,make it cooler,2,cooler,action+object,0.92,1.72,0.949,1.434,0.029,-0.286
+6b572e60-45ba-11e9-8ec0-7bf21d1cfe30,get me my shoes,0,get,action,0.86,1.06,0.889,1.051,0.029,-0.009
+6b572e60-45ba-11e9-8ec0-7bf21d1cfe30,get me my shoes,1,me,,1.06,1.19,1.091,1.152,0.031,-0.038
+6b572e60-45ba-11e9-8ec0-7bf21d1cfe30,get me my shoes,2,my,,1.19,1.36,1.233,1.374,0.043,0.014
+6b572e60-45ba-11e9-8ec0-7bf21d1cfe30,get me my shoes,3,shoes,object,1.36,1.92,1.455,1.839,0.095,-0.081
+726e8760-452a-11e9-a843-8db76f4b5e29,set my phone's language to english,0,set,action,0.21,0.44,0.281,0.442,0.071,0.002
+726e8760-452a-11e9-a843-8db76f4b5e29,set my phone's language to english,1,my,,0.44,0.61,0.482,0.602,0.042,-0.008
+726e8760-452a-11e9-a843-8db76f4b5e29,set my phone's language to english,2,phone's,,0.61,1.03,0.643,0.984,0.033,-0.046
+726e8760-452a-11e9-a843-8db76f4b5e29,set my phone's language to english,3,language,action,1.03,1.63,1.044,1.586,0.014,-0.044
+726e8760-452a-11e9-a843-8db76f4b5e29,set my phone's language to english,4,to,,1.63,1.73,1.646,1.727,0.016,-0.003
+726e8760-452a-11e9-a843-8db76f4b5e29,set my phone's language to english,5,english,object,1.73,2.6,1.887,2.45,0.157,-0.15
+5a9aa020-451a-11e9-9035-7943ec3b842a,turn the heat up in the kitchen,0,turn,action,0.34,0.54,0.364,0.546,0.024,0.006
+5a9aa020-451a-11e9-9035-7943ec3b842a,turn the heat up in the kitchen,1,the,,0.54,0.61,0.566,0.627,0.026,0.017
+5a9aa020-451a-11e9-9035-7943ec3b842a,turn the heat up in the kitchen,2,heat,object,0.61,0.82,0.667,0.829,0.057,0.009
+5a9aa020-451a-11e9-9035-7943ec3b842a,turn the heat up in the kitchen,3,up,action,0.82,0.97,0.869,0.95,0.049,-0.02
+5a9aa020-451a-11e9-9035-7943ec3b842a,turn the heat up in the kitchen,4,in,,0.97,1.08,1.011,1.071,0.041,-0.009
+5a9aa020-451a-11e9-9035-7943ec3b842a,turn the heat up in the kitchen,5,the,,1.08,1.14,1.091,1.172,0.011,0.032
+5a9aa020-451a-11e9-9035-7943ec3b842a,turn the heat up in the kitchen,6,kitchen,location,1.14,1.59,1.192,1.516,0.052,-0.074
+9e54d6f0-44cf-11e9-a8b6-e96f2628bf65,switch on the lamp,0,switch,action,0.57,0.87,0.522,0.843,-0.048,-0.027
+9e54d6f0-44cf-11e9-a8b6-e96f2628bf65,switch on the lamp,1,on,action,0.87,1.17,0.964,1.124,0.094,-0.046
+9e54d6f0-44cf-11e9-a8b6-e96f2628bf65,switch on the lamp,2,the,,1.17,1.26,1.165,1.245,-0.005,-0.015
+9e54d6f0-44cf-11e9-a8b6-e96f2628bf65,switch on the lamp,3,lamp,object,1.26,1.56,1.325,1.566,0.065,0.006
+1c6cae70-45e6-11e9-b578-494a5b19ab8b,turn the kitchen lights on,0,turn,action,0.59,0.91,0.602,0.863,0.012,-0.047
+1c6cae70-45e6-11e9-b578-494a5b19ab8b,turn the kitchen lights on,1,the,,0.91,0.99,0.904,1.004,-0.006,0.014
+1c6cae70-45e6-11e9-b578-494a5b19ab8b,turn the kitchen lights on,2,kitchen,location,0.99,1.43,1.084,1.406,0.094,-0.024
+1c6cae70-45e6-11e9-b578-494a5b19ab8b,turn the kitchen lights on,3,lights,object,1.43,1.72,1.446,1.727,0.016,0.007
+1c6cae70-45e6-11e9-b578-494a5b19ab8b,turn the kitchen lights on,4,on,action,1.76,2.2,1.867,2.088,0.107,-0.112
+68cfd890-44fc-11e9-a1ea-79ca03012c0e,decrease volume,0,decrease,action,0.12,0.61,0.12,0.703,0.0,0.093
+68cfd890-44fc-11e9-a1ea-79ca03012c0e,decrease volume,1,volume,object,0.64,1.27,0.763,1.205,0.123,-0.065
+7c687230-452f-11e9-b1e4-e5985dca719e,go get the newspaper,0,go,action,0.54,0.72,0.562,0.643,0.022,-0.077
+7c687230-452f-11e9-b1e4-e5985dca719e,go get the newspaper,1,get,action,0.72,0.9,0.743,0.883,0.023,-0.017
+7c687230-452f-11e9-b1e4-e5985dca719e,go get the newspaper,2,the,,0.9,0.98,0.904,0.984,0.004,0.004
+7c687230-452f-11e9-b1e4-e5985dca719e,go get the newspaper,3,newspaper,object,0.98,1.69,1.024,1.586,0.044,-0.104
+7e66a950-4415-11e9-85a0-dd11eb2f13b6,turn down the washroom temperature,0,turn,action,0.39,0.68,0.382,0.643,-0.008,-0.037
+7e66a950-4415-11e9-85a0-dd11eb2f13b6,turn down the washroom temperature,1,down,action,0.68,0.95,0.704,0.925,0.024,-0.025
+7e66a950-4415-11e9-85a0-dd11eb2f13b6,turn down the washroom temperature,2,the,,0.95,1.02,0.945,1.025,-0.005,0.005
+7e66a950-4415-11e9-85a0-dd11eb2f13b6,turn down the washroom temperature,3,washroom,location,1.02,1.57,1.086,1.548,0.066,-0.022
+7e66a950-4415-11e9-85a0-dd11eb2f13b6,turn down the washroom temperature,4,temperature,object,1.57,2.35,1.609,2.312,0.039,-0.038
+6a583e80-45c6-11e9-8ec0-7bf21d1cfe30,bedroom heat down,0,bedroom,location,0.49,0.88,0.481,0.842,-0.009,-0.038
+6a583e80-45c6-11e9-8ec0-7bf21d1cfe30,bedroom heat down,1,heat,object,0.88,1.23,0.922,1.143,0.042,-0.087
+6a583e80-45c6-11e9-8ec0-7bf21d1cfe30,bedroom heat down,2,down,action,1.23,1.75,1.243,1.604,0.013,-0.146
+4bea1e30-452d-11e9-b1e4-e5985dca719e,turn the washroom lights on,0,turn,action,0.36,0.63,0.201,0.542,-0.159,-0.088
+4bea1e30-452d-11e9-b1e4-e5985dca719e,turn the washroom lights on,1,the,,0.63,0.73,0.622,0.703,-0.008,-0.027
+4bea1e30-452d-11e9-b1e4-e5985dca719e,turn the washroom lights on,2,washroom,location,0.73,1.34,0.763,1.265,0.033,-0.075
+4bea1e30-452d-11e9-b1e4-e5985dca719e,turn the washroom lights on,3,lights,object,1.34,1.72,1.345,1.687,0.005,-0.033
+4bea1e30-452d-11e9-b1e4-e5985dca719e,turn the washroom lights on,4,on,action,1.83,2.34,1.907,2.209,0.077,-0.131
+e3e679a0-45f4-11e9-aa19-e96346c3828f,set language to chinese,0,set,action,0.39,0.89,0.541,0.742,0.151,-0.148
+e3e679a0-45f4-11e9-aa19-e96346c3828f,set language to chinese,1,language,action,0.89,1.36,0.922,1.343,0.032,-0.017
+e3e679a0-45f4-11e9-aa19-e96346c3828f,set language to chinese,2,to,,1.36,1.47,1.384,1.444,0.024,-0.026
+e3e679a0-45f4-11e9-aa19-e96346c3828f,set language to chinese,3,chinese,object,1.47,2.32,1.524,2.226,0.054,-0.094
+f4bfd4d0-457a-11e9-9600-8f19ade2128c,play music,0,play,action,0.2,0.44,0.181,0.402,-0.019,-0.038
+f4bfd4d0-457a-11e9-9600-8f19ade2128c,play music,1,music,object,0.44,0.93,0.482,0.884,0.042,-0.046
+c7853f20-4541-11e9-b1e4-e5985dca719e,stop music,0,stop,action,0.29,0.79,0.363,0.705,0.073,-0.085
+c7853f20-4541-11e9-b1e4-e5985dca719e,stop music,1,music,object,0.79,1.25,0.806,1.229,0.016,-0.021
+5f742210-4411-11e9-85a0-dd11eb2f13b6,volume up,0,volume,object,0.31,0.86,0.263,0.973,-0.047,0.113
+5f742210-4411-11e9-85a0-dd11eb2f13b6,volume up,1,up,action,0.9,1.32,0.993,1.236,0.093,-0.084
+7a139660-45d7-11e9-81ce-69b74fd7e64e,turn up the heat in the bathroom,0,turn,action,0.05,0.4,0.08,0.342,0.03,-0.058
+7a139660-45d7-11e9-81ce-69b74fd7e64e,turn up the heat in the bathroom,1,up,action,0.43,0.69,0.483,0.603,0.053,-0.087
+7a139660-45d7-11e9-81ce-69b74fd7e64e,turn up the heat in the bathroom,2,the,,0.69,0.77,0.684,0.764,-0.006,-0.006
+7a139660-45d7-11e9-81ce-69b74fd7e64e,turn up the heat in the bathroom,3,heat,object,0.77,1.0,0.825,1.086,0.055,0.086
+7a139660-45d7-11e9-81ce-69b74fd7e64e,turn up the heat in the bathroom,4,in,,1.0,1.36,1.207,1.307,0.207,-0.053
+7a139660-45d7-11e9-81ce-69b74fd7e64e,turn up the heat in the bathroom,5,the,,1.36,1.43,1.368,1.448,0.008,0.018
+7a139660-45d7-11e9-81ce-69b74fd7e64e,turn up the heat in the bathroom,6,bathroom,location,1.43,2.18,1.468,2.011,0.038,-0.169
+4b316980-4451-11e9-beaa-1f3e1eab7bff,turn on the bathroom lights,0,turn,action,0.47,0.65,0.483,0.643,0.013,-0.007
+4b316980-4451-11e9-beaa-1f3e1eab7bff,turn on the bathroom lights,1,on,action,0.65,0.77,0.684,0.764,0.034,-0.006
+4b316980-4451-11e9-beaa-1f3e1eab7bff,turn on the bathroom lights,2,the,,0.77,0.83,0.784,0.845,0.014,0.015
+4b316980-4451-11e9-beaa-1f3e1eab7bff,turn on the bathroom lights,3,bathroom,location,0.83,1.22,0.865,1.186,0.035,-0.034
+4b316980-4451-11e9-beaa-1f3e1eab7bff,turn on the bathroom lights,4,lights,object,1.22,1.73,1.227,1.589,0.007,-0.141
+0990ac50-452a-11e9-a843-8db76f4b5e29,turn up the heat in the washroom,0,turn,action,0.53,0.73,0.544,0.745,0.014,0.015
+0990ac50-452a-11e9-a843-8db76f4b5e29,turn up the heat in the washroom,1,up,action,0.73,0.87,0.745,0.846,0.015,-0.024
+0990ac50-452a-11e9-a843-8db76f4b5e29,turn up the heat in the washroom,2,the,,0.87,0.93,0.866,0.947,-0.004,0.017
+0990ac50-452a-11e9-a843-8db76f4b5e29,turn up the heat in the washroom,3,heat,object,0.93,1.23,0.987,1.209,0.057,-0.021
+0990ac50-452a-11e9-a843-8db76f4b5e29,turn up the heat in the washroom,4,in,,1.23,1.32,1.269,1.31,0.039,-0.01
+0990ac50-452a-11e9-a843-8db76f4b5e29,turn up the heat in the washroom,5,the,,1.32,1.4,1.33,1.41,0.01,0.01
+0990ac50-452a-11e9-a843-8db76f4b5e29,turn up the heat in the washroom,6,washroom,location,1.4,2.07,1.431,1.975,0.031,-0.095
+12b74330-44cf-11e9-a8b6-e96f2628bf65,bring my shoes,0,bring,action,0.33,0.62,0.304,0.567,-0.026,-0.053
+12b74330-44cf-11e9-a8b6-e96f2628bf65,bring my shoes,1,my,,0.62,0.84,0.628,0.811,0.008,-0.029
+12b74330-44cf-11e9-a8b6-e96f2628bf65,bring my shoes,2,shoes,object,0.84,1.36,0.953,1.297,0.113,-0.063
+2152cc20-45f1-11e9-aa19-e96346c3828f,bring me the newspaper,0,bring,action,1.17,1.37,1.163,1.363,-0.007,-0.007
+2152cc20-45f1-11e9-aa19-e96346c3828f,bring me the newspaper,1,me,,1.37,1.5,1.383,1.443,0.013,-0.057
+2152cc20-45f1-11e9-aa19-e96346c3828f,bring me the newspaper,2,the,,1.5,1.6,1.523,1.604,0.023,0.004
+2152cc20-45f1-11e9-aa19-e96346c3828f,bring me the newspaper,3,newspaper,object,1.6,2.21,1.644,2.145,0.044,-0.065
+22c468c0-44d9-11e9-a8b6-e96f2628bf65,start the music,0,start,action,0.81,1.32,0.904,1.345,0.094,0.025
+22c468c0-44d9-11e9-a8b6-e96f2628bf65,start the music,1,the,,1.39,1.49,1.405,1.486,0.015,-0.004
+22c468c0-44d9-11e9-a8b6-e96f2628bf65,start the music,2,music,object,1.49,2.16,1.546,2.108,0.056,-0.052
+6a8a4040-45a0-11e9-bf4b-216bfa333ac2,i need to hear this increase the volume,0,i,,0.5,0.57,0.563,0.583,0.063,0.013
+6a8a4040-45a0-11e9-bf4b-216bfa333ac2,i need to hear this increase the volume,1,need,,0.57,0.74,0.624,0.744,0.054,0.004
+6a8a4040-45a0-11e9-bf4b-216bfa333ac2,i need to hear this increase the volume,2,to,,0.74,0.84,0.764,0.825,0.024,-0.015
+6a8a4040-45a0-11e9-bf4b-216bfa333ac2,i need to hear this increase the volume,3,hear,,0.84,1.03,0.865,1.026,0.025,-0.004
+6a8a4040-45a0-11e9-bf4b-216bfa333ac2,i need to hear this increase the volume,4,this,,1.03,1.31,1.066,1.267,0.036,-0.043
+6a8a4040-45a0-11e9-bf4b-216bfa333ac2,i need to hear this increase the volume,5,increase,action,1.31,1.67,1.368,1.69,0.058,0.02
+6a8a4040-45a0-11e9-bf4b-216bfa333ac2,i need to hear this increase the volume,6,the,,1.67,1.77,1.71,1.79,0.04,0.02
+6a8a4040-45a0-11e9-bf4b-216bfa333ac2,i need to hear this increase the volume,7,volume,object,1.77,2.23,1.81,2.213,0.04,-0.017
+7d4a4850-44cf-11e9-a8b6-e96f2628bf65,make the music softer,0,make,,0.34,0.65,0.343,0.606,0.003,-0.044
+7d4a4850-44cf-11e9-a8b6-e96f2628bf65,make the music softer,1,the,,0.65,0.75,0.666,0.747,0.016,-0.003
+7d4a4850-44cf-11e9-a8b6-e96f2628bf65,make the music softer,2,music,,0.75,1.16,0.807,1.151,0.057,-0.009
+7d4a4850-44cf-11e9-a8b6-e96f2628bf65,make the music softer,3,softer,action+object,1.16,1.73,1.211,1.675,0.051,-0.055
+c5c59b50-4521-11e9-a843-8db76f4b5e29,fetch my shoes,0,fetch,action,0.0,0.38,0.142,0.364,0.142,-0.016
+c5c59b50-4521-11e9-a843-8db76f4b5e29,fetch my shoes,1,my,,0.38,0.52,0.405,0.526,0.025,0.006
+c5c59b50-4521-11e9-a843-8db76f4b5e29,fetch my shoes,2,shoes,object,0.52,1.04,0.587,0.85,0.067,-0.19
+99294ad0-44cf-11e9-a8b6-e96f2628bf65,volume max,0,volume,object,0.5,0.94,0.542,0.944,0.042,0.004
+99294ad0-44cf-11e9-a8b6-e96f2628bf65,volume max,1,max,action,0.94,1.44,0.944,1.245,0.004,-0.195
+2a67df90-45d2-11e9-9992-dfba019cb646,that's too loud,0,that's,,0.42,0.74,0.422,0.683,0.002,-0.057
+2a67df90-45d2-11e9-9992-dfba019cb646,that's too loud,1,too,action,0.74,0.95,0.763,0.944,0.023,-0.006
+2a67df90-45d2-11e9-9992-dfba019cb646,that's too loud,2,loud,action+object,0.95,1.52,0.984,1.385,0.034,-0.135
+8d8f7a10-4627-11e9-bc65-55b32b211b66,turn off the lights,0,turn,action,0.49,0.67,0.503,0.664,0.013,-0.006
+8d8f7a10-4627-11e9-bc65-55b32b211b66,turn off the lights,1,off,action,0.67,0.86,0.725,0.826,0.055,-0.034
+8d8f7a10-4627-11e9-bc65-55b32b211b66,turn off the lights,2,the,,0.86,0.94,0.866,0.946,0.006,0.006
+8d8f7a10-4627-11e9-bc65-55b32b211b66,turn off the lights,3,lights,object,0.94,1.32,1.007,1.268,0.067,-0.052
+e25070c0-457a-11e9-9600-8f19ade2128c,turn down the heat in the bathroom,0,turn,action,0.3,0.55,0.303,0.525,0.003,-0.025
+e25070c0-457a-11e9-9600-8f19ade2128c,turn down the heat in the bathroom,1,down,action,0.55,0.81,0.586,0.787,0.036,-0.023
+e25070c0-457a-11e9-9600-8f19ade2128c,turn down the heat in the bathroom,2,the,,0.81,0.88,0.828,0.888,0.018,0.008
+e25070c0-457a-11e9-9600-8f19ade2128c,turn down the heat in the bathroom,3,heat,object,0.88,1.14,0.929,1.111,0.049,-0.029
+e25070c0-457a-11e9-9600-8f19ade2128c,turn down the heat in the bathroom,4,in,,1.14,1.2,1.171,1.232,0.031,0.032
+e25070c0-457a-11e9-9600-8f19ade2128c,turn down the heat in the bathroom,5,the,,1.2,1.27,1.232,1.292,0.032,0.022
+e25070c0-457a-11e9-9600-8f19ade2128c,turn down the heat in the bathroom,6,bathroom,location,1.27,1.88,1.333,1.837,0.063,-0.043
+33368f10-454e-11e9-aa52-bf2189a03a60,switch the bedroom lights off,0,switch,action,0.36,0.72,0.421,0.682,0.061,-0.038
+33368f10-454e-11e9-aa52-bf2189a03a60,switch the bedroom lights off,1,the,,0.72,0.81,0.742,0.802,0.022,-0.008
+33368f10-454e-11e9-aa52-bf2189a03a60,switch the bedroom lights off,2,bedroom,location,0.81,1.16,0.842,1.163,0.032,0.003
+33368f10-454e-11e9-aa52-bf2189a03a60,switch the bedroom lights off,3,lights,object,1.16,1.46,1.203,1.463,0.043,0.003
+33368f10-454e-11e9-aa52-bf2189a03a60,switch the bedroom lights off,4,off,action,1.46,1.89,1.544,1.764,0.084,-0.126
+76f60320-455d-11e9-aa52-bf2189a03a60,switch the language,0,switch,action,0.22,0.73,0.303,0.647,0.083,-0.083
+76f60320-455d-11e9-aa52-bf2189a03a60,switch the language,1,the,,0.73,0.87,0.769,0.87,0.039,-0.0
+76f60320-455d-11e9-aa52-bf2189a03a60,switch the language,2,language,action,0.87,1.55,0.931,1.477,0.061,-0.073
+9739a060-45ee-11e9-aa19-e96346c3828f,make the music louder,0,make,,0.38,0.64,0.403,0.604,0.023,-0.036
+9739a060-45ee-11e9-aa19-e96346c3828f,make the music louder,1,the,,0.64,0.7,0.644,0.725,0.004,0.025
+9739a060-45ee-11e9-aa19-e96346c3828f,make the music louder,2,music,,0.7,1.09,0.745,1.067,0.045,-0.023
+9739a060-45ee-11e9-aa19-e96346c3828f,make the music louder,3,louder,action+object,1.09,1.58,1.147,1.469,0.057,-0.111
+ed2492d0-446a-11e9-beaa-1f3e1eab7bff,turn sound up,0,turn,action,0.51,0.77,0.525,0.747,0.015,-0.023
+ed2492d0-446a-11e9-beaa-1f3e1eab7bff,turn sound up,1,sound,object,0.77,1.13,0.848,1.13,0.078,0.0
+ed2492d0-446a-11e9-beaa-1f3e1eab7bff,turn sound up,2,up,action,1.13,1.39,1.191,1.332,0.061,-0.058
+df822300-45d1-11e9-9992-dfba019cb646,turn it up,0,turn,action,0.34,0.57,0.364,0.566,0.024,-0.004
+df822300-45d1-11e9-9992-dfba019cb646,turn it up,1,it,,0.57,0.69,0.606,0.687,0.036,-0.003
+df822300-45d1-11e9-9992-dfba019cb646,turn it up,2,up,action,0.69,1.01,0.768,0.909,0.078,-0.101
+cd03bdb0-4577-11e9-9600-8f19ade2128c,bring newspaper,0,bring,action,0.21,0.64,0.264,0.568,0.054,-0.072
+cd03bdb0-4577-11e9-9600-8f19ade2128c,bring newspaper,1,newspaper,object,0.64,1.31,0.649,1.258,0.009,-0.052
+75a98150-45de-11e9-81ce-69b74fd7e64e,turn the heat up,0,turn,action,0.7,1.0,0.723,0.964,0.023,-0.036
+75a98150-45de-11e9-81ce-69b74fd7e64e,turn the heat up,1,the,,1.0,1.06,1.004,1.064,0.004,0.004
+75a98150-45de-11e9-81ce-69b74fd7e64e,turn the heat up,2,heat,object,1.06,1.31,1.124,1.305,0.064,-0.005
+75a98150-45de-11e9-81ce-69b74fd7e64e,turn the heat up,3,up,action,1.31,1.6,1.365,1.506,0.055,-0.094
+bffa98a0-45d6-11e9-81ce-69b74fd7e64e,increase the heating,0,increase,action,0.51,1.12,0.542,1.084,0.032,-0.036
+bffa98a0-45d6-11e9-81ce-69b74fd7e64e,increase the heating,1,the,,1.12,1.2,1.124,1.205,0.004,0.005
+bffa98a0-45d6-11e9-81ce-69b74fd7e64e,increase the heating,2,heating,object,1.2,1.84,1.265,1.707,0.065,-0.133
+261359e0-45cf-11e9-9992-dfba019cb646,volume lower,0,volume,object,0.09,0.47,0.1,0.502,0.01,0.032
+261359e0-45cf-11e9-9992-dfba019cb646,volume lower,1,lower,action,0.47,0.86,0.502,0.783,0.032,-0.077
+9872dff0-457b-11e9-9600-8f19ade2128c,turn off the music,0,turn,action,0.37,0.57,0.382,0.563,0.012,-0.007
+9872dff0-457b-11e9-9600-8f19ade2128c,turn off the music,1,off,action,0.57,0.81,0.623,0.744,0.053,-0.066
+9872dff0-457b-11e9-9600-8f19ade2128c,turn off the music,2,the,,0.81,0.89,0.824,0.905,0.014,0.015
+9872dff0-457b-11e9-9600-8f19ade2128c,turn off the music,3,music,object,0.89,1.42,0.945,1.307,0.055,-0.113
+36917670-45e9-11e9-b578-494a5b19ab8b,washroom lights off,0,washroom,location,0.29,0.79,0.323,0.766,0.033,-0.024
+36917670-45e9-11e9-b578-494a5b19ab8b,washroom lights off,1,lights,object,0.79,1.15,0.826,1.149,0.036,-0.001
+36917670-45e9-11e9-b578-494a5b19ab8b,washroom lights off,2,off,action,1.15,1.5,1.25,1.492,0.1,-0.008
+ff9cf980-4518-11e9-9035-7943ec3b842a,washroom heat down,0,washroom,location,0.33,0.77,0.362,0.745,0.032,-0.025
+ff9cf980-4518-11e9-9035-7943ec3b842a,washroom heat down,1,heat,object,0.77,1.03,0.825,1.006,0.055,-0.024
+ff9cf980-4518-11e9-9035-7943ec3b842a,washroom heat down,2,down,action,1.03,1.47,1.067,1.368,0.037,-0.102
+7c8959f0-452a-11e9-a843-8db76f4b5e29,kitchen lights off,0,kitchen,location,0.36,0.65,0.344,0.627,-0.016,-0.023
+7c8959f0-452a-11e9-a843-8db76f4b5e29,kitchen lights off,1,lights,object,0.65,0.91,0.668,0.951,0.018,0.041
+7c8959f0-452a-11e9-a843-8db76f4b5e29,kitchen lights off,2,off,action,0.97,1.29,1.052,1.214,0.082,-0.076
+054bef60-457a-11e9-9600-8f19ade2128c,turn sound down,0,turn,action,0.35,0.63,0.362,0.583,0.012,-0.047
+054bef60-457a-11e9-9600-8f19ade2128c,turn sound down,1,sound,object,0.63,1.06,0.684,1.026,0.054,-0.034
+054bef60-457a-11e9-9600-8f19ade2128c,turn sound down,2,down,action,1.06,1.43,1.086,1.367,0.026,-0.063
+5d6c95b0-45e7-11e9-b578-494a5b19ab8b,open language settings,0,open,action,0.49,0.88,0.544,0.786,0.054,-0.094
+5d6c95b0-45e7-11e9-b578-494a5b19ab8b,open language settings,1,language,action,0.88,1.36,0.887,1.33,0.007,-0.03
+5d6c95b0-45e7-11e9-b578-494a5b19ab8b,open language settings,2,settings,action,1.36,2.08,1.391,1.915,0.031,-0.165
+fc05c510-4480-11e9-a9a5-5dbec3b8816a,decrease the temperature in the bedroom,0,decrease,action,0.46,0.77,0.465,0.749,0.005,-0.021
+fc05c510-4480-11e9-a9a5-5dbec3b8816a,decrease the temperature in the bedroom,1,the,,0.77,0.84,0.749,0.829,-0.021,-0.011
+fc05c510-4480-11e9-a9a5-5dbec3b8816a,decrease the temperature in the bedroom,2,temperature,object,0.84,1.15,0.89,1.194,0.05,0.044
+fc05c510-4480-11e9-a9a5-5dbec3b8816a,decrease the temperature in the bedroom,3,in,,1.15,1.21,1.194,1.234,0.044,0.024
+fc05c510-4480-11e9-a9a5-5dbec3b8816a,decrease the temperature in the bedroom,4,the,,1.21,1.28,1.234,1.295,0.024,0.015
+fc05c510-4480-11e9-a9a5-5dbec3b8816a,decrease the temperature in the bedroom,5,bedroom,location,1.28,1.78,1.315,1.679,0.035,-0.101
+698b2bf0-4541-11e9-b1e4-e5985dca719e,turn the heat up in the bathroom,0,turn,action,0.35,0.63,0.363,0.605,0.013,-0.025
+698b2bf0-4541-11e9-b1e4-e5985dca719e,turn the heat up in the bathroom,1,the,,0.63,0.7,0.645,0.705,0.015,0.005
+698b2bf0-4541-11e9-b1e4-e5985dca719e,turn the heat up in the bathroom,2,heat,object,0.7,0.96,0.766,0.967,0.066,0.007
+698b2bf0-4541-11e9-b1e4-e5985dca719e,turn the heat up in the bathroom,3,up,action,0.96,1.14,1.008,1.108,0.048,-0.032
+698b2bf0-4541-11e9-b1e4-e5985dca719e,turn the heat up in the bathroom,4,in,,1.14,1.22,1.149,1.209,0.009,-0.011
+698b2bf0-4541-11e9-b1e4-e5985dca719e,turn the heat up in the bathroom,5,the,,1.22,1.3,1.229,1.31,0.009,0.01
+698b2bf0-4541-11e9-b1e4-e5985dca719e,turn the heat up in the bathroom,6,bathroom,location,1.3,1.88,1.33,1.794,0.03,-0.086
+ad173160-44f7-11e9-a1ea-79ca03012c0e,i need volume,0,i,,0.46,0.55,0.548,0.568,0.088,0.018
+ad173160-44f7-11e9-a1ea-79ca03012c0e,i need volume,1,need,action,0.55,0.74,0.588,0.75,0.038,0.01
+ad173160-44f7-11e9-a1ea-79ca03012c0e,i need volume,2,volume,object,0.74,1.13,0.771,1.095,0.031,-0.035
+d0c35d90-4552-11e9-aa52-bf2189a03a60,change the language,0,change,action,0.58,1.06,0.625,0.968,0.045,-0.092
+d0c35d90-4552-11e9-aa52-bf2189a03a60,change the language,1,the,,1.06,1.14,1.068,1.149,0.008,0.009
+d0c35d90-4552-11e9-aa52-bf2189a03a60,change the language,2,language,action,1.14,1.88,1.189,1.693,0.049,-0.187
+b05f6140-4528-11e9-a843-8db76f4b5e29,that's too quiet,0,that's,,0.43,0.8,0.423,0.785,-0.007,-0.015
+b05f6140-4528-11e9-a843-8db76f4b5e29,that's too quiet,1,too,action,0.8,1.17,0.865,1.086,0.065,-0.084
+b05f6140-4528-11e9-a843-8db76f4b5e29,that's too quiet,2,quiet,action+object,1.21,1.74,1.207,1.71,-0.003,-0.03
+73c54d80-4519-11e9-9035-7943ec3b842a,set my device to chinese,0,set,action,0.52,0.77,0.602,0.763,0.082,-0.007
+73c54d80-4519-11e9-9035-7943ec3b842a,set my device to chinese,1,my,,0.77,0.92,0.823,0.924,0.053,0.004
+73c54d80-4519-11e9-9035-7943ec3b842a,set my device to chinese,2,device,,0.92,1.32,0.964,1.325,0.044,0.005
+73c54d80-4519-11e9-9035-7943ec3b842a,set my device to chinese,3,to,,1.32,1.43,1.345,1.406,0.025,-0.024
+73c54d80-4519-11e9-9035-7943ec3b842a,set my device to chinese,4,chinese,object,1.43,2.09,1.486,2.068,0.056,-0.022
+24457990-44d0-11e9-a8b6-e96f2628bf65,increase the temperature in the bedroom,0,increase,action,0.37,0.8,0.402,0.783,0.032,-0.017
+24457990-44d0-11e9-a8b6-e96f2628bf65,increase the temperature in the bedroom,1,the,,0.8,0.87,0.823,0.883,0.023,0.013
+24457990-44d0-11e9-a8b6-e96f2628bf65,increase the temperature in the bedroom,2,temperature,object,0.87,1.4,0.944,1.426,0.074,0.026
+24457990-44d0-11e9-a8b6-e96f2628bf65,increase the temperature in the bedroom,3,in,,1.4,1.57,1.506,1.566,0.106,-0.004
+24457990-44d0-11e9-a8b6-e96f2628bf65,increase the temperature in the bedroom,4,the,,1.57,1.63,1.586,1.667,0.016,0.037
+24457990-44d0-11e9-a8b6-e96f2628bf65,increase the temperature in the bedroom,5,bedroom,location,1.63,2.31,1.687,2.128,0.057,-0.182
+7b820cd0-450e-11e9-9539-7f047cfe24d1,turn the volume down,0,turn,action,0.32,0.66,0.301,0.602,-0.019,-0.058
+7b820cd0-450e-11e9-9539-7f047cfe24d1,turn the volume down,1,the,,0.66,0.81,0.663,0.763,0.003,-0.047
+7b820cd0-450e-11e9-9539-7f047cfe24d1,turn the volume down,2,volume,object,0.81,1.28,0.843,1.325,0.033,0.045
+7b820cd0-450e-11e9-9539-7f047cfe24d1,turn the volume down,3,down,action,1.28,1.6,1.325,1.506,0.045,-0.094
+39cbd990-45ec-11e9-aa19-e96346c3828f,turn the lamp on,0,turn,action,0.57,0.78,0.542,0.743,-0.028,-0.037
+39cbd990-45ec-11e9-aa19-e96346c3828f,turn the lamp on,1,the,,0.78,0.87,0.783,0.863,0.003,-0.007
+39cbd990-45ec-11e9-aa19-e96346c3828f,turn the lamp on,2,lamp,object,0.87,1.18,0.904,1.165,0.034,-0.015
+39cbd990-45ec-11e9-aa19-e96346c3828f,turn the lamp on,3,on,action,1.18,1.53,1.305,1.466,0.125,-0.064
+fbfe2670-459d-11e9-bf4b-216bfa333ac2,turn up the washroom temperature,0,turn,action,0.44,0.6,0.443,0.605,0.003,0.005
+fbfe2670-459d-11e9-bf4b-216bfa333ac2,turn up the washroom temperature,1,up,action,0.6,0.73,0.625,0.706,0.025,-0.024
+fbfe2670-459d-11e9-bf4b-216bfa333ac2,turn up the washroom temperature,2,the,,0.73,0.82,0.746,0.826,0.016,0.006
+fbfe2670-459d-11e9-bf4b-216bfa333ac2,turn up the washroom temperature,3,washroom,location,0.82,1.31,0.867,1.27,0.047,-0.04
+fbfe2670-459d-11e9-bf4b-216bfa333ac2,turn up the washroom temperature,4,temperature,object,1.31,2.0,1.371,1.834,0.061,-0.166
+ec91e610-45e6-11e9-b578-494a5b19ab8b,turn the temperature down in the washroom,0,turn,action,0.32,0.55,0.341,0.542,0.021,-0.008
+ec91e610-45e6-11e9-b578-494a5b19ab8b,turn the temperature down in the washroom,1,the,,0.55,0.62,0.562,0.643,0.012,0.023
+ec91e610-45e6-11e9-b578-494a5b19ab8b,turn the temperature down in the washroom,2,temperature,object,0.62,1.08,0.683,1.124,0.063,0.044
+ec91e610-45e6-11e9-b578-494a5b19ab8b,turn the temperature down in the washroom,3,down,action,1.08,1.35,1.144,1.325,0.064,-0.025
+ec91e610-45e6-11e9-b578-494a5b19ab8b,turn the temperature down in the washroom,4,in,,1.35,1.43,1.365,1.426,0.015,-0.004
+ec91e610-45e6-11e9-b578-494a5b19ab8b,turn the temperature down in the washroom,5,the,,1.43,1.52,1.426,1.506,-0.004,-0.014
+ec91e610-45e6-11e9-b578-494a5b19ab8b,turn the temperature down in the washroom,6,washroom,location,1.52,2.21,1.546,2.048,0.026,-0.162
+6dfc7a50-44f5-11e9-a1ea-79ca03012c0e,bathroom lights on,0,bathroom,location,0.41,0.74,0.424,0.787,0.014,0.047
+6dfc7a50-44f5-11e9-a1ea-79ca03012c0e,bathroom lights on,1,lights,object,0.74,1.0,0.828,1.05,0.088,0.05
+6dfc7a50-44f5-11e9-a1ea-79ca03012c0e,bathroom lights on,2,on,action,1.0,1.28,1.05,1.211,0.05,-0.069
+d81f3e50-45ee-11e9-aa19-e96346c3828f,turn the bathroom lights on,0,turn,action,1.1,1.28,1.108,1.269,0.008,-0.011
+d81f3e50-45ee-11e9-aa19-e96346c3828f,turn the bathroom lights on,1,the,,1.28,1.35,1.309,1.37,0.029,0.02
+d81f3e50-45ee-11e9-aa19-e96346c3828f,turn the bathroom lights on,2,bathroom,location,1.35,1.84,1.39,1.793,0.04,-0.047
+d81f3e50-45ee-11e9-aa19-e96346c3828f,turn the bathroom lights on,3,lights,object,1.84,2.13,1.853,2.135,0.013,0.005
+d81f3e50-45ee-11e9-aa19-e96346c3828f,turn the bathroom lights on,4,on,action,2.13,2.52,2.276,2.457,0.146,-0.063
+2ca84560-45a0-11e9-bf4b-216bfa333ac2,turn the bedroom lights off,0,turn,action,0.35,0.53,0.364,0.526,0.014,-0.004
+2ca84560-45a0-11e9-bf4b-216bfa333ac2,turn the bedroom lights off,1,the,,0.53,0.6,0.546,0.627,0.016,0.027
+2ca84560-45a0-11e9-bf4b-216bfa333ac2,turn the bedroom lights off,2,bedroom,location,0.6,1.02,0.647,1.012,0.047,-0.008
+2ca84560-45a0-11e9-bf4b-216bfa333ac2,turn the bedroom lights off,3,lights,object,1.02,1.31,1.072,1.315,0.052,0.005
+2ca84560-45a0-11e9-bf4b-216bfa333ac2,turn the bedroom lights off,4,off,action,1.31,1.62,1.376,1.538,0.066,-0.082
+ef6fd3a0-4470-11e9-a9a5-5dbec3b8816a,turn up the temperature in the kitchen,0,turn,action,0.4,0.66,0.403,0.625,0.003,-0.035
+ef6fd3a0-4470-11e9-a9a5-5dbec3b8816a,turn up the temperature in the kitchen,1,up,action,0.66,0.78,0.665,0.745,0.005,-0.035
+ef6fd3a0-4470-11e9-a9a5-5dbec3b8816a,turn up the temperature in the kitchen,2,the,,0.78,0.89,0.806,0.887,0.026,-0.003
+ef6fd3a0-4470-11e9-a9a5-5dbec3b8816a,turn up the temperature in the kitchen,3,temperature,object,0.89,1.54,0.947,1.632,0.057,0.092
+ef6fd3a0-4470-11e9-a9a5-5dbec3b8816a,turn up the temperature in the kitchen,4,in,,1.54,1.77,1.672,1.753,0.132,-0.017
+ef6fd3a0-4470-11e9-a9a5-5dbec3b8816a,turn up the temperature in the kitchen,5,the,,1.77,1.89,1.793,1.874,0.023,-0.016
+ef6fd3a0-4470-11e9-a9a5-5dbec3b8816a,turn up the temperature in the kitchen,6,kitchen,location,1.89,2.52,1.934,2.398,0.044,-0.122
+a1d67fa0-44fb-11e9-a1ea-79ca03012c0e,stop the music,0,stop,action,0.18,0.57,0.261,0.522,0.081,-0.048
+a1d67fa0-44fb-11e9-a1ea-79ca03012c0e,stop the music,1,the,,0.57,0.66,0.582,0.643,0.012,-0.017
+a1d67fa0-44fb-11e9-a1ea-79ca03012c0e,stop the music,2,music,object,0.66,1.18,0.683,1.104,0.023,-0.076
+d672ca10-452e-11e9-b1e4-e5985dca719e,it's too loud turn it down,0,it's,,0.19,0.29,0.181,0.361,-0.009,0.071
+d672ca10-452e-11e9-b1e4-e5985dca719e,it's too loud turn it down,1,too,,0.29,0.61,0.442,0.582,0.152,-0.028
+d672ca10-452e-11e9-b1e4-e5985dca719e,it's too loud turn it down,2,loud,object,0.61,0.98,0.643,0.924,0.033,-0.056
+d672ca10-452e-11e9-b1e4-e5985dca719e,it's too loud turn it down,3,turn,action,0.98,1.18,0.984,1.165,0.004,-0.015
+d672ca10-452e-11e9-b1e4-e5985dca719e,it's too loud turn it down,4,it,,1.18,1.32,1.205,1.285,0.025,-0.035
+d672ca10-452e-11e9-b1e4-e5985dca719e,it's too loud turn it down,5,down,action,1.32,1.76,1.325,1.687,0.005,-0.073
+cd7b1060-4552-11e9-aa52-bf2189a03a60,use a different language,0,use,action,0.53,0.8,0.624,0.785,0.094,-0.015
+cd7b1060-4552-11e9-aa52-bf2189a03a60,use a different language,1,a,,0.8,0.88,0.845,0.865,0.045,-0.015
+cd7b1060-4552-11e9-aa52-bf2189a03a60,use a different language,2,different,action,0.88,1.2,0.905,1.207,0.025,0.007
+cd7b1060-4552-11e9-aa52-bf2189a03a60,use a different language,3,language,action,1.2,1.86,1.227,1.67,0.027,-0.19
+bb973730-4515-11e9-9035-7943ec3b842a,stop,0,stop,action+object,0.16,0.86,0.202,0.567,0.042,-0.293
+c0f44650-44e3-11e9-bb82-bdba769643e7,louder phone,0,louder,action+object,0.84,1.26,0.885,1.248,0.045,-0.012
+c0f44650-44e3-11e9-bb82-bdba769643e7,louder phone,1,phone,,1.26,1.79,1.328,1.69,0.068,-0.1
+706f0440-45e2-11e9-81ce-69b74fd7e64e,volume mute,0,volume,object,0.26,0.85,0.362,0.886,0.102,0.036
+706f0440-45e2-11e9-81ce-69b74fd7e64e,volume mute,1,mute,action,0.85,1.29,0.886,1.208,0.036,-0.082
+935b6f50-453f-11e9-b1e4-e5985dca719e,pause,0,pause,action+object,0.27,0.76,0.262,0.704,-0.008,-0.056
+00f71090-45f0-11e9-aa19-e96346c3828f,could you decrease the heating,0,could,,0.39,0.6,0.402,0.582,0.012,-0.018
+00f71090-45f0-11e9-aa19-e96346c3828f,could you decrease the heating,1,you,,0.6,0.7,0.602,0.683,0.002,-0.017
+00f71090-45f0-11e9-aa19-e96346c3828f,could you decrease the heating,2,decrease,action,0.7,1.17,0.743,1.165,0.043,-0.005
+00f71090-45f0-11e9-aa19-e96346c3828f,could you decrease the heating,3,the,,1.17,1.24,1.165,1.245,-0.005,0.005
+00f71090-45f0-11e9-aa19-e96346c3828f,could you decrease the heating,4,heating,object,1.24,1.69,1.285,1.586,0.045,-0.104
+029c6f10-45e3-11e9-81ce-69b74fd7e64e,turn the washroom lights off,0,turn,action,0.58,0.84,0.604,0.805,0.024,-0.035
+029c6f10-45e3-11e9-81ce-69b74fd7e64e,turn the washroom lights off,1,the,,0.84,0.91,0.845,0.925,0.005,0.015
+029c6f10-45e3-11e9-81ce-69b74fd7e64e,turn the washroom lights off,2,washroom,location,0.91,1.38,0.966,1.388,0.056,0.008
+029c6f10-45e3-11e9-81ce-69b74fd7e64e,turn the washroom lights off,3,lights,object,1.38,1.69,1.428,1.69,0.048,0.0
+029c6f10-45e3-11e9-81ce-69b74fd7e64e,turn the washroom lights off,4,off,action,1.69,2.16,1.771,1.952,0.081,-0.208
+de519780-44fb-11e9-a1ea-79ca03012c0e,switch on the lights in the bedroom,0,switch,action,0.26,0.61,0.323,0.585,0.063,-0.025
+de519780-44fb-11e9-a1ea-79ca03012c0e,switch on the lights in the bedroom,1,on,action,0.61,0.75,0.645,0.726,0.035,-0.024
+de519780-44fb-11e9-a1ea-79ca03012c0e,switch on the lights in the bedroom,2,the,,0.75,0.83,0.746,0.827,-0.004,-0.003
+de519780-44fb-11e9-a1ea-79ca03012c0e,switch on the lights in the bedroom,3,lights,object,0.83,1.17,0.887,1.15,0.057,-0.02
+de519780-44fb-11e9-a1ea-79ca03012c0e,switch on the lights in the bedroom,4,in,,1.17,1.24,1.19,1.23,0.02,-0.01
+de519780-44fb-11e9-a1ea-79ca03012c0e,switch on the lights in the bedroom,5,the,,1.24,1.32,1.251,1.331,0.011,0.011
+de519780-44fb-11e9-a1ea-79ca03012c0e,switch on the lights in the bedroom,6,bedroom,location,1.32,1.83,1.351,1.755,0.031,-0.075
+442bc950-4519-11e9-9035-7943ec3b842a,bring me my shoes,0,bring,action,0.34,0.52,0.342,0.523,0.002,0.003
+442bc950-4519-11e9-9035-7943ec3b842a,bring me my shoes,1,me,,0.52,0.64,0.543,0.603,0.023,-0.037
+442bc950-4519-11e9-9035-7943ec3b842a,bring me my shoes,2,my,,0.64,0.79,0.684,0.824,0.044,0.034
+442bc950-4519-11e9-9035-7943ec3b842a,bring me my shoes,3,shoes,object,0.79,1.3,0.865,1.206,0.075,-0.094
+63b38fd0-45da-11e9-81ce-69b74fd7e64e,bring socks,0,bring,action,0.47,0.79,0.462,0.743,-0.008,-0.047
+63b38fd0-45da-11e9-81ce-69b74fd7e64e,bring socks,1,socks,object,0.79,1.53,0.904,1.365,0.114,-0.165
+bf2866b0-4535-11e9-b1e4-e5985dca719e,set my phone's language to german,0,set,action,0.59,0.91,0.703,0.863,0.113,-0.047
+bf2866b0-4535-11e9-b1e4-e5985dca719e,set my phone's language to german,1,my,,0.91,1.05,0.924,1.044,0.014,-0.006
+bf2866b0-4535-11e9-b1e4-e5985dca719e,set my phone's language to german,2,phone's,,1.05,1.68,1.185,1.606,0.135,-0.074
+bf2866b0-4535-11e9-b1e4-e5985dca719e,set my phone's language to german,3,language,action,1.68,2.11,1.667,2.108,-0.013,-0.002
+bf2866b0-4535-11e9-b1e4-e5985dca719e,set my phone's language to german,4,to,,2.11,2.22,2.148,2.209,0.038,-0.011
+bf2866b0-4535-11e9-b1e4-e5985dca719e,set my phone's language to german,5,german,object,2.22,2.7,2.289,2.65,0.069,-0.05
+cb00cdf0-4518-11e9-9035-7943ec3b842a,turn the lights on in the kitchen,0,turn,action,0.8,0.97,0.806,0.948,0.006,-0.022
+cb00cdf0-4518-11e9-9035-7943ec3b842a,turn the lights on in the kitchen,1,the,,0.97,1.06,0.988,1.048,0.018,-0.012
+cb00cdf0-4518-11e9-9035-7943ec3b842a,turn the lights on in the kitchen,2,lights,object,1.06,1.34,1.089,1.31,0.029,-0.03
+cb00cdf0-4518-11e9-9035-7943ec3b842a,turn the lights on in the kitchen,3,on,action,1.34,1.45,1.351,1.431,0.011,-0.019
+cb00cdf0-4518-11e9-9035-7943ec3b842a,turn the lights on in the kitchen,4,in,,1.45,1.49,1.431,1.472,-0.019,-0.018
+cb00cdf0-4518-11e9-9035-7943ec3b842a,turn the lights on in the kitchen,5,the,,1.49,1.57,1.492,1.572,0.002,0.002
+cb00cdf0-4518-11e9-9035-7943ec3b842a,turn the lights on in the kitchen,6,kitchen,location,1.57,2.04,1.613,1.976,0.043,-0.064
+c2311cf0-45b0-11e9-bf4b-216bfa333ac2,volume down,0,volume,object,0.3,0.71,0.303,0.707,0.003,-0.003
+c2311cf0-45b0-11e9-bf4b-216bfa333ac2,volume down,1,down,action,0.71,1.16,0.748,1.051,0.038,-0.109
+d9141090-4528-11e9-a843-8db76f4b5e29,turn on the kitchen lights,0,turn,action,0.47,0.73,0.481,0.721,0.011,-0.009
+d9141090-4528-11e9-a843-8db76f4b5e29,turn on the kitchen lights,1,on,action,0.73,0.96,0.822,0.922,0.092,-0.038
+d9141090-4528-11e9-a843-8db76f4b5e29,turn on the kitchen lights,2,the,,0.96,1.03,0.962,1.022,0.002,-0.008
+d9141090-4528-11e9-a843-8db76f4b5e29,turn on the kitchen lights,3,kitchen,location,1.03,1.41,1.082,1.383,0.052,-0.027
+d9141090-4528-11e9-a843-8db76f4b5e29,turn on the kitchen lights,4,lights,object,1.41,1.95,1.423,1.844,0.013,-0.106
+cf899190-44f0-11e9-a1ea-79ca03012c0e,turn the lights off,0,turn,action,0.47,0.68,0.486,0.688,0.016,0.008
+cf899190-44f0-11e9-a1ea-79ca03012c0e,turn the lights off,1,the,,0.68,0.76,0.688,0.749,0.008,-0.011
+cf899190-44f0-11e9-a1ea-79ca03012c0e,turn the lights off,2,lights,object,0.76,1.06,0.809,1.052,0.049,-0.008
+cf899190-44f0-11e9-a1ea-79ca03012c0e,turn the lights off,3,off,action,1.06,1.51,1.153,1.396,0.093,-0.114
+150e0e20-45c4-11e9-8ec0-7bf21d1cfe30,pause the music,0,pause,action,0.65,0.87,0.626,0.929,-0.024,0.059
+150e0e20-45c4-11e9-8ec0-7bf21d1cfe30,pause the music,1,the,,0.87,0.94,0.969,1.07,0.099,0.13
+150e0e20-45c4-11e9-8ec0-7bf21d1cfe30,pause the music,2,music,object,0.94,1.51,1.07,1.454,0.13,-0.056
+3c1569c0-454f-11e9-aa52-bf2189a03a60,turn up the temperature,0,turn,action,0.49,0.68,0.505,0.687,0.015,0.007
+3c1569c0-454f-11e9-aa52-bf2189a03a60,turn up the temperature,1,up,action,0.68,0.83,0.728,0.808,0.048,-0.022
+3c1569c0-454f-11e9-aa52-bf2189a03a60,turn up the temperature,2,the,,0.83,0.93,0.849,0.93,0.019,-0.0
+3c1569c0-454f-11e9-aa52-bf2189a03a60,turn up the temperature,3,temperature,object,0.93,1.58,0.97,1.496,0.04,-0.084
+e37ac2c0-4534-11e9-b1e4-e5985dca719e,get me some juice,0,get,action,0.49,0.76,0.526,0.708,0.036,-0.052
+e37ac2c0-4534-11e9-b1e4-e5985dca719e,get me some juice,1,me,,0.76,0.84,0.769,0.83,0.009,-0.01
+e37ac2c0-4534-11e9-b1e4-e5985dca719e,get me some juice,2,some,,0.84,1.08,0.89,1.093,0.05,0.013
+e37ac2c0-4534-11e9-b1e4-e5985dca719e,get me some juice,3,juice,object,1.08,1.46,1.093,1.457,0.013,-0.003
+4ceaf080-45ea-11e9-b578-494a5b19ab8b,set language to english,0,set,action,0.39,0.67,0.486,0.647,0.096,-0.023
+4ceaf080-45ea-11e9-b578-494a5b19ab8b,set language to english,1,language,action,0.67,1.02,0.688,1.032,0.018,0.012
+4ceaf080-45ea-11e9-b578-494a5b19ab8b,set language to english,2,to,,1.02,1.12,1.052,1.113,0.032,-0.007
+4ceaf080-45ea-11e9-b578-494a5b19ab8b,set language to english,3,english,object,1.12,1.72,1.234,1.619,0.114,-0.101
+a2922650-452e-11e9-b1e4-e5985dca719e,make it hotter,0,make,,0.46,0.67,0.483,0.664,0.023,-0.006
+a2922650-452e-11e9-b1e4-e5985dca719e,make it hotter,1,it,,0.67,0.78,0.685,0.765,0.015,-0.015
+a2922650-452e-11e9-b1e4-e5985dca719e,make it hotter,2,hotter,action+object,0.78,1.2,0.805,1.148,0.025,-0.052
+e01b3ea0-45e5-11e9-b578-494a5b19ab8b,turn the heat down,0,turn,action,0.47,0.78,0.484,0.726,0.014,-0.054
+e01b3ea0-45e5-11e9-b578-494a5b19ab8b,turn the heat down,1,the,,0.78,0.84,0.766,0.847,-0.014,0.007
+e01b3ea0-45e5-11e9-b578-494a5b19ab8b,turn the heat down,2,heat,object,0.84,1.12,0.887,1.089,0.047,-0.031
+e01b3ea0-45e5-11e9-b578-494a5b19ab8b,turn the heat down,3,down,action,1.12,1.54,1.15,1.452,0.03,-0.088
+b56a8a80-45e0-11e9-81ce-69b74fd7e64e,ok now switch the main language to korean,0,ok,,0.47,0.81,0.503,0.603,0.033,-0.207
+b56a8a80-45e0-11e9-81ce-69b74fd7e64e,ok now switch the main language to korean,1,now,,0.81,0.96,0.845,0.985,0.035,0.025
+b56a8a80-45e0-11e9-81ce-69b74fd7e64e,ok now switch the main language to korean,2,switch,action,0.96,1.34,1.046,1.307,0.086,-0.033
+b56a8a80-45e0-11e9-81ce-69b74fd7e64e,ok now switch the main language to korean,3,the,,1.34,1.42,1.367,1.448,0.027,0.028
+b56a8a80-45e0-11e9-81ce-69b74fd7e64e,ok now switch the main language to korean,4,main,,1.42,1.64,1.468,1.629,0.048,-0.011
+b56a8a80-45e0-11e9-81ce-69b74fd7e64e,ok now switch the main language to korean,5,language,action,1.64,2.12,1.649,2.071,0.009,-0.049
+b56a8a80-45e0-11e9-81ce-69b74fd7e64e,ok now switch the main language to korean,6,to,,2.12,2.27,2.151,2.232,0.031,-0.038
+b56a8a80-45e0-11e9-81ce-69b74fd7e64e,ok now switch the main language to korean,7,korean,object,2.27,3.04,2.332,2.815,0.062,-0.225
+041eeba0-457b-11e9-9600-8f19ade2128c,fetch the newspaper,0,fetch,action,0.34,0.66,0.322,0.605,-0.018,-0.055
+041eeba0-457b-11e9-9600-8f19ade2128c,fetch the newspaper,1,the,,0.66,0.77,0.665,0.766,0.005,-0.004
+041eeba0-457b-11e9-9600-8f19ade2128c,fetch the newspaper,2,newspaper,object,0.77,1.45,0.806,1.391,0.036,-0.059
+3686aba0-4526-11e9-a843-8db76f4b5e29,turn the temperature up,0,turn,action,0.14,0.36,0.161,0.341,0.021,-0.019
+3686aba0-4526-11e9-a843-8db76f4b5e29,turn the temperature up,1,the,,0.36,0.44,0.381,0.442,0.021,0.002
+3686aba0-4526-11e9-a843-8db76f4b5e29,turn the temperature up,2,temperature,object,0.44,0.98,0.502,0.964,0.062,-0.016
+3686aba0-4526-11e9-a843-8db76f4b5e29,turn the temperature up,3,up,action,0.98,1.16,1.004,1.104,0.024,-0.056
+f36eb040-4518-11e9-9035-7943ec3b842a,turn down the volume,0,turn,action,0.35,0.54,0.361,0.542,0.011,0.002
+f36eb040-4518-11e9-9035-7943ec3b842a,turn down the volume,1,down,action,0.54,0.71,0.582,0.703,0.042,-0.007
+f36eb040-4518-11e9-9035-7943ec3b842a,turn down the volume,2,the,,0.71,0.78,0.723,0.783,0.013,0.003
+f36eb040-4518-11e9-9035-7943ec3b842a,turn down the volume,3,volume,object,0.78,1.27,0.803,1.205,0.023,-0.065
+2207f2c0-452a-11e9-a843-8db76f4b5e29,go get me my shoes,0,go,action,0.45,0.66,0.461,0.541,0.011,-0.119
+2207f2c0-452a-11e9-a843-8db76f4b5e29,go get me my shoes,1,get,action,0.66,0.98,0.741,0.942,0.081,-0.038
+2207f2c0-452a-11e9-a843-8db76f4b5e29,go get me my shoes,2,me,,0.98,1.17,1.002,1.082,0.022,-0.088
+2207f2c0-452a-11e9-a843-8db76f4b5e29,go get me my shoes,3,my,,1.17,1.39,1.222,1.383,0.052,-0.007
+2207f2c0-452a-11e9-a843-8db76f4b5e29,go get me my shoes,4,shoes,object,1.39,1.97,1.483,1.904,0.093,-0.066
+37a1f050-45ce-11e9-9992-dfba019cb646,turn up the volume,0,turn,action,0.2,0.42,0.221,0.402,0.021,-0.018
+37a1f050-45ce-11e9-9992-dfba019cb646,turn up the volume,1,up,action,0.42,0.6,0.462,0.562,0.042,-0.038
+37a1f050-45ce-11e9-9992-dfba019cb646,turn up the volume,2,the,,0.6,0.69,0.602,0.683,0.002,-0.007
+37a1f050-45ce-11e9-9992-dfba019cb646,turn up the volume,3,volume,object,0.69,1.27,0.723,1.144,0.033,-0.126
+4bc6e5f0-4505-11e9-a1ea-79ca03012c0e,turn down the temperature in the kitchen,0,turn,action,0.0,0.19,0.0,0.081,0.0,-0.109
+4bc6e5f0-4505-11e9-a1ea-79ca03012c0e,turn down the temperature in the kitchen,1,down,action,0.19,0.28,0.101,0.182,-0.089,-0.098
+4bc6e5f0-4505-11e9-a1ea-79ca03012c0e,turn down the temperature in the kitchen,2,the,,0.31,0.37,0.202,0.263,-0.108,-0.107
+4bc6e5f0-4505-11e9-a1ea-79ca03012c0e,turn down the temperature in the kitchen,3,temperature,object,0.37,0.77,0.344,0.809,-0.026,0.039
+4bc6e5f0-4505-11e9-a1ea-79ca03012c0e,turn down the temperature in the kitchen,4,in,,0.77,0.91,0.85,0.89,0.08,-0.02
+4bc6e5f0-4505-11e9-a1ea-79ca03012c0e,turn down the temperature in the kitchen,5,the,,0.91,0.98,0.931,0.991,0.021,0.011
+4bc6e5f0-4505-11e9-a1ea-79ca03012c0e,turn down the temperature in the kitchen,6,kitchen,location,0.98,1.41,1.032,1.356,0.052,-0.054
+b4a3e150-45ef-11e9-aa19-e96346c3828f,turn up the temperature in the bedroom,0,turn,action,0.39,0.58,0.402,0.583,0.012,0.003
+b4a3e150-45ef-11e9-aa19-e96346c3828f,turn up the temperature in the bedroom,1,up,action,0.58,0.74,0.604,0.704,0.024,-0.036
+b4a3e150-45ef-11e9-aa19-e96346c3828f,turn up the temperature in the bedroom,2,the,,0.74,0.82,0.744,0.825,0.004,0.005
+b4a3e150-45ef-11e9-aa19-e96346c3828f,turn up the temperature in the bedroom,3,temperature,object,0.82,1.33,0.865,1.328,0.045,-0.002
+b4a3e150-45ef-11e9-aa19-e96346c3828f,turn up the temperature in the bedroom,4,in,,1.33,1.4,1.348,1.408,0.018,0.008
+b4a3e150-45ef-11e9-aa19-e96346c3828f,turn up the temperature in the bedroom,5,the,,1.4,1.49,1.428,1.509,0.028,0.019
+b4a3e150-45ef-11e9-aa19-e96346c3828f,turn up the temperature in the bedroom,6,bedroom,location,1.49,1.99,1.529,1.891,0.039,-0.099
+1765ac80-4481-11e9-a9a5-5dbec3b8816a,turn the heat down in the bathroom,0,turn,action,0.41,0.58,0.423,0.605,0.013,0.025
+1765ac80-4481-11e9-a9a5-5dbec3b8816a,turn the heat down in the bathroom,1,the,,0.58,0.7,0.625,0.685,0.045,-0.015
+1765ac80-4481-11e9-a9a5-5dbec3b8816a,turn the heat down in the bathroom,2,heat,object,0.7,0.87,0.726,0.867,0.026,-0.003
+1765ac80-4481-11e9-a9a5-5dbec3b8816a,turn the heat down in the bathroom,3,down,action,0.87,1.08,0.887,1.048,0.017,-0.032
+1765ac80-4481-11e9-a9a5-5dbec3b8816a,turn the heat down in the bathroom,4,in,,1.08,1.14,1.088,1.149,0.008,0.009
+1765ac80-4481-11e9-a9a5-5dbec3b8816a,turn the heat down in the bathroom,5,the,,1.14,1.2,1.149,1.209,0.009,0.009
+1765ac80-4481-11e9-a9a5-5dbec3b8816a,turn the heat down in the bathroom,6,bathroom,location,1.2,1.77,1.229,1.673,0.029,-0.097
+7cea3740-452d-11e9-b1e4-e5985dca719e,lower the volume,0,lower,action,0.39,0.73,0.423,0.765,0.033,0.035
+7cea3740-452d-11e9-b1e4-e5985dca719e,lower the volume,1,the,,0.73,0.95,0.826,0.906,0.096,-0.044
+7cea3740-452d-11e9-b1e4-e5985dca719e,lower the volume,2,volume,object,0.95,1.48,0.987,1.43,0.037,-0.05
+6a87f8d0-444c-11e9-beaa-1f3e1eab7bff,bathroom heat up,0,bathroom,location,0.67,1.07,0.663,1.064,-0.007,-0.006
+6a87f8d0-444c-11e9-beaa-1f3e1eab7bff,bathroom heat up,1,heat,object,1.07,1.27,1.104,1.265,0.034,-0.005
+6a87f8d0-444c-11e9-beaa-1f3e1eab7bff,bathroom heat up,2,up,action,1.27,1.47,1.305,1.446,0.035,-0.024
+ca28fdd0-4513-11e9-9539-7f047cfe24d1,switch language,0,switch,action,0.31,0.7,0.404,0.666,0.094,-0.034
+ca28fdd0-4513-11e9-9539-7f047cfe24d1,switch language,1,language,action,0.7,1.3,0.727,1.191,0.027,-0.109
+d5d222b0-447d-11e9-a9a5-5dbec3b8816a,bring the newspaper,0,bring,action,0.13,0.55,0.223,0.467,0.093,-0.083
+d5d222b0-447d-11e9-a9a5-5dbec3b8816a,bring the newspaper,1,the,,0.55,0.68,0.568,0.649,0.018,-0.031
+d5d222b0-447d-11e9-a9a5-5dbec3b8816a,bring the newspaper,2,newspaper,object,0.68,1.65,0.71,1.481,0.03,-0.169
+dc6a1cf0-4576-11e9-9600-8f19ade2128c,far too loud,0,far,,0.21,0.45,0.181,0.423,-0.029,-0.027
+dc6a1cf0-4576-11e9-9600-8f19ade2128c,far too loud,1,too,action,0.45,0.68,0.504,0.685,0.054,0.005
+dc6a1cf0-4576-11e9-9600-8f19ade2128c,far too loud,2,loud,action+object,0.68,1.14,0.745,1.148,0.065,0.008
+b93042e0-45d1-11e9-9992-dfba019cb646,turn the lights off in the kitchen,0,turn,action,0.43,0.65,0.443,0.645,0.013,-0.005
+b93042e0-45d1-11e9-9992-dfba019cb646,turn the lights off in the kitchen,1,the,,0.65,0.74,0.665,0.726,0.015,-0.014
+b93042e0-45d1-11e9-9992-dfba019cb646,turn the lights off in the kitchen,2,lights,object,0.74,1.03,0.766,1.028,0.026,-0.002
+b93042e0-45d1-11e9-9992-dfba019cb646,turn the lights off in the kitchen,3,off,action,1.03,1.25,1.089,1.209,0.059,-0.041
+b93042e0-45d1-11e9-9992-dfba019cb646,turn the lights off in the kitchen,4,in,,1.25,1.36,1.29,1.351,0.04,-0.009
+b93042e0-45d1-11e9-9992-dfba019cb646,turn the lights off in the kitchen,5,the,,1.36,1.44,1.371,1.451,0.011,0.011
+b93042e0-45d1-11e9-9992-dfba019cb646,turn the lights off in the kitchen,6,kitchen,location,1.44,2.07,1.492,1.875,0.052,-0.195
+790ccd40-44f1-11e9-a1ea-79ca03012c0e,switch off the washroom lights,0,switch,action,0.46,0.82,0.563,0.824,0.103,0.004
+790ccd40-44f1-11e9-a1ea-79ca03012c0e,switch off the washroom lights,1,off,action,0.82,0.98,0.844,0.965,0.024,-0.015
+790ccd40-44f1-11e9-a1ea-79ca03012c0e,switch off the washroom lights,2,the,,0.98,1.09,1.005,1.085,0.025,-0.005
+790ccd40-44f1-11e9-a1ea-79ca03012c0e,switch off the washroom lights,3,washroom,location,1.09,1.71,1.126,1.668,0.036,-0.042
+790ccd40-44f1-11e9-a1ea-79ca03012c0e,switch off the washroom lights,4,lights,object,1.71,2.38,1.749,2.271,0.039,-0.109
+41670a60-4521-11e9-a843-8db76f4b5e29,turn the bedroom heat down,0,turn,action,0.53,0.67,0.523,0.644,-0.007,-0.026
+41670a60-4521-11e9-a843-8db76f4b5e29,turn the bedroom heat down,1,the,,0.67,0.75,0.684,0.745,0.014,-0.005
+41670a60-4521-11e9-a843-8db76f4b5e29,turn the bedroom heat down,2,bedroom,location,0.75,1.04,0.785,1.026,0.035,-0.014
+41670a60-4521-11e9-a843-8db76f4b5e29,turn the bedroom heat down,3,heat,object,1.04,1.4,1.107,1.288,0.067,-0.112
+41670a60-4521-11e9-a843-8db76f4b5e29,turn the bedroom heat down,4,down,action,1.4,1.75,1.409,1.65,0.009,-0.1
+a4d56090-4523-11e9-a843-8db76f4b5e29,turn the temperature up in the washroom,0,turn,action,0.33,0.57,0.342,0.543,0.012,-0.027
+a4d56090-4523-11e9-a843-8db76f4b5e29,turn the temperature up in the washroom,1,the,,0.57,0.64,0.583,0.664,0.013,0.024
+a4d56090-4523-11e9-a843-8db76f4b5e29,turn the temperature up in the washroom,2,temperature,object,0.64,1.11,0.684,1.107,0.044,-0.003
+a4d56090-4523-11e9-a843-8db76f4b5e29,turn the temperature up in the washroom,3,up,action,1.11,1.31,1.167,1.268,0.057,-0.042
+a4d56090-4523-11e9-a843-8db76f4b5e29,turn the temperature up in the washroom,4,in,,1.31,1.4,1.328,1.388,0.018,-0.012
+a4d56090-4523-11e9-a843-8db76f4b5e29,turn the temperature up in the washroom,5,the,,1.4,1.47,1.408,1.489,0.008,0.019
+a4d56090-4523-11e9-a843-8db76f4b5e29,turn the temperature up in the washroom,6,washroom,location,1.47,2.07,1.529,2.012,0.059,-0.058
+a33709e0-45d3-11e9-9992-dfba019cb646,turn on the washroom lights,0,turn,action,0.56,0.77,0.562,0.763,0.002,-0.007
+a33709e0-45d3-11e9-9992-dfba019cb646,turn on the washroom lights,1,on,action,0.77,0.95,0.823,0.924,0.053,-0.026
+a33709e0-45d3-11e9-9992-dfba019cb646,turn on the washroom lights,2,the,,0.95,1.02,0.944,1.024,-0.006,0.004
+a33709e0-45d3-11e9-9992-dfba019cb646,turn on the washroom lights,3,washroom,location,1.02,1.6,1.084,1.566,0.064,-0.034
+a33709e0-45d3-11e9-9992-dfba019cb646,turn on the washroom lights,4,lights,object,1.6,2.09,1.646,2.008,0.046,-0.082
+f6d99650-4478-11e9-a9a5-5dbec3b8816a,switch off the lights in the kitchen,0,switch,action,0.2,0.49,0.2,0.481,0.0,-0.009
+f6d99650-4478-11e9-a9a5-5dbec3b8816a,switch off the lights in the kitchen,1,off,action,0.58,0.88,0.641,0.782,0.061,-0.098
+f6d99650-4478-11e9-a9a5-5dbec3b8816a,switch off the lights in the kitchen,2,the,,0.88,1.06,0.902,0.982,0.022,-0.078
+f6d99650-4478-11e9-a9a5-5dbec3b8816a,switch off the lights in the kitchen,3,lights,object,1.06,1.43,1.143,1.483,0.083,0.053
+f6d99650-4478-11e9-a9a5-5dbec3b8816a,switch off the lights in the kitchen,4,in,,1.55,1.74,1.604,1.684,0.054,-0.056
+f6d99650-4478-11e9-a9a5-5dbec3b8816a,switch off the lights in the kitchen,5,the,,1.74,1.86,1.744,1.824,0.004,-0.036
+f6d99650-4478-11e9-a9a5-5dbec3b8816a,switch off the lights in the kitchen,6,kitchen,location,1.86,2.71,1.924,2.406,0.064,-0.304
+502ed880-4548-11e9-aa52-bf2189a03a60,turn the kitchen temperature up,0,turn,action,0.36,0.59,0.362,0.563,0.002,-0.027
+502ed880-4548-11e9-aa52-bf2189a03a60,turn the kitchen temperature up,1,the,,0.59,0.67,0.604,0.684,0.014,0.014
+502ed880-4548-11e9-aa52-bf2189a03a60,turn the kitchen temperature up,2,kitchen,location,0.67,1.09,0.724,1.026,0.054,-0.064
+502ed880-4548-11e9-aa52-bf2189a03a60,turn the kitchen temperature up,3,temperature,object,1.09,1.72,1.147,1.71,0.057,-0.01
+502ed880-4548-11e9-aa52-bf2189a03a60,turn the kitchen temperature up,4,up,action,1.72,2.27,1.811,1.952,0.091,-0.318
+45026a80-452a-11e9-a843-8db76f4b5e29,turn the kitchen temperature down,0,turn,action,0.28,0.51,0.282,0.483,0.002,-0.027
+45026a80-452a-11e9-a843-8db76f4b5e29,turn the kitchen temperature down,1,the,,0.51,0.58,0.523,0.604,0.013,0.024
+45026a80-452a-11e9-a843-8db76f4b5e29,turn the kitchen temperature down,2,kitchen,location,0.58,0.91,0.624,0.885,0.044,-0.025
+45026a80-452a-11e9-a843-8db76f4b5e29,turn the kitchen temperature down,3,temperature,object,0.91,1.32,0.925,1.368,0.015,0.048
+45026a80-452a-11e9-a843-8db76f4b5e29,turn the kitchen temperature down,4,down,action,1.32,1.72,1.388,1.67,0.068,-0.05
+67b7b860-4529-11e9-a843-8db76f4b5e29,quieter,0,quieter,action+object,0.4,1.04,0.423,0.907,0.023,-0.133
+7d774c10-45dd-11e9-81ce-69b74fd7e64e,language settings,0,language,action,0.55,1.03,0.604,1.026,0.054,-0.004
+7d774c10-45dd-11e9-81ce-69b74fd7e64e,language settings,1,settings,action,1.03,1.62,1.047,1.57,0.017,-0.05
+10557570-457f-11e9-9600-8f19ade2128c,decrease the temperature in the kitchen,0,decrease,action,0.32,0.68,0.321,0.683,0.001,0.003
+10557570-457f-11e9-9600-8f19ade2128c,decrease the temperature in the kitchen,1,the,,0.68,0.77,0.703,0.783,0.023,0.013
+10557570-457f-11e9-9600-8f19ade2128c,decrease the temperature in the kitchen,2,temperature,object,0.77,1.25,0.823,1.265,0.053,0.015
+10557570-457f-11e9-9600-8f19ade2128c,decrease the temperature in the kitchen,3,in,,1.25,1.35,1.305,1.346,0.055,-0.004
+10557570-457f-11e9-9600-8f19ade2128c,decrease the temperature in the kitchen,4,the,,1.35,1.43,1.366,1.446,0.016,0.016
+10557570-457f-11e9-9600-8f19ade2128c,decrease the temperature in the kitchen,5,kitchen,location,1.43,1.89,1.466,1.787,0.036,-0.103
+d178de70-44f0-11e9-a1ea-79ca03012c0e,lights off,0,lights,object,0.44,0.73,0.423,0.725,-0.017,-0.005
+d178de70-44f0-11e9-a1ea-79ca03012c0e,lights off,1,off,action,0.73,1.18,0.806,1.047,0.076,-0.133
+612aae20-45f2-11e9-aa19-e96346c3828f,allow a different language,0,allow,action,0.33,0.83,0.383,0.746,0.053,-0.084
+612aae20-45f2-11e9-aa19-e96346c3828f,allow a different language,1,a,,0.83,0.93,0.907,0.927,0.077,-0.003
+612aae20-45f2-11e9-aa19-e96346c3828f,allow a different language,2,different,action,0.93,1.42,1.008,1.411,0.078,-0.009
+612aae20-45f2-11e9-aa19-e96346c3828f,allow a different language,3,language,action,1.42,2.11,1.451,2.015,0.031,-0.095
+37eb0140-4610-11e9-bc65-55b32b211b66,turn it down,0,turn,action,0.59,0.78,0.606,0.767,0.016,-0.013
+37eb0140-4610-11e9-bc65-55b32b211b66,turn it down,1,it,,0.78,0.93,0.807,0.908,0.027,-0.022
+37eb0140-4610-11e9-bc65-55b32b211b66,turn it down,2,down,action,0.93,1.37,0.949,1.252,0.019,-0.118
+b18689d0-45f1-11e9-aa19-e96346c3828f,turn up the bathroom temperature,0,turn,action,0.28,0.53,0.302,0.504,0.022,-0.026
+b18689d0-45f1-11e9-aa19-e96346c3828f,turn up the bathroom temperature,1,up,action,0.53,0.69,0.544,0.645,0.014,-0.045
+b18689d0-45f1-11e9-aa19-e96346c3828f,turn up the bathroom temperature,2,the,,0.69,0.78,0.685,0.766,-0.005,-0.014
+b18689d0-45f1-11e9-aa19-e96346c3828f,turn up the bathroom temperature,3,bathroom,location,0.78,1.29,0.846,1.25,0.066,-0.04
+b18689d0-45f1-11e9-aa19-e96346c3828f,turn up the bathroom temperature,4,temperature,object,1.29,1.91,1.35,1.874,0.06,-0.036
+eea128e0-4437-11e9-beaa-1f3e1eab7bff,increase the heating in the bathroom,0,increase,action,0.14,0.52,0.182,0.506,0.042,-0.014
+eea128e0-4437-11e9-beaa-1f3e1eab7bff,increase the heating in the bathroom,1,the,,0.52,0.6,0.526,0.607,0.006,0.007
+eea128e0-4437-11e9-beaa-1f3e1eab7bff,increase the heating in the bathroom,2,heating,object,0.6,0.88,0.647,0.89,0.047,0.01
+eea128e0-4437-11e9-beaa-1f3e1eab7bff,increase the heating in the bathroom,3,in,,0.88,0.95,0.911,0.951,0.031,0.001
+eea128e0-4437-11e9-beaa-1f3e1eab7bff,increase the heating in the bathroom,4,the,,0.95,1.03,0.971,1.052,0.021,0.022
+eea128e0-4437-11e9-beaa-1f3e1eab7bff,increase the heating in the bathroom,5,bathroom,location,1.03,1.52,1.072,1.457,0.042,-0.063
+099787f0-451b-11e9-9035-7943ec3b842a,turn the temperature in the bedroom up,0,turn,action,0.0,0.19,0.02,0.181,0.02,-0.009
+099787f0-451b-11e9-9035-7943ec3b842a,turn the temperature in the bedroom up,1,the,,0.19,0.28,0.201,0.281,0.011,0.001
+099787f0-451b-11e9-9035-7943ec3b842a,turn the temperature in the bedroom up,2,temperature,object,0.28,0.9,0.321,0.924,0.041,0.024
+099787f0-451b-11e9-9035-7943ec3b842a,turn the temperature in the bedroom up,3,in,,0.9,1.11,1.004,1.084,0.104,-0.026
+099787f0-451b-11e9-9035-7943ec3b842a,turn the temperature in the bedroom up,4,the,,1.11,1.19,1.124,1.205,0.014,0.015
+099787f0-451b-11e9-9035-7943ec3b842a,turn the temperature in the bedroom up,5,bedroom,location,1.19,1.79,1.265,1.727,0.075,-0.063
+099787f0-451b-11e9-9035-7943ec3b842a,turn the temperature in the bedroom up,6,up,action,1.83,2.16,1.907,2.068,0.077,-0.092
+2b6ff970-4511-11e9-9539-7f047cfe24d1,turn down the temperature,0,turn,action,0.44,0.66,0.464,0.646,0.024,-0.014
+2b6ff970-4511-11e9-9539-7f047cfe24d1,turn down the temperature,1,down,action,0.66,0.85,0.686,0.848,0.026,-0.002
+2b6ff970-4511-11e9-9539-7f047cfe24d1,turn down the temperature,2,the,,0.85,0.92,0.848,0.929,-0.002,0.009
+2b6ff970-4511-11e9-9539-7f047cfe24d1,turn down the temperature,3,temperature,object,0.92,1.5,0.969,1.453,0.049,-0.047
+4c8701d0-452a-11e9-a843-8db76f4b5e29,washroom lights on,0,washroom,location,0.37,0.7,0.361,0.683,-0.009,-0.017
+4c8701d0-452a-11e9-a843-8db76f4b5e29,washroom lights on,1,lights,object,0.7,0.95,0.723,0.924,0.023,-0.026
+4c8701d0-452a-11e9-a843-8db76f4b5e29,washroom lights on,2,on,action,1.0,1.35,1.084,1.265,0.084,-0.085
+41b45db0-453a-11e9-b1e4-e5985dca719e,turn the heat down in the washroom,0,turn,action,0.48,0.71,0.501,0.702,0.021,-0.008
+41b45db0-453a-11e9-b1e4-e5985dca719e,turn the heat down in the washroom,1,the,,0.71,0.8,0.742,0.802,0.032,0.002
+41b45db0-453a-11e9-b1e4-e5985dca719e,turn the heat down in the washroom,2,heat,object,0.8,1.19,0.902,1.143,0.102,-0.047
+41b45db0-453a-11e9-b1e4-e5985dca719e,turn the heat down in the washroom,3,down,action,1.19,1.5,1.203,1.463,0.013,-0.037
+41b45db0-453a-11e9-b1e4-e5985dca719e,turn the heat down in the washroom,4,in,,1.5,1.61,1.523,1.604,0.023,-0.006
+41b45db0-453a-11e9-b1e4-e5985dca719e,turn the heat down in the washroom,5,the,,1.61,1.72,1.624,1.704,0.014,-0.016
+41b45db0-453a-11e9-b1e4-e5985dca719e,turn the heat down in the washroom,6,washroom,location,1.72,2.24,1.764,2.185,0.044,-0.055
+38a3f210-4541-11e9-b1e4-e5985dca719e,increase the heating in the kitchen,0,increase,action,0.2,0.6,0.242,0.605,0.042,0.005
+38a3f210-4541-11e9-b1e4-e5985dca719e,increase the heating in the kitchen,1,the,,0.6,0.68,0.625,0.685,0.025,0.005
+38a3f210-4541-11e9-b1e4-e5985dca719e,increase the heating in the kitchen,2,heating,object,0.68,1.05,0.746,1.048,0.066,-0.002
+38a3f210-4541-11e9-b1e4-e5985dca719e,increase the heating in the kitchen,3,in,,1.05,1.13,1.088,1.129,0.038,-0.001
+38a3f210-4541-11e9-b1e4-e5985dca719e,increase the heating in the kitchen,4,the,,1.13,1.2,1.149,1.229,0.019,0.029
+38a3f210-4541-11e9-b1e4-e5985dca719e,increase the heating in the kitchen,5,kitchen,location,1.2,1.71,1.25,1.612,0.05,-0.098
+207add90-453f-11e9-b1e4-e5985dca719e,resume music,0,resume,action,0.3,0.76,0.341,0.723,0.041,-0.037
+207add90-453f-11e9-b1e4-e5985dca719e,resume music,1,music,object,0.76,1.25,0.763,1.205,0.003,-0.045
+d778c230-454b-11e9-aa52-bf2189a03a60,fetch my socks,0,fetch,action,0.34,0.69,0.363,0.624,0.023,-0.066
+d778c230-454b-11e9-aa52-bf2189a03a60,fetch my socks,1,my,,0.69,0.79,0.705,0.806,0.015,0.016
+d778c230-454b-11e9-aa52-bf2189a03a60,fetch my socks,2,socks,object,0.79,1.51,0.886,1.37,0.096,-0.14
+650f2e40-44d4-11e9-a8b6-e96f2628bf65,i need to practice my german switch the language,0,i,,0.35,0.42,0.382,0.402,0.032,-0.018
+650f2e40-44d4-11e9-a8b6-e96f2628bf65,i need to practice my german switch the language,1,need,,0.42,0.51,0.422,0.603,0.002,0.093
+650f2e40-44d4-11e9-a8b6-e96f2628bf65,i need to practice my german switch the language,2,to,,0.51,0.58,0.603,0.644,0.093,0.064
+650f2e40-44d4-11e9-a8b6-e96f2628bf65,i need to practice my german switch the language,3,practice,,0.58,1.03,0.644,1.046,0.064,0.016
+650f2e40-44d4-11e9-a8b6-e96f2628bf65,i need to practice my german switch the language,4,my,,1.03,1.19,1.086,1.187,0.056,-0.003
+650f2e40-44d4-11e9-a8b6-e96f2628bf65,i need to practice my german switch the language,5,german,object,1.19,1.61,1.247,1.589,0.057,-0.021
+650f2e40-44d4-11e9-a8b6-e96f2628bf65,i need to practice my german switch the language,6,switch,action,1.61,1.99,1.69,1.951,0.08,-0.039
+650f2e40-44d4-11e9-a8b6-e96f2628bf65,i need to practice my german switch the language,7,the,,1.99,2.09,2.011,2.092,0.021,0.002
+650f2e40-44d4-11e9-a8b6-e96f2628bf65,i need to practice my german switch the language,8,language,action,2.09,2.68,2.152,2.534,0.062,-0.146
+873fcbd0-45d0-11e9-9992-dfba019cb646,increase the heating in the washroom,0,increase,action,0.15,0.59,0.202,0.605,0.052,0.015
+873fcbd0-45d0-11e9-9992-dfba019cb646,increase the heating in the washroom,1,the,,0.59,0.67,0.605,0.686,0.015,0.016
+873fcbd0-45d0-11e9-9992-dfba019cb646,increase the heating in the washroom,2,heating,object,0.67,0.96,0.706,0.968,0.036,0.008
+873fcbd0-45d0-11e9-9992-dfba019cb646,increase the heating in the washroom,3,in,,0.96,1.03,0.988,1.049,0.028,0.019
+873fcbd0-45d0-11e9-9992-dfba019cb646,increase the heating in the washroom,4,the,,1.03,1.1,1.049,1.109,0.019,0.009
+873fcbd0-45d0-11e9-9992-dfba019cb646,increase the heating in the washroom,5,washroom,location,1.1,1.9,1.15,1.815,0.05,-0.085
+a7f64650-4478-11e9-a9a5-5dbec3b8816a,switch on the kitchen lights,0,switch,action,0.4,0.69,0.404,0.666,0.004,-0.024
+a7f64650-4478-11e9-a9a5-5dbec3b8816a,switch on the kitchen lights,1,on,action,0.76,0.98,0.828,0.929,0.068,-0.051
+a7f64650-4478-11e9-a9a5-5dbec3b8816a,switch on the kitchen lights,2,the,,0.98,1.09,0.989,1.07,0.009,-0.02
+a7f64650-4478-11e9-a9a5-5dbec3b8816a,switch on the kitchen lights,3,kitchen,location,1.09,1.63,1.151,1.575,0.061,-0.055
+a7f64650-4478-11e9-a9a5-5dbec3b8816a,switch on the kitchen lights,4,lights,object,1.63,1.87,1.656,1.999,0.026,0.129
+97081880-44cf-11e9-a8b6-e96f2628bf65,louder,0,louder,action+object,0.41,0.99,0.462,0.863,0.052,-0.127
+44c676c0-44d9-11e9-a8b6-e96f2628bf65,turn off the lamp,0,turn,action,0.48,0.79,0.504,0.766,0.024,-0.024
+44c676c0-44d9-11e9-a8b6-e96f2628bf65,turn off the lamp,1,off,action,0.84,1.13,0.907,1.068,0.067,-0.062
+44c676c0-44d9-11e9-a8b6-e96f2628bf65,turn off the lamp,2,the,,1.13,1.25,1.169,1.229,0.039,-0.021
+44c676c0-44d9-11e9-a8b6-e96f2628bf65,turn off the lamp,3,lamp,object,1.25,1.68,1.31,1.713,0.06,0.033
+ce0bcd80-45e8-11e9-b578-494a5b19ab8b,switch on the washroom lights,0,switch,action,0.44,0.81,0.524,0.805,0.084,-0.005
+ce0bcd80-45e8-11e9-b578-494a5b19ab8b,switch on the washroom lights,1,on,action,0.81,0.99,0.866,0.966,0.056,-0.024
+ce0bcd80-45e8-11e9-b578-494a5b19ab8b,switch on the washroom lights,2,the,,0.99,1.07,1.007,1.067,0.017,-0.003
+ce0bcd80-45e8-11e9-b578-494a5b19ab8b,switch on the washroom lights,3,washroom,location,1.07,1.58,1.107,1.571,0.037,-0.009
+ce0bcd80-45e8-11e9-b578-494a5b19ab8b,switch on the washroom lights,4,lights,object,1.58,2.22,1.631,2.094,0.051,-0.126
+45726fa0-4454-11e9-beaa-1f3e1eab7bff,could you increase the heating,0,could,,0.57,0.7,0.563,0.704,-0.007,0.004
+45726fa0-4454-11e9-beaa-1f3e1eab7bff,could you increase the heating,1,you,,0.7,0.78,0.704,0.764,0.004,-0.016
+45726fa0-4454-11e9-beaa-1f3e1eab7bff,could you increase the heating,2,increase,action,0.78,1.13,0.784,1.146,0.004,0.016
+45726fa0-4454-11e9-beaa-1f3e1eab7bff,could you increase the heating,3,the,,1.13,1.26,1.166,1.227,0.036,-0.033
+45726fa0-4454-11e9-beaa-1f3e1eab7bff,could you increase the heating,4,heating,object,1.26,1.64,1.287,1.568,0.027,-0.072
+5c444160-452e-11e9-b1e4-e5985dca719e,i couldn't hear anything turn up the volume,0,i,,0.58,0.66,0.661,0.681,0.081,0.021
+5c444160-452e-11e9-b1e4-e5985dca719e,i couldn't hear anything turn up the volume,1,couldn't,,0.66,0.96,0.721,0.961,0.061,0.001
+5c444160-452e-11e9-b1e4-e5985dca719e,i couldn't hear anything turn up the volume,2,hear,,0.96,1.19,0.981,1.142,0.021,-0.048
+5c444160-452e-11e9-b1e4-e5985dca719e,i couldn't hear anything turn up the volume,3,anything,,1.19,1.91,1.242,1.762,0.052,-0.148
+5c444160-452e-11e9-b1e4-e5985dca719e,i couldn't hear anything turn up the volume,4,turn,action,1.99,2.22,2.003,2.203,0.013,-0.017
+5c444160-452e-11e9-b1e4-e5985dca719e,i couldn't hear anything turn up the volume,5,up,action,2.22,2.38,2.263,2.343,0.043,-0.037
+5c444160-452e-11e9-b1e4-e5985dca719e,i couldn't hear anything turn up the volume,6,the,,2.38,2.5,2.423,2.503,0.043,0.003
+5c444160-452e-11e9-b1e4-e5985dca719e,i couldn't hear anything turn up the volume,7,volume,object,2.5,3.13,2.543,3.064,0.043,-0.066
+f7cf1660-45d7-11e9-81ce-69b74fd7e64e,i can't hear that,0,i,,0.28,0.34,0.341,0.361,0.061,0.021
+f7cf1660-45d7-11e9-81ce-69b74fd7e64e,i can't hear that,1,can't,action,0.34,0.63,0.381,0.602,0.041,-0.028
+f7cf1660-45d7-11e9-81ce-69b74fd7e64e,i can't hear that,2,hear,action+object,0.63,0.8,0.643,0.783,0.013,-0.017
+f7cf1660-45d7-11e9-81ce-69b74fd7e64e,i can't hear that,3,that,,0.8,1.08,0.823,1.064,0.023,-0.016
+ba4a1f80-459e-11e9-bf4b-216bfa333ac2,set my phone's language to chinese,0,set,action,0.16,0.42,0.24,0.421,0.08,0.001
+ba4a1f80-459e-11e9-bf4b-216bfa333ac2,set my phone's language to chinese,1,my,,0.42,0.59,0.461,0.581,0.041,-0.009
+ba4a1f80-459e-11e9-bf4b-216bfa333ac2,set my phone's language to chinese,2,phone's,,0.59,0.98,0.641,0.942,0.051,-0.038
+ba4a1f80-459e-11e9-bf4b-216bfa333ac2,set my phone's language to chinese,3,language,action,0.98,1.45,1.002,1.383,0.022,-0.067
+ba4a1f80-459e-11e9-bf4b-216bfa333ac2,set my phone's language to chinese,4,to,,1.45,1.52,1.423,1.503,-0.027,-0.017
+ba4a1f80-459e-11e9-bf4b-216bfa333ac2,set my phone's language to chinese,5,chinese,object,1.52,2.28,1.603,2.164,0.083,-0.116
+7413ec30-45e9-11e9-b578-494a5b19ab8b,turn the sound up,0,turn,action,0.19,0.42,0.202,0.403,0.012,-0.017
+7413ec30-45e9-11e9-b578-494a5b19ab8b,turn the sound up,1,the,,0.42,0.51,0.444,0.504,0.024,-0.006
+7413ec30-45e9-11e9-b578-494a5b19ab8b,turn the sound up,2,sound,object,0.51,0.93,0.585,0.928,0.075,-0.002
+7413ec30-45e9-11e9-b578-494a5b19ab8b,turn the sound up,3,up,action,0.93,1.23,1.008,1.15,0.078,-0.08
+77db8e90-4454-11e9-beaa-1f3e1eab7bff,increase the temperature in the washroom,0,increase,action,0.46,0.82,0.462,0.803,0.002,-0.017
+77db8e90-4454-11e9-beaa-1f3e1eab7bff,increase the temperature in the washroom,1,the,,0.82,0.88,0.823,0.884,0.003,0.004
+77db8e90-4454-11e9-beaa-1f3e1eab7bff,increase the temperature in the washroom,2,temperature,object,0.88,1.35,0.924,1.386,0.044,0.036
+77db8e90-4454-11e9-beaa-1f3e1eab7bff,increase the temperature in the washroom,3,in,,1.35,1.46,1.406,1.446,0.056,-0.014
+77db8e90-4454-11e9-beaa-1f3e1eab7bff,increase the temperature in the washroom,4,the,,1.46,1.53,1.466,1.546,0.006,0.016
+77db8e90-4454-11e9-beaa-1f3e1eab7bff,increase the temperature in the washroom,5,washroom,location,1.53,2.1,1.586,2.028,0.056,-0.072
+b4df3820-44e8-11e9-a1ea-79ca03012c0e,switch off the lamp,0,switch,action,0.34,0.56,0.325,0.548,-0.015,-0.012
+b4df3820-44e8-11e9-a1ea-79ca03012c0e,switch off the lamp,1,off,action,0.56,0.75,0.568,0.73,0.008,-0.02
+b4df3820-44e8-11e9-a1ea-79ca03012c0e,switch off the lamp,2,the,,0.75,0.86,0.771,0.852,0.021,-0.008
+b4df3820-44e8-11e9-a1ea-79ca03012c0e,switch off the lamp,3,lamp,object,0.86,1.33,0.913,1.156,0.053,-0.174
+27f33ee0-454a-11e9-aa52-bf2189a03a60,more heat,0,more,action,0.63,0.82,0.644,0.845,0.014,0.025
+27f33ee0-454a-11e9-aa52-bf2189a03a60,more heat,1,heat,object,0.82,1.27,0.886,1.147,0.066,-0.123
+9eae2bc0-45e6-11e9-b578-494a5b19ab8b,washroom heat up,0,washroom,location,0.65,1.15,0.686,1.13,0.036,-0.02
+9eae2bc0-45e6-11e9-b578-494a5b19ab8b,washroom heat up,1,heat,object,1.15,1.5,1.21,1.472,0.06,-0.028
+9eae2bc0-45e6-11e9-b578-494a5b19ab8b,washroom heat up,2,up,action,1.5,1.8,1.553,1.694,0.053,-0.106
+a65e9fd0-44fb-11e9-a1ea-79ca03012c0e,put on the music,0,put,action,0.38,0.57,0.403,0.564,0.023,-0.006
+a65e9fd0-44fb-11e9-a1ea-79ca03012c0e,put on the music,1,on,action,0.57,0.8,0.664,0.765,0.094,-0.035
+a65e9fd0-44fb-11e9-a1ea-79ca03012c0e,put on the music,2,the,,0.8,0.87,0.805,0.886,0.005,0.016
+a65e9fd0-44fb-11e9-a1ea-79ca03012c0e,put on the music,3,music,object,0.87,1.36,0.906,1.289,0.036,-0.071
+d2cb9c30-44fb-11e9-a1ea-79ca03012c0e,switch the kitchen lights on,0,switch,action,0.23,0.62,0.303,0.585,0.073,-0.035
+d2cb9c30-44fb-11e9-a1ea-79ca03012c0e,switch the kitchen lights on,1,the,,0.62,0.73,0.625,0.706,0.005,-0.024
+d2cb9c30-44fb-11e9-a1ea-79ca03012c0e,switch the kitchen lights on,2,kitchen,location,0.73,1.07,0.766,1.049,0.036,-0.021
+d2cb9c30-44fb-11e9-a1ea-79ca03012c0e,switch the kitchen lights on,3,lights,object,1.07,1.35,1.089,1.351,0.019,0.001
+d2cb9c30-44fb-11e9-a1ea-79ca03012c0e,switch the kitchen lights on,4,on,action,1.35,1.66,1.432,1.593,0.082,-0.067
+2207e1c0-45e5-11e9-b578-494a5b19ab8b,turn on the lights,0,turn,action,0.99,1.26,1.024,1.245,0.034,-0.015
+2207e1c0-45e5-11e9-b578-494a5b19ab8b,turn on the lights,1,on,action,1.26,1.42,1.305,1.405,0.045,-0.015
+2207e1c0-45e5-11e9-b578-494a5b19ab8b,turn on the lights,2,the,,1.42,1.52,1.426,1.506,0.006,-0.014
+2207e1c0-45e5-11e9-b578-494a5b19ab8b,turn on the lights,3,lights,object,1.52,2.11,1.586,2.048,0.066,-0.062
+df688060-44e8-11e9-a1ea-79ca03012c0e,switch the bedroom lights on,0,switch,action,0.08,0.34,0.121,0.364,0.041,0.024
+df688060-44e8-11e9-a1ea-79ca03012c0e,switch the bedroom lights on,1,the,,0.34,0.69,0.566,0.668,0.226,-0.022
+df688060-44e8-11e9-a1ea-79ca03012c0e,switch the bedroom lights on,2,bedroom,location,0.72,1.02,0.708,1.032,-0.012,0.012
+df688060-44e8-11e9-a1ea-79ca03012c0e,switch the bedroom lights on,3,lights,object,1.02,1.34,1.072,1.335,0.052,-0.005
+df688060-44e8-11e9-a1ea-79ca03012c0e,switch the bedroom lights on,4,on,action,1.34,1.58,1.376,1.517,0.036,-0.063
+1e4c57b0-44e5-11e9-bb82-bdba769643e7,bring some juice,0,bring,action,0.65,0.89,0.647,0.89,-0.003,0.0
+1e4c57b0-44e5-11e9-bb82-bdba769643e7,bring some juice,1,some,,0.89,1.14,0.971,1.153,0.081,0.013
+1e4c57b0-44e5-11e9-bb82-bdba769643e7,bring some juice,2,juice,object,1.14,1.62,1.194,1.538,0.054,-0.082
+f11beef0-45ce-11e9-9992-dfba019cb646,turn the temperature down in the bathroom,0,turn,action,0.48,0.63,0.481,0.641,0.001,0.011
+f11beef0-45ce-11e9-9992-dfba019cb646,turn the temperature down in the bathroom,1,the,,0.63,0.71,0.641,0.721,0.011,0.011
+f11beef0-45ce-11e9-9992-dfba019cb646,turn the temperature down in the bathroom,2,temperature,object,0.71,1.12,0.741,1.162,0.031,0.042
+f11beef0-45ce-11e9-9992-dfba019cb646,turn the temperature down in the bathroom,3,down,action,1.12,1.39,1.182,1.383,0.062,-0.007
+f11beef0-45ce-11e9-9992-dfba019cb646,turn the temperature down in the bathroom,4,in,,1.39,1.46,1.403,1.443,0.013,-0.017
+f11beef0-45ce-11e9-9992-dfba019cb646,turn the temperature down in the bathroom,5,the,,1.46,1.52,1.463,1.543,0.003,0.023
+f11beef0-45ce-11e9-9992-dfba019cb646,turn the temperature down in the bathroom,6,bathroom,location,1.52,2.13,1.563,2.004,0.043,-0.126
+ac1c53d0-453d-11e9-b1e4-e5985dca719e,turn the temperature down,0,turn,action,0.36,0.64,0.384,0.627,0.024,-0.013
+ac1c53d0-453d-11e9-b1e4-e5985dca719e,turn the temperature down,1,the,,0.64,0.75,0.668,0.749,0.028,-0.001
+ac1c53d0-453d-11e9-b1e4-e5985dca719e,turn the temperature down,2,temperature,object,0.75,1.26,0.789,1.295,0.039,0.035
+ac1c53d0-453d-11e9-b1e4-e5985dca719e,turn the temperature down,3,down,action,1.26,1.6,1.335,1.598,0.075,-0.002
+576de390-4451-11e9-beaa-1f3e1eab7bff,turn off the kitchen lights,0,turn,action,0.35,0.55,0.342,0.543,-0.008,-0.007
+576de390-4451-11e9-beaa-1f3e1eab7bff,turn off the kitchen lights,1,off,action,0.55,0.77,0.603,0.724,0.053,-0.046
+576de390-4451-11e9-beaa-1f3e1eab7bff,turn off the kitchen lights,2,the,,0.77,0.84,0.764,0.845,-0.006,0.005
+576de390-4451-11e9-beaa-1f3e1eab7bff,turn off the kitchen lights,3,kitchen,location,0.84,1.19,0.885,1.166,0.045,-0.024
+576de390-4451-11e9-beaa-1f3e1eab7bff,turn off the kitchen lights,4,lights,object,1.19,1.68,1.206,1.568,0.016,-0.112
+1cad68a0-4480-11e9-a9a5-5dbec3b8816a,switch the lights off in the kitchen,0,switch,action,0.36,0.69,0.421,0.662,0.061,-0.028
+1cad68a0-4480-11e9-a9a5-5dbec3b8816a,switch the lights off in the kitchen,1,the,,0.69,0.76,0.682,0.742,-0.008,-0.018
+1cad68a0-4480-11e9-a9a5-5dbec3b8816a,switch the lights off in the kitchen,2,lights,object,0.76,1.07,0.802,1.043,0.042,-0.027
+1cad68a0-4480-11e9-a9a5-5dbec3b8816a,switch the lights off in the kitchen,3,off,action,1.07,1.33,1.123,1.284,0.053,-0.046
+1cad68a0-4480-11e9-a9a5-5dbec3b8816a,switch the lights off in the kitchen,4,in,,1.33,1.46,1.404,1.444,0.074,-0.016
+1cad68a0-4480-11e9-a9a5-5dbec3b8816a,switch the lights off in the kitchen,5,the,,1.46,1.52,1.465,1.545,0.005,0.025
+1cad68a0-4480-11e9-a9a5-5dbec3b8816a,switch the lights off in the kitchen,6,kitchen,location,1.52,1.96,1.585,1.906,0.065,-0.054
+a43bc990-452c-11e9-b1e4-e5985dca719e,decrease the heating in the bedroom,0,decrease,action,0.49,0.86,0.504,0.847,0.014,-0.013
+a43bc990-452c-11e9-b1e4-e5985dca719e,decrease the heating in the bedroom,1,the,,0.86,0.95,0.867,0.927,0.007,-0.023
+a43bc990-452c-11e9-b1e4-e5985dca719e,decrease the heating in the bedroom,2,heating,object,0.95,1.31,0.988,1.31,0.038,0.0
+a43bc990-452c-11e9-b1e4-e5985dca719e,decrease the heating in the bedroom,3,in,,1.31,1.4,1.351,1.391,0.041,-0.009
+a43bc990-452c-11e9-b1e4-e5985dca719e,decrease the heating in the bedroom,4,the,,1.4,1.5,1.411,1.492,0.011,-0.008
+a43bc990-452c-11e9-b1e4-e5985dca719e,decrease the heating in the bedroom,5,bedroom,location,1.5,2.1,1.532,1.895,0.032,-0.205
+fbc013a0-44fb-11e9-a1ea-79ca03012c0e,switch on the bathroom lights,0,switch,action,0.16,0.52,0.221,0.502,0.061,-0.018
+fbc013a0-44fb-11e9-a1ea-79ca03012c0e,switch on the bathroom lights,1,on,action,0.52,0.71,0.562,0.683,0.042,-0.027
+fbc013a0-44fb-11e9-a1ea-79ca03012c0e,switch on the bathroom lights,2,the,,0.71,0.77,0.703,0.783,-0.007,0.013
+fbc013a0-44fb-11e9-a1ea-79ca03012c0e,switch on the bathroom lights,3,bathroom,location,0.77,1.18,0.803,1.165,0.033,-0.015
+fbc013a0-44fb-11e9-a1ea-79ca03012c0e,switch on the bathroom lights,4,lights,object,1.18,1.67,1.205,1.586,0.025,-0.084
+50c0a3b0-45b5-11e9-8ec0-7bf21d1cfe30,decrease the volume,0,decrease,action,0.49,0.92,0.484,0.928,-0.006,0.008
+50c0a3b0-45b5-11e9-8ec0-7bf21d1cfe30,decrease the volume,1,the,,0.92,1.0,0.948,1.029,0.028,0.029
+50c0a3b0-45b5-11e9-8ec0-7bf21d1cfe30,decrease the volume,2,volume,object,1.0,1.6,1.049,1.472,0.049,-0.128
+00b14a20-44e1-11e9-bb82-bdba769643e7,ok now switch the main language to german,0,ok,,0.49,0.97,0.541,0.721,0.051,-0.249
+00b14a20-44e1-11e9-bb82-bdba769643e7,ok now switch the main language to german,1,now,,0.97,1.43,1.021,1.301,0.051,-0.129
+00b14a20-44e1-11e9-bb82-bdba769643e7,ok now switch the main language to german,2,switch,action,1.69,2.21,1.802,2.142,0.112,-0.068
+00b14a20-44e1-11e9-bb82-bdba769643e7,ok now switch the main language to german,3,the,,2.21,2.29,2.202,2.302,-0.008,0.012
+00b14a20-44e1-11e9-bb82-bdba769643e7,ok now switch the main language to german,4,main,,2.29,2.65,2.342,2.583,0.052,-0.067
+00b14a20-44e1-11e9-bb82-bdba769643e7,ok now switch the main language to german,5,language,action,2.65,3.16,2.663,3.103,0.013,-0.057
+00b14a20-44e1-11e9-bb82-bdba769643e7,ok now switch the main language to german,6,to,,3.16,3.3,3.183,3.263,0.023,-0.037
+00b14a20-44e1-11e9-bb82-bdba769643e7,ok now switch the main language to german,7,german,object,3.3,3.91,3.363,3.844,0.063,-0.066
+cdfcd630-45e4-11e9-b578-494a5b19ab8b,play,0,play,action+object,0.79,1.39,0.803,1.084,0.013,-0.306
+5c8705c0-45e9-11e9-b578-494a5b19ab8b,switch off the lights in the bedroom,0,switch,action,0.3,0.71,0.382,0.683,0.082,-0.027
+5c8705c0-45e9-11e9-b578-494a5b19ab8b,switch off the lights in the bedroom,1,off,action,0.71,0.98,0.764,0.905,0.054,-0.075
+5c8705c0-45e9-11e9-b578-494a5b19ab8b,switch off the lights in the bedroom,2,the,,0.98,1.09,0.985,1.065,0.005,-0.025
+5c8705c0-45e9-11e9-b578-494a5b19ab8b,switch off the lights in the bedroom,3,lights,object,1.09,1.45,1.126,1.427,0.036,-0.023
+5c8705c0-45e9-11e9-b578-494a5b19ab8b,switch off the lights in the bedroom,4,in,,1.45,1.56,1.467,1.548,0.017,-0.012
+5c8705c0-45e9-11e9-b578-494a5b19ab8b,switch off the lights in the bedroom,5,the,,1.56,1.62,1.568,1.648,0.008,0.028
+5c8705c0-45e9-11e9-b578-494a5b19ab8b,switch off the lights in the bedroom,6,bedroom,location,1.62,2.24,1.688,2.151,0.068,-0.089
+68e6a2f0-460f-11e9-bc65-55b32b211b66,kitchen lights on,0,kitchen,location,0.35,0.79,0.362,0.725,0.012,-0.065
+68e6a2f0-460f-11e9-bc65-55b32b211b66,kitchen lights on,1,lights,object,0.79,1.13,0.785,1.127,-0.005,-0.003
+68e6a2f0-460f-11e9-bc65-55b32b211b66,kitchen lights on,2,on,action,1.13,1.5,1.248,1.389,0.118,-0.111
+81601de0-44ff-11e9-a1ea-79ca03012c0e,increase the volume,0,increase,action,0.12,0.55,0.162,0.567,0.042,0.017
+81601de0-44ff-11e9-a1ea-79ca03012c0e,increase the volume,1,the,,0.55,0.65,0.588,0.669,0.038,0.019
+81601de0-44ff-11e9-a1ea-79ca03012c0e,increase the volume,2,volume,object,0.65,1.1,0.689,1.074,0.039,-0.026
+d2f89710-44e4-11e9-bb82-bdba769643e7,turn down the heat in the washroom,0,turn,action,0.32,0.58,0.324,0.546,0.004,-0.034
+d2f89710-44e4-11e9-bb82-bdba769643e7,turn down the heat in the washroom,1,down,action,0.58,0.8,0.607,0.789,0.027,-0.011
+d2f89710-44e4-11e9-bb82-bdba769643e7,turn down the heat in the washroom,2,the,,0.8,0.88,0.809,0.87,0.009,-0.01
+d2f89710-44e4-11e9-bb82-bdba769643e7,turn down the heat in the washroom,3,heat,object,0.88,1.05,0.931,1.133,0.051,0.083
+d2f89710-44e4-11e9-bb82-bdba769643e7,turn down the heat in the washroom,4,in,,1.05,1.18,1.173,1.214,0.123,0.034
+d2f89710-44e4-11e9-bb82-bdba769643e7,turn down the heat in the washroom,5,the,,1.18,1.26,1.214,1.275,0.034,0.015
+d2f89710-44e4-11e9-bb82-bdba769643e7,turn down the heat in the washroom,6,washroom,location,1.26,1.82,1.315,1.801,0.055,-0.019
+99d89e30-453e-11e9-b1e4-e5985dca719e,bedroom heat up,0,bedroom,location,0.29,0.7,0.302,0.685,0.012,-0.015
+99d89e30-453e-11e9-b1e4-e5985dca719e,bedroom heat up,1,heat,object,0.7,0.97,0.745,0.967,0.045,-0.003
+99d89e30-453e-11e9-b1e4-e5985dca719e,bedroom heat up,2,up,action,0.97,1.26,1.047,1.209,0.077,-0.051
+84994bd0-45ef-11e9-aa19-e96346c3828f,too loud,0,too,action,0.51,0.74,0.524,0.725,0.014,-0.015
+84994bd0-45ef-11e9-aa19-e96346c3828f,too loud,1,loud,action+object,0.74,1.25,0.785,1.168,0.045,-0.082
+b5fa37a0-45f1-11e9-aa19-e96346c3828f,ok now switch the main language to chinese,0,ok,,1.08,1.43,1.104,1.225,0.024,-0.205
+b5fa37a0-45f1-11e9-aa19-e96346c3828f,ok now switch the main language to chinese,1,now,,1.6,1.83,1.646,1.827,0.046,-0.003
+b5fa37a0-45f1-11e9-aa19-e96346c3828f,ok now switch the main language to chinese,2,switch,action,1.83,2.22,1.907,2.189,0.077,-0.031
+b5fa37a0-45f1-11e9-aa19-e96346c3828f,ok now switch the main language to chinese,3,the,,2.22,2.3,2.229,2.309,0.009,0.009
+b5fa37a0-45f1-11e9-aa19-e96346c3828f,ok now switch the main language to chinese,4,main,,2.3,2.54,2.349,2.53,0.049,-0.01
+b5fa37a0-45f1-11e9-aa19-e96346c3828f,ok now switch the main language to chinese,5,language,action,2.54,3.0,2.59,2.972,0.05,-0.028
+b5fa37a0-45f1-11e9-aa19-e96346c3828f,ok now switch the main language to chinese,6,to,,3.0,3.1,3.012,3.072,0.012,-0.028
+b5fa37a0-45f1-11e9-aa19-e96346c3828f,ok now switch the main language to chinese,7,chinese,object,3.1,3.76,3.152,3.714,0.052,-0.046
+b7859b20-4608-11e9-bc65-55b32b211b66,turn down the temperature in the bedroom,0,turn,action,0.28,0.49,0.282,0.464,0.002,-0.026
+b7859b20-4608-11e9-bc65-55b32b211b66,turn down the temperature in the bedroom,1,down,action,0.49,0.7,0.524,0.686,0.034,-0.014
+b7859b20-4608-11e9-bc65-55b32b211b66,turn down the temperature in the bedroom,2,the,,0.7,0.77,0.706,0.787,0.006,0.017
+b7859b20-4608-11e9-bc65-55b32b211b66,turn down the temperature in the bedroom,3,temperature,object,0.77,1.19,0.827,1.23,0.057,0.04
+b7859b20-4608-11e9-bc65-55b32b211b66,turn down the temperature in the bedroom,4,in,,1.19,1.3,1.251,1.291,0.061,-0.009
+b7859b20-4608-11e9-bc65-55b32b211b66,turn down the temperature in the bedroom,5,the,,1.3,1.36,1.311,1.392,0.011,0.032
+b7859b20-4608-11e9-bc65-55b32b211b66,turn down the temperature in the bedroom,6,bedroom,location,1.36,1.79,1.412,1.755,0.052,-0.035
+53705140-452f-11e9-b1e4-e5985dca719e,decrease the heating in the bathroom,0,decrease,action,0.53,0.96,0.541,0.962,0.011,0.002
+53705140-452f-11e9-b1e4-e5985dca719e,decrease the heating in the bathroom,1,the,,0.96,1.06,0.982,1.062,0.022,0.002
+53705140-452f-11e9-b1e4-e5985dca719e,decrease the heating in the bathroom,2,heating,object,1.06,1.4,1.082,1.403,0.022,0.003
+53705140-452f-11e9-b1e4-e5985dca719e,decrease the heating in the bathroom,3,in,,1.4,1.5,1.423,1.483,0.023,-0.017
+53705140-452f-11e9-b1e4-e5985dca719e,decrease the heating in the bathroom,4,the,,1.5,1.58,1.503,1.584,0.003,0.004
+53705140-452f-11e9-b1e4-e5985dca719e,decrease the heating in the bathroom,5,bathroom,location,1.58,2.13,1.604,2.045,0.024,-0.085
+5857b3f0-45e9-11e9-b578-494a5b19ab8b,increase the sound volume,0,increase,action,0.09,0.56,0.161,0.564,0.071,0.004
+5857b3f0-45e9-11e9-b578-494a5b19ab8b,increase the sound volume,1,the,,0.56,0.67,0.605,0.685,0.045,0.015
+5857b3f0-45e9-11e9-b578-494a5b19ab8b,increase the sound volume,2,sound,object,0.67,1.08,0.746,1.068,0.076,-0.012
+5857b3f0-45e9-11e9-b578-494a5b19ab8b,increase the sound volume,3,volume,object,1.08,1.75,1.129,1.673,0.049,-0.077
+df7f36e0-454f-11e9-aa52-bf2189a03a60,turn the temperature in the bedroom down,0,turn,action,0.43,0.64,0.444,0.625,0.014,-0.015
+df7f36e0-454f-11e9-aa52-bf2189a03a60,turn the temperature in the bedroom down,1,the,,0.64,0.78,0.645,0.726,0.005,-0.054
+df7f36e0-454f-11e9-aa52-bf2189a03a60,turn the temperature in the bedroom down,2,temperature,object,0.78,1.31,0.847,1.331,0.067,0.021
+df7f36e0-454f-11e9-aa52-bf2189a03a60,turn the temperature in the bedroom down,3,in,,1.31,1.43,1.351,1.411,0.041,-0.019
+df7f36e0-454f-11e9-aa52-bf2189a03a60,turn the temperature in the bedroom down,4,the,,1.43,1.49,1.431,1.512,0.001,0.022
+df7f36e0-454f-11e9-aa52-bf2189a03a60,turn the temperature in the bedroom down,5,bedroom,location,1.49,1.88,1.532,1.875,0.042,-0.005
+df7f36e0-454f-11e9-aa52-bf2189a03a60,turn the temperature in the bedroom down,6,down,action,1.88,2.27,1.915,2.177,0.035,-0.093
+8139d220-45b8-11e9-8ec0-7bf21d1cfe30,turn the bedroom lights on,0,turn,action,0.32,0.59,0.343,0.565,0.023,-0.025
+8139d220-45b8-11e9-8ec0-7bf21d1cfe30,turn the bedroom lights on,1,the,,0.59,0.66,0.605,0.666,0.015,0.006
+8139d220-45b8-11e9-8ec0-7bf21d1cfe30,turn the bedroom lights on,2,bedroom,location,0.66,1.0,0.686,1.008,0.026,0.008
+8139d220-45b8-11e9-8ec0-7bf21d1cfe30,turn the bedroom lights on,3,lights,object,1.0,1.29,1.049,1.291,0.049,0.001
+8139d220-45b8-11e9-8ec0-7bf21d1cfe30,turn the bedroom lights on,4,on,action,1.29,1.73,1.412,1.593,0.122,-0.137
+73cdba90-446c-11e9-beaa-1f3e1eab7bff,change language,0,change,action,0.42,0.75,0.444,0.767,0.024,0.017
+73cdba90-446c-11e9-beaa-1f3e1eab7bff,change language,1,language,action,0.75,1.24,0.787,1.231,0.037,-0.009
+82b16600-444f-11e9-beaa-1f3e1eab7bff,turn volume up,0,turn,action,0.11,0.29,0.061,0.223,-0.049,-0.067
+82b16600-444f-11e9-beaa-1f3e1eab7bff,turn volume up,1,volume,object,0.29,0.72,0.304,0.79,0.014,0.07
+82b16600-444f-11e9-beaa-1f3e1eab7bff,turn volume up,2,up,action,0.72,0.89,0.831,0.973,0.111,0.083
+f70e0d00-44ea-11e9-a1ea-79ca03012c0e,bathroom heat down,0,bathroom,location,0.84,1.4,0.905,1.347,0.065,-0.053
+f70e0d00-44ea-11e9-a1ea-79ca03012c0e,bathroom heat down,1,heat,object,1.51,2.04,1.548,1.829,0.038,-0.211
+f70e0d00-44ea-11e9-a1ea-79ca03012c0e,bathroom heat down,2,down,action,2.04,2.43,2.05,2.312,0.01,-0.118
+ab17fdc0-45ee-11e9-aa19-e96346c3828f,get me the newspaper,0,get,action,0.44,0.65,0.462,0.622,0.022,-0.028
+ab17fdc0-45ee-11e9-aa19-e96346c3828f,get me the newspaper,1,me,,0.65,0.8,0.683,0.723,0.033,-0.077
+ab17fdc0-45ee-11e9-aa19-e96346c3828f,get me the newspaper,2,the,,0.8,0.93,0.843,0.904,0.043,-0.026
+ab17fdc0-45ee-11e9-aa19-e96346c3828f,get me the newspaper,3,newspaper,object,0.93,2.33,0.964,2.249,0.034,-0.081
+047f3170-45e6-11e9-b578-494a5b19ab8b,switch the lights on,0,switch,action,0.59,1.02,0.687,0.95,0.097,-0.07
+047f3170-45e6-11e9-b578-494a5b19ab8b,switch the lights on,1,the,,1.02,1.14,1.031,1.112,0.011,-0.028
+047f3170-45e6-11e9-b578-494a5b19ab8b,switch the lights on,2,lights,object,1.14,1.5,1.192,1.516,0.052,0.016
+047f3170-45e6-11e9-b578-494a5b19ab8b,switch the lights on,3,on,action,1.5,1.87,1.597,1.758,0.097,-0.112
+0b3f5260-4609-11e9-bc65-55b32b211b66,bring juice,0,bring,action,0.28,0.63,0.322,0.584,0.042,-0.046
+0b3f5260-4609-11e9-bc65-55b32b211b66,bring juice,1,juice,object,0.63,1.18,0.665,1.068,0.035,-0.112
+46bd7380-44d3-11e9-a8b6-e96f2628bf65,pause music,0,pause,action,0.16,0.44,0.121,0.485,-0.039,0.045
+46bd7380-44d3-11e9-a8b6-e96f2628bf65,pause music,1,music,object,0.44,0.89,0.485,0.909,0.045,0.019
+dc64f0d0-454a-11e9-aa52-bf2189a03a60,turn on the lights in the bedroom,0,turn,action,0.47,0.68,0.482,0.683,0.012,0.003
+dc64f0d0-454a-11e9-aa52-bf2189a03a60,turn on the lights in the bedroom,1,on,action,0.68,0.86,0.723,0.883,0.043,0.023
+dc64f0d0-454a-11e9-aa52-bf2189a03a60,turn on the lights in the bedroom,2,the,,0.86,0.92,0.883,0.944,0.023,0.024
+dc64f0d0-454a-11e9-aa52-bf2189a03a60,turn on the lights in the bedroom,3,lights,object,0.92,1.24,0.944,1.225,0.024,-0.015
+dc64f0d0-454a-11e9-aa52-bf2189a03a60,turn on the lights in the bedroom,4,in,,1.24,1.3,1.245,1.305,0.005,0.005
+dc64f0d0-454a-11e9-aa52-bf2189a03a60,turn on the lights in the bedroom,5,the,,1.3,1.37,1.325,1.385,0.025,0.015
+dc64f0d0-454a-11e9-aa52-bf2189a03a60,turn on the lights in the bedroom,6,bedroom,location,1.37,1.95,1.426,1.867,0.056,-0.083
+8a4f8590-460c-11e9-bc65-55b32b211b66,too quiet,0,too,action,0.28,0.52,0.304,0.486,0.024,-0.034
+8a4f8590-460c-11e9-bc65-55b32b211b66,too quiet,1,quiet,action+object,0.52,1.01,0.588,1.013,0.068,0.003
+7f329e00-4598-11e9-bf4b-216bfa333ac2,play the music,0,play,action,0.0,0.25,0.02,0.181,0.02,-0.069
+7f329e00-4598-11e9-bf4b-216bfa333ac2,play the music,1,the,,0.25,0.39,0.282,0.383,0.032,-0.007
+7f329e00-4598-11e9-bf4b-216bfa333ac2,play the music,2,music,object,0.39,0.98,0.423,0.887,0.033,-0.093
+bfabdb60-45e1-11e9-81ce-69b74fd7e64e,kitchen heat down,0,kitchen,location,0.42,0.86,0.443,0.845,0.023,-0.015
+bfabdb60-45e1-11e9-81ce-69b74fd7e64e,kitchen heat down,1,heat,object,0.86,1.23,0.926,1.147,0.066,-0.083
+bfabdb60-45e1-11e9-81ce-69b74fd7e64e,kitchen heat down,2,down,action,1.23,1.7,1.228,1.59,-0.002,-0.11
+fa9757c0-45cf-11e9-9992-dfba019cb646,far too quiet,0,far,,0.38,0.63,0.381,0.602,0.001,-0.028
+fa9757c0-45cf-11e9-9992-dfba019cb646,far too quiet,1,too,action,0.63,0.79,0.663,0.783,0.033,-0.007
+fa9757c0-45cf-11e9-9992-dfba019cb646,far too quiet,2,quiet,action+object,0.79,1.25,0.823,1.225,0.033,-0.025
+4f56ffc0-45f0-11e9-aa19-e96346c3828f,decrease the heating in the washroom,0,decrease,action,0.47,0.98,0.501,0.962,0.031,-0.018
+4f56ffc0-45f0-11e9-aa19-e96346c3828f,decrease the heating in the washroom,1,the,,0.98,1.05,0.982,1.062,0.002,0.012
+4f56ffc0-45f0-11e9-aa19-e96346c3828f,decrease the heating in the washroom,2,heating,object,1.05,1.45,1.102,1.443,0.052,-0.007
+4f56ffc0-45f0-11e9-aa19-e96346c3828f,decrease the heating in the washroom,3,in,,1.45,1.53,1.483,1.523,0.033,-0.007
+4f56ffc0-45f0-11e9-aa19-e96346c3828f,decrease the heating in the washroom,4,the,,1.53,1.61,1.543,1.604,0.013,-0.006
+4f56ffc0-45f0-11e9-aa19-e96346c3828f,decrease the heating in the washroom,5,washroom,location,1.61,2.18,1.644,2.105,0.034,-0.075
+44f7e200-4510-11e9-9539-7f047cfe24d1,turn down the bathroom temperature,0,turn,action,0.37,0.64,0.381,0.621,0.011,-0.019
+44f7e200-4510-11e9-9539-7f047cfe24d1,turn down the bathroom temperature,1,down,action,0.64,0.82,0.661,0.822,0.021,0.002
+44f7e200-4510-11e9-9539-7f047cfe24d1,turn down the bathroom temperature,2,the,,0.82,0.91,0.822,0.922,0.002,0.012
+44f7e200-4510-11e9-9539-7f047cfe24d1,turn down the bathroom temperature,3,bathroom,location,0.91,1.4,0.962,1.323,0.052,-0.077
+44f7e200-4510-11e9-9539-7f047cfe24d1,turn down the bathroom temperature,4,temperature,object,1.4,2.09,1.403,2.104,0.003,0.014
+93d97150-45e1-11e9-81ce-69b74fd7e64e,lights on in the kitchen,0,lights,object,0.33,0.63,0.303,0.605,-0.027,-0.025
+93d97150-45e1-11e9-81ce-69b74fd7e64e,lights on in the kitchen,1,on,action,0.63,0.88,0.686,0.807,0.056,-0.073
+93d97150-45e1-11e9-81ce-69b74fd7e64e,lights on in the kitchen,2,in,,0.88,1.24,1.15,1.23,0.27,-0.01
+93d97150-45e1-11e9-81ce-69b74fd7e64e,lights on in the kitchen,3,the,,1.24,1.32,1.251,1.311,0.011,-0.009
+93d97150-45e1-11e9-81ce-69b74fd7e64e,lights on in the kitchen,4,kitchen,location,1.32,1.82,1.372,1.694,0.052,-0.126
+5606e960-4529-11e9-a843-8db76f4b5e29,ok now switch the main language to english,0,ok,,0.46,0.69,0.502,0.602,0.042,-0.088
+5606e960-4529-11e9-a843-8db76f4b5e29,ok now switch the main language to english,1,now,,0.69,0.81,0.683,0.823,-0.007,0.013
+5606e960-4529-11e9-a843-8db76f4b5e29,ok now switch the main language to english,2,switch,action,0.81,1.05,0.863,1.044,0.053,-0.006
+5606e960-4529-11e9-a843-8db76f4b5e29,ok now switch the main language to english,3,the,,1.05,1.21,1.124,1.225,0.074,0.015
+5606e960-4529-11e9-a843-8db76f4b5e29,ok now switch the main language to english,4,main,,1.21,1.44,1.245,1.405,0.035,-0.035
+5606e960-4529-11e9-a843-8db76f4b5e29,ok now switch the main language to english,5,language,action,1.44,1.73,1.446,1.727,0.006,-0.003
+5606e960-4529-11e9-a843-8db76f4b5e29,ok now switch the main language to english,6,to,,1.73,1.85,1.767,1.807,0.037,-0.043
+5606e960-4529-11e9-a843-8db76f4b5e29,ok now switch the main language to english,7,english,object,1.85,2.36,1.867,2.249,0.017,-0.111
+8ccd4b50-4552-11e9-aa52-bf2189a03a60,bring me some juice,0,bring,action,0.58,0.78,0.583,0.765,0.003,-0.015
+8ccd4b50-4552-11e9-aa52-bf2189a03a60,bring me some juice,1,me,,0.78,0.9,0.785,0.845,0.005,-0.055
+8ccd4b50-4552-11e9-aa52-bf2189a03a60,bring me some juice,2,some,,0.9,1.15,0.966,1.147,0.066,-0.003
+8ccd4b50-4552-11e9-aa52-bf2189a03a60,bring me some juice,3,juice,object,1.15,1.69,1.187,1.589,0.037,-0.101
+c0312fa0-45ef-11e9-aa19-e96346c3828f,get me my socks,0,get,action,0.44,0.67,0.464,0.626,0.024,-0.044
+c0312fa0-45ef-11e9-aa19-e96346c3828f,get me my socks,1,me,,0.67,0.73,0.687,0.747,0.017,0.017
+c0312fa0-45ef-11e9-aa19-e96346c3828f,get me my socks,2,my,,0.73,1.0,0.848,1.01,0.118,0.01
+c0312fa0-45ef-11e9-aa19-e96346c3828f,get me my socks,3,socks,object,1.0,1.68,1.111,1.555,0.111,-0.125
+7df31c20-4577-11e9-9600-8f19ade2128c,decrease the heating in the kitchen,0,decrease,action,0.27,0.72,0.281,0.723,0.011,0.003
+7df31c20-4577-11e9-9600-8f19ade2128c,decrease the heating in the kitchen,1,the,,0.72,0.81,0.743,0.823,0.023,0.013
+7df31c20-4577-11e9-9600-8f19ade2128c,decrease the heating in the kitchen,2,heating,object,0.81,1.16,0.864,1.165,0.054,0.005
+7df31c20-4577-11e9-9600-8f19ade2128c,decrease the heating in the kitchen,3,in,,1.16,1.23,1.185,1.245,0.025,0.015
+7df31c20-4577-11e9-9600-8f19ade2128c,decrease the heating in the kitchen,4,the,,1.23,1.29,1.245,1.305,0.015,0.015
+7df31c20-4577-11e9-9600-8f19ade2128c,decrease the heating in the kitchen,5,kitchen,location,1.29,1.75,1.346,1.687,0.056,-0.063
+2839b640-4464-11e9-beaa-1f3e1eab7bff,turn up the heat,0,turn,action,0.34,0.55,0.342,0.544,0.002,-0.006
+2839b640-4464-11e9-beaa-1f3e1eab7bff,turn up the heat,1,up,action,0.55,0.76,0.644,0.765,0.094,0.005
+2839b640-4464-11e9-beaa-1f3e1eab7bff,turn up the heat,2,the,,0.91,0.99,0.906,1.007,-0.004,0.017
+2839b640-4464-11e9-beaa-1f3e1eab7bff,turn up the heat,3,heat,object,0.99,1.42,1.067,1.309,0.077,-0.111
+2e435b50-45ee-11e9-aa19-e96346c3828f,decrease the heating,0,decrease,action,0.32,0.75,0.322,0.724,0.002,-0.026
+2e435b50-45ee-11e9-aa19-e96346c3828f,decrease the heating,1,the,,0.75,0.84,0.765,0.845,0.015,0.005
+2e435b50-45ee-11e9-aa19-e96346c3828f,decrease the heating,2,heating,object,0.84,1.35,0.885,1.308,0.045,-0.042
+7e59d970-4454-11e9-beaa-1f3e1eab7bff,turn the temperature up in the bathroom,0,turn,action,0.55,0.73,0.545,0.727,-0.005,-0.003
+7e59d970-4454-11e9-beaa-1f3e1eab7bff,turn the temperature up in the bathroom,1,the,,0.73,0.8,0.747,0.808,0.017,0.008
+7e59d970-4454-11e9-beaa-1f3e1eab7bff,turn the temperature up in the bathroom,2,temperature,object,0.8,1.25,0.848,1.272,0.048,0.022
+7e59d970-4454-11e9-beaa-1f3e1eab7bff,turn the temperature up in the bathroom,3,up,action,1.25,1.42,1.292,1.393,0.042,-0.027
+7e59d970-4454-11e9-beaa-1f3e1eab7bff,turn the temperature up in the bathroom,4,in,,1.42,1.5,1.434,1.494,0.014,-0.006
+7e59d970-4454-11e9-beaa-1f3e1eab7bff,turn the temperature up in the bathroom,5,the,,1.5,1.56,1.514,1.595,0.014,0.035
+7e59d970-4454-11e9-beaa-1f3e1eab7bff,turn the temperature up in the bathroom,6,bathroom,location,1.56,2.09,1.595,2.039,0.035,-0.051
+cd865fe0-4432-11e9-beaa-1f3e1eab7bff,switch on the lights in the kitchen,0,switch,action,0.15,0.43,0.222,0.444,0.072,0.014
+cd865fe0-4432-11e9-beaa-1f3e1eab7bff,switch on the lights in the kitchen,1,on,action,0.43,0.53,0.464,0.525,0.034,-0.005
+cd865fe0-4432-11e9-beaa-1f3e1eab7bff,switch on the lights in the kitchen,2,the,,0.53,0.6,0.525,0.585,-0.005,-0.015
+cd865fe0-4432-11e9-beaa-1f3e1eab7bff,switch on the lights in the kitchen,3,lights,object,0.6,0.86,0.646,0.868,0.046,0.008
+cd865fe0-4432-11e9-beaa-1f3e1eab7bff,switch on the lights in the kitchen,4,in,,0.86,0.92,0.888,0.929,0.028,0.009
+cd865fe0-4432-11e9-beaa-1f3e1eab7bff,switch on the lights in the kitchen,5,the,,0.92,1.01,0.949,1.009,0.029,-0.001
+cd865fe0-4432-11e9-beaa-1f3e1eab7bff,switch on the lights in the kitchen,6,kitchen,location,1.01,1.43,1.05,1.332,0.04,-0.098
+17a93530-4531-11e9-b1e4-e5985dca719e,lights on,0,lights,object,0.68,1.1,0.728,1.152,0.048,0.052
+17a93530-4531-11e9-b1e4-e5985dca719e,lights on,1,on,action,1.1,1.47,1.192,1.415,0.092,-0.055
+8addc420-4451-11e9-beaa-1f3e1eab7bff,louder please,0,louder,action+object,0.41,0.73,0.425,0.729,0.015,-0.001
+8addc420-4451-11e9-beaa-1f3e1eab7bff,louder please,1,please,,0.73,1.23,0.789,1.174,0.059,-0.056
+e1d7b230-4515-11e9-9035-7943ec3b842a,make it quieter,0,make,,0.14,0.37,0.184,0.389,0.044,0.019
+e1d7b230-4515-11e9-9035-7943ec3b842a,make it quieter,1,it,,0.37,0.43,0.41,0.471,0.04,0.041
+e1d7b230-4515-11e9-9035-7943ec3b842a,make it quieter,2,quieter,action+object,0.43,0.96,0.532,0.922,0.102,-0.038
+54817ae0-4576-11e9-9600-8f19ade2128c,lights on in the bathroom,0,lights,object,0.3,0.59,0.302,0.544,0.002,-0.046
+54817ae0-4576-11e9-9600-8f19ade2128c,lights on in the bathroom,1,on,action,0.59,0.77,0.584,0.766,-0.006,-0.004
+54817ae0-4576-11e9-9600-8f19ade2128c,lights on in the bathroom,2,in,,0.77,0.84,0.806,0.867,0.036,0.027
+54817ae0-4576-11e9-9600-8f19ade2128c,lights on in the bathroom,3,the,,0.84,0.9,0.867,0.927,0.027,0.027
+54817ae0-4576-11e9-9600-8f19ade2128c,lights on in the bathroom,4,bathroom,location,0.9,1.53,0.967,1.451,0.067,-0.079
+277e7520-452b-11e9-a843-8db76f4b5e29,change system language,0,change,action,0.36,0.67,0.383,0.706,0.023,0.036
+277e7520-452b-11e9-a843-8db76f4b5e29,change system language,1,system,,0.67,1.14,0.766,1.109,0.096,-0.031
+277e7520-452b-11e9-a843-8db76f4b5e29,change system language,2,language,action,1.14,1.76,1.169,1.693,0.029,-0.067
+3ff2b870-45a6-11e9-bf4b-216bfa333ac2,i need to practice my chinese switch the language,0,i,,0.18,0.28,0.261,0.281,0.081,0.001
+3ff2b870-45a6-11e9-bf4b-216bfa333ac2,i need to practice my chinese switch the language,1,need,,0.28,0.47,0.321,0.462,0.041,-0.008
+3ff2b870-45a6-11e9-bf4b-216bfa333ac2,i need to practice my chinese switch the language,2,to,,0.47,0.54,0.482,0.522,0.012,-0.018
+3ff2b870-45a6-11e9-bf4b-216bfa333ac2,i need to practice my chinese switch the language,3,practice,,0.54,1.05,0.582,1.044,0.042,-0.006
+3ff2b870-45a6-11e9-bf4b-216bfa333ac2,i need to practice my chinese switch the language,4,my,,1.05,1.21,1.084,1.205,0.034,-0.005
+3ff2b870-45a6-11e9-bf4b-216bfa333ac2,i need to practice my chinese switch the language,5,chinese,object,1.21,1.76,1.265,1.747,0.055,-0.013
+3ff2b870-45a6-11e9-bf4b-216bfa333ac2,i need to practice my chinese switch the language,6,switch,action,1.76,2.04,1.767,2.028,0.007,-0.012
+3ff2b870-45a6-11e9-bf4b-216bfa333ac2,i need to practice my chinese switch the language,7,the,,2.04,2.11,2.048,2.108,0.008,-0.002
+3ff2b870-45a6-11e9-bf4b-216bfa333ac2,i need to practice my chinese switch the language,8,language,action,2.11,2.7,2.189,2.67,0.079,-0.03
+e4f3b060-4432-11e9-beaa-1f3e1eab7bff,bedroom lights on,0,bedroom,location,0.42,0.76,0.424,0.747,0.004,-0.013
+e4f3b060-4432-11e9-beaa-1f3e1eab7bff,bedroom lights on,1,lights,object,0.76,1.01,0.787,1.029,0.027,0.019
+e4f3b060-4432-11e9-beaa-1f3e1eab7bff,bedroom lights on,2,on,action,1.01,1.37,1.13,1.272,0.12,-0.098
+32d83dd0-45cf-11e9-9992-dfba019cb646,lamp off,0,lamp,object,0.4,0.66,0.402,0.642,0.002,-0.018
+32d83dd0-45cf-11e9-9992-dfba019cb646,lamp off,1,off,action,0.66,0.91,0.723,0.904,0.063,-0.006
+3d024c80-4528-11e9-a843-8db76f4b5e29,i need to practice my english switch the language,0,i,,0.6,0.73,0.703,0.723,0.103,-0.007
+3d024c80-4528-11e9-a843-8db76f4b5e29,i need to practice my english switch the language,1,need,,0.73,0.9,0.763,0.904,0.033,0.004
+3d024c80-4528-11e9-a843-8db76f4b5e29,i need to practice my english switch the language,2,to,,0.9,0.99,0.924,0.984,0.024,-0.006
+3d024c80-4528-11e9-a843-8db76f4b5e29,i need to practice my english switch the language,3,practice,,0.99,1.43,1.024,1.426,0.034,-0.004
+3d024c80-4528-11e9-a843-8db76f4b5e29,i need to practice my english switch the language,4,my,,1.43,1.54,1.446,1.546,0.016,0.006
+3d024c80-4528-11e9-a843-8db76f4b5e29,i need to practice my english switch the language,5,english,object,1.54,2.17,1.646,2.068,0.106,-0.102
+3d024c80-4528-11e9-a843-8db76f4b5e29,i need to practice my english switch the language,6,switch,action,2.39,2.75,2.47,2.731,0.08,-0.019
+3d024c80-4528-11e9-a843-8db76f4b5e29,i need to practice my english switch the language,7,the,,2.75,2.86,2.771,2.851,0.021,-0.009
+3d024c80-4528-11e9-a843-8db76f4b5e29,i need to practice my english switch the language,8,language,action,2.86,3.51,2.891,3.433,0.031,-0.077
+fb787e20-450d-11e9-9539-7f047cfe24d1,turn on the lamp,0,turn,action,0.47,0.59,0.423,0.584,-0.047,-0.006
+fb787e20-450d-11e9-9539-7f047cfe24d1,turn on the lamp,1,on,action,0.59,0.74,0.604,0.725,0.014,-0.015
+fb787e20-450d-11e9-9539-7f047cfe24d1,turn on the lamp,2,the,,0.74,0.84,0.745,0.825,0.005,-0.015
+fb787e20-450d-11e9-9539-7f047cfe24d1,turn on the lamp,3,lamp,object,0.84,1.25,0.906,1.167,0.066,-0.083
+aeed21b0-452a-11e9-a843-8db76f4b5e29,set my phone's language to korean,0,set,action,0.36,0.57,0.421,0.561,0.061,-0.009
+aeed21b0-452a-11e9-a843-8db76f4b5e29,set my phone's language to korean,1,my,,0.57,0.67,0.581,0.681,0.011,0.011
+aeed21b0-452a-11e9-a843-8db76f4b5e29,set my phone's language to korean,2,phone's,,0.67,1.11,0.762,1.082,0.092,-0.028
+aeed21b0-452a-11e9-a843-8db76f4b5e29,set my phone's language to korean,3,language,action,1.11,1.5,1.142,1.503,0.032,0.003
+aeed21b0-452a-11e9-a843-8db76f4b5e29,set my phone's language to korean,4,to,,1.5,1.63,1.543,1.603,0.043,-0.027
+aeed21b0-452a-11e9-a843-8db76f4b5e29,set my phone's language to korean,5,korean,object,1.63,2.21,1.663,2.084,0.033,-0.126
+b3a0a9a0-4464-11e9-beaa-1f3e1eab7bff,turn off the washroom lights,0,turn,action,0.19,0.44,0.262,0.443,0.072,0.003
+b3a0a9a0-4464-11e9-beaa-1f3e1eab7bff,turn off the washroom lights,1,off,action,0.44,0.79,0.544,0.726,0.104,-0.064
+b3a0a9a0-4464-11e9-beaa-1f3e1eab7bff,turn off the washroom lights,2,the,,0.79,0.89,0.806,0.887,0.016,-0.003
+b3a0a9a0-4464-11e9-beaa-1f3e1eab7bff,turn off the washroom lights,3,washroom,location,0.89,1.5,0.968,1.471,0.078,-0.029
+b3a0a9a0-4464-11e9-beaa-1f3e1eab7bff,turn off the washroom lights,4,lights,object,1.5,1.93,1.532,1.854,0.032,-0.076
+b2f698d0-4526-11e9-a843-8db76f4b5e29,bedroom lights off,0,bedroom,location,0.16,0.51,0.162,0.485,0.002,-0.025
+b2f698d0-4526-11e9-a843-8db76f4b5e29,bedroom lights off,1,lights,object,0.51,0.82,0.525,0.768,0.015,-0.052
+b2f698d0-4526-11e9-a843-8db76f4b5e29,bedroom lights off,2,off,action,0.86,1.26,0.93,1.112,0.07,-0.148
+4b1981b0-4633-11e9-bc65-55b32b211b66,bring shoes,0,bring,action,0.35,0.53,0.345,0.569,-0.005,0.039
+4b1981b0-4633-11e9-bc65-55b32b211b66,bring shoes,1,shoes,object,0.53,1.09,0.63,0.975,0.1,-0.115
+a93012e0-4549-11e9-aa52-bf2189a03a60,go get me my socks,0,go,action,0.23,0.37,0.221,0.301,-0.009,-0.069
+a93012e0-4549-11e9-aa52-bf2189a03a60,go get me my socks,1,get,action,0.37,0.6,0.422,0.582,0.052,-0.018
+a93012e0-4549-11e9-aa52-bf2189a03a60,go get me my socks,2,me,,0.6,0.73,0.602,0.683,0.002,-0.047
+a93012e0-4549-11e9-aa52-bf2189a03a60,go get me my socks,3,my,,0.73,0.92,0.783,0.944,0.053,0.024
+a93012e0-4549-11e9-aa52-bf2189a03a60,go get me my socks,4,socks,object,0.92,1.61,1.024,1.546,0.104,-0.064
+dace5570-4501-11e9-a1ea-79ca03012c0e,reduce audio volume,0,reduce,action,0.35,0.64,0.344,0.667,-0.006,0.027
+dace5570-4501-11e9-a1ea-79ca03012c0e,reduce audio volume,1,audio,object,0.64,0.83,0.667,0.849,0.027,0.019
+dace5570-4501-11e9-a1ea-79ca03012c0e,reduce audio volume,2,volume,object,0.83,1.15,0.849,1.152,0.019,0.002
+1aaa0e50-45cf-11e9-9992-dfba019cb646,decrease audio volume,0,decrease,action,0.03,0.42,0.02,0.485,-0.01,0.065
+1aaa0e50-45cf-11e9-9992-dfba019cb646,decrease audio volume,1,audio,object,0.42,0.71,0.485,0.687,0.065,-0.023
+1aaa0e50-45cf-11e9-9992-dfba019cb646,decrease audio volume,2,volume,object,0.71,1.22,0.728,1.132,0.018,-0.088
+7c1b7bc0-4510-11e9-9539-7f047cfe24d1,switch off the lights,0,switch,action,0.44,0.8,0.506,0.789,0.066,-0.011
+7c1b7bc0-4510-11e9-9539-7f047cfe24d1,switch off the lights,1,off,action,0.8,1.01,0.85,0.991,0.05,-0.019
+7c1b7bc0-4510-11e9-9539-7f047cfe24d1,switch off the lights,2,the,,1.01,1.1,1.032,1.113,0.022,0.013
+7c1b7bc0-4510-11e9-9539-7f047cfe24d1,switch off the lights,3,lights,object,1.1,1.77,1.194,1.639,0.094,-0.131
+9a9cea10-45b6-11e9-8ec0-7bf21d1cfe30,go get me some juice,0,go,action,0.49,0.66,0.505,0.586,0.015,-0.074
+9a9cea10-45b6-11e9-8ec0-7bf21d1cfe30,go get me some juice,1,get,action,0.66,0.86,0.707,0.849,0.047,-0.011
+9a9cea10-45b6-11e9-8ec0-7bf21d1cfe30,go get me some juice,2,me,,0.86,0.96,0.869,0.93,0.009,-0.03
+9a9cea10-45b6-11e9-8ec0-7bf21d1cfe30,go get me some juice,3,some,,0.96,1.17,1.031,1.172,0.071,0.002
+9a9cea10-45b6-11e9-8ec0-7bf21d1cfe30,go get me some juice,4,juice,object,1.17,1.64,1.213,1.576,0.043,-0.064
+787a7150-453e-11e9-b1e4-e5985dca719e,could you increase the heating please,0,could,,0.3,0.49,0.323,0.485,0.023,-0.005
+787a7150-453e-11e9-b1e4-e5985dca719e,could you increase the heating please,1,you,,0.49,0.62,0.525,0.606,0.035,-0.014
+787a7150-453e-11e9-b1e4-e5985dca719e,could you increase the heating please,2,increase,action,0.62,0.99,0.646,1.01,0.026,0.02
+787a7150-453e-11e9-b1e4-e5985dca719e,could you increase the heating please,3,the,,0.99,1.09,1.03,1.09,0.04,0.0
+787a7150-453e-11e9-b1e4-e5985dca719e,could you increase the heating please,4,heating,object,1.09,1.46,1.151,1.434,0.061,-0.026
+787a7150-453e-11e9-b1e4-e5985dca719e,could you increase the heating please,5,please,,1.46,1.91,1.474,1.858,0.014,-0.052
+54f25c20-45d9-11e9-81ce-69b74fd7e64e,resume,0,resume,action+object,0.47,1.25,0.504,1.15,0.034,-0.1

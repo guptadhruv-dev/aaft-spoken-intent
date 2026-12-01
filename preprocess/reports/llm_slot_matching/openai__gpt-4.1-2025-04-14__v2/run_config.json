@@ -1,0 +1,18 @@
+{
+  "provider": "openai",
+  "base_url": null,
+  "prompt_file": "annotations/prompts/slot_matching_v2.yaml",
+  "prompt_version": 2,
+  "prompt_sha256": "f92d06c70e15cc9612a057d29a644a218f48ce34b95ed993302d1d2c4321f4d3",
+  "runs": 5,
+  "request_params": {
+    "model": "gpt-4.1-2025-04-14",
+    "temperature": 0.0,
+    "seed": 533,
+    "response_format": {
+      "type": "json_object"
+    },
+    "max_completion_tokens": 300
+  },
+  "n_phrases": 248
+}

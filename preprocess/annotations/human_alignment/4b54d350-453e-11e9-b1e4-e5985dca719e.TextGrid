@@ -1,0 +1,44 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 1.621 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0 
+        xmax = 1.621 
+        intervals: size = 5 
+        intervals [1]:
+            xmin = 0 
+            xmax = 0.29774187813178793 
+            text = "" 
+        intervals [2]:
+            xmin = 0.29774187813178793 
+            xmax = 0.5155428344541411 
+            text = "bring" 
+        intervals [3]:
+            xmin = 0.5155428344541411 
+            xmax = 0.6284113462325266 
+            text = "the" 
+        intervals [4]:
+            xmin = 0.6284113462325266 
+            xmax = 1.3223763366199432 
+            text = "newspaper" 
+        intervals [5]:
+            xmin = 1.3223763366199432 
+            xmax = 1.621 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "transcript" 
+        xmin = 0 
+        xmax = 1.621 
+        intervals: size = 1 
+        intervals [1]:
+            xmin = 0 
+            xmax = 1.621 
+            text = "bring the newspaper" 

@@ -1,0 +1,6277 @@
+{
+ "allow a different language": {
+  "raw": "Allow a different language",
+  "tokens": [
+   "allow",
+   "a",
+   "different",
+   "language"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "none",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    3
+   ],
+   "location": [],
+   "object": []
+  },
+  "majority_found": true
+ },
+ "bathroom heat down": {
+  "raw": "Bathroom heat down",
+  "tokens": [
+   "bathroom",
+   "heat",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "bathroom heat up": {
+  "raw": "Bathroom heat up",
+  "tokens": [
+   "bathroom",
+   "heat",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "bathroom lights on": {
+  "raw": "Bathroom lights on",
+  "tokens": [
+   "bathroom",
+   "lights",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "bedroom heat down": {
+  "raw": "Bedroom heat down",
+  "tokens": [
+   "bedroom",
+   "heat",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "bedroom heat up": {
+  "raw": "Bedroom heat up",
+  "tokens": [
+   "bedroom",
+   "heat",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "bedroom lights off": {
+  "raw": "Bedroom lights off",
+  "tokens": [
+   "bedroom",
+   "lights",
+   "off"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "bedroom lights on": {
+  "raw": "Bedroom lights on",
+  "tokens": [
+   "bedroom",
+   "lights",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "bring juice": {
+  "raw": "Bring juice",
+  "tokens": [
+   "bring",
+   "juice"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "juice",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "bring me my shoes": {
+  "raw": "Bring me my shoes",
+  "tokens": [
+   "bring",
+   "me",
+   "my",
+   "shoes"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "shoes",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "bring me my socks": {
+  "raw": "Bring me my socks",
+  "tokens": [
+   "bring",
+   "me",
+   "my",
+   "socks"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "socks",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "bring me some juice": {
+  "raw": "Bring me some juice",
+  "tokens": [
+   "bring",
+   "me",
+   "some",
+   "juice"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "juice",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "bring me the newspaper": {
+  "raw": "Bring me the newspaper",
+  "tokens": [
+   "bring",
+   "me",
+   "the",
+   "newspaper"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "newspaper",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "bring my shoes": {
+  "raw": "Bring my shoes",
+  "tokens": [
+   "bring",
+   "my",
+   "shoes"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "shoes",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "bring my socks": {
+  "raw": "Bring my socks",
+  "tokens": [
+   "bring",
+   "my",
+   "socks"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "socks",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "bring newspaper": {
+  "raw": "Bring newspaper",
+  "tokens": [
+   "bring",
+   "newspaper"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "newspaper",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "bring shoes": {
+  "raw": "Bring shoes",
+  "tokens": [
+   "bring",
+   "shoes"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "shoes",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "bring socks": {
+  "raw": "Bring socks",
+  "tokens": [
+   "bring",
+   "socks"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "socks",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "bring some juice": {
+  "raw": "Bring some juice",
+  "tokens": [
+   "bring",
+   "some",
+   "juice"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "juice",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "bring the newspaper": {
+  "raw": "Bring the newspaper",
+  "tokens": [
+   "bring",
+   "the",
+   "newspaper"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "newspaper",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "change language": {
+  "raw": "Change language",
+  "tokens": [
+   "change",
+   "language"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "none",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": []
+  },
+  "majority_found": true
+ },
+ "change system language": {
+  "raw": "Change system language",
+  "tokens": [
+   "change",
+   "system",
+   "language"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "none",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    2
+   ],
+   "location": [],
+   "object": []
+  },
+  "majority_found": true
+ },
+ "change the language": {
+  "raw": "Change the language",
+  "tokens": [
+   "change",
+   "the",
+   "language"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "none",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    2
+   ],
+   "location": [],
+   "object": []
+  },
+  "majority_found": true
+ },
+ "could you decrease the heating": {
+  "raw": "Could you decrease the heating?",
+  "tokens": [
+   "could",
+   "you",
+   "decrease",
+   "the",
+   "heating"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "could you decrease the heating please": {
+  "raw": "Could you decrease the heating please?",
+  "tokens": [
+   "could",
+   "you",
+   "decrease",
+   "the",
+   "heating",
+   "please"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "could you increase the heating": {
+  "raw": "Could you increase the heating?",
+  "tokens": [
+   "could",
+   "you",
+   "increase",
+   "the",
+   "heating"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "could you increase the heating please": {
+  "raw": "Could you increase the heating please?",
+  "tokens": [
+   "could",
+   "you",
+   "increase",
+   "the",
+   "heating",
+   "please"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "decrease audio volume": {
+  "raw": "Decrease audio volume",
+  "tokens": [
+   "decrease",
+   "audio",
+   "volume"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "decrease sound levels": {
+  "raw": "Decrease sound levels",
+  "tokens": [
+   "decrease",
+   "sound",
+   "levels"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    1,
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "decrease the heating": {
+  "raw": "Decrease the heating",
+  "tokens": [
+   "decrease",
+   "the",
+   "heating"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "decrease the heating in the bathroom": {
+  "raw": "Decrease the heating in the bathroom",
+  "tokens": [
+   "decrease",
+   "the",
+   "heating",
+   "in",
+   "the",
+   "bathroom"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "decrease the heating in the bedroom": {
+  "raw": "Decrease the heating in the bedroom",
+  "tokens": [
+   "decrease",
+   "the",
+   "heating",
+   "in",
+   "the",
+   "bedroom"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "decrease the heating in the kitchen": {
+  "raw": "Decrease the heating in the kitchen",
+  "tokens": [
+   "decrease",
+   "the",
+   "heating",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "decrease the heating in the washroom": {
+  "raw": "Decrease the heating in the washroom",
+  "tokens": [
+   "decrease",
+   "the",
+   "heating",
+   "in",
+   "the",
+   "washroom"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "decrease the temperature": {
+  "raw": "Decrease the temperature",
+  "tokens": [
+   "decrease",
+   "the",
+   "temperature"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "decrease the temperature in the bathroom": {
+  "raw": "Decrease the temperature in the bathroom",
+  "tokens": [
+   "decrease",
+   "the",
+   "temperature",
+   "in",
+   "the",
+   "bathroom"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "decrease the temperature in the bedroom": {
+  "raw": "Decrease the temperature in the bedroom",
+  "tokens": [
+   "decrease",
+   "the",
+   "temperature",
+   "in",
+   "the",
+   "bedroom"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "decrease the temperature in the kitchen": {
+  "raw": "Decrease the temperature in the kitchen",
+  "tokens": [
+   "decrease",
+   "the",
+   "temperature",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "decrease the temperature in the washroom": {
+  "raw": "Decrease the temperature in the washroom",
+  "tokens": [
+   "decrease",
+   "the",
+   "temperature",
+   "in",
+   "the",
+   "washroom"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "decrease the volume": {
+  "raw": "Decrease the volume",
+  "tokens": [
+   "decrease",
+   "the",
+   "volume"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "decrease volume": {
+  "raw": "Decrease volume",
+  "tokens": [
+   "decrease",
+   "volume"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "far too loud": {
+  "raw": "Far too loud",
+  "tokens": [
+   "far",
+   "too",
+   "loud"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1,
+    2
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "far too quiet": {
+  "raw": "Far too quiet",
+  "tokens": [
+   "far",
+   "too",
+   "quiet"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1,
+    2
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "fetch my shoes": {
+  "raw": "Fetch my shoes",
+  "tokens": [
+   "fetch",
+   "my",
+   "shoes"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "shoes",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "fetch my socks": {
+  "raw": "Fetch my socks",
+  "tokens": [
+   "fetch",
+   "my",
+   "socks"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "socks",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "fetch the newspaper": {
+  "raw": "Fetch the newspaper",
+  "tokens": [
+   "fetch",
+   "the",
+   "newspaper"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "newspaper",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "get me my shoes": {
+  "raw": "Get me my shoes",
+  "tokens": [
+   "get",
+   "me",
+   "my",
+   "shoes"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "shoes",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "get me my socks": {
+  "raw": "Get me my socks",
+  "tokens": [
+   "get",
+   "me",
+   "my",
+   "socks"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "socks",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "get me some juice": {
+  "raw": "Get me some juice",
+  "tokens": [
+   "get",
+   "me",
+   "some",
+   "juice"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "juice",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "get me the newspaper": {
+  "raw": "Get me the newspaper",
+  "tokens": [
+   "get",
+   "me",
+   "the",
+   "newspaper"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "newspaper",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "go get me my shoes": {
+  "raw": "Go get me my shoes",
+  "tokens": [
+   "go",
+   "get",
+   "me",
+   "my",
+   "shoes"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "shoes",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "go get me my socks": {
+  "raw": "Go get me my socks",
+  "tokens": [
+   "go",
+   "get",
+   "me",
+   "my",
+   "socks"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "socks",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "go get me some juice": {
+  "raw": "Go get me some juice",
+  "tokens": [
+   "go",
+   "get",
+   "me",
+   "some",
+   "juice"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "juice",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "go get the newspaper": {
+  "raw": "Go get the newspaper",
+  "tokens": [
+   "go",
+   "get",
+   "the",
+   "newspaper"
+  ],
+  "labels": {
+   "action": "bring",
+   "object": "newspaper",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "heat down": {
+  "raw": "Heat down",
+  "tokens": [
+   "heat",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "heat up": {
+  "raw": "Heat up",
+  "tokens": [
+   "heat",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "i can't hear that": {
+  "raw": "I can't hear that",
+  "tokens": [
+   "i",
+   "can't",
+   "hear",
+   "that"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1,
+    2
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "i couldn't hear anything turn up the volume": {
+  "raw": "I couldn't hear anything, turn up the volume",
+  "tokens": [
+   "i",
+   "couldn't",
+   "hear",
+   "anything",
+   "turn",
+   "up",
+   "the",
+   "volume"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    4,
+    5
+   ],
+   "location": [],
+   "object": [
+    7
+   ]
+  },
+  "majority_found": true
+ },
+ "i need to hear this increase the volume": {
+  "raw": "I need to hear this, increase the volume",
+  "tokens": [
+   "i",
+   "need",
+   "to",
+   "hear",
+   "this",
+   "increase",
+   "the",
+   "volume"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    5
+   ],
+   "location": [],
+   "object": [
+    7
+   ]
+  },
+  "majority_found": true
+ },
+ "i need to practice my chinese switch the language": {
+  "raw": "I need to practice my Chinese. Switch the language",
+  "tokens": [
+   "i",
+   "need",
+   "to",
+   "practice",
+   "my",
+   "chinese",
+   "switch",
+   "the",
+   "language"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "Chinese",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    6,
+    8
+   ],
+   "location": [],
+   "object": [
+    5
+   ]
+  },
+  "majority_found": true
+ },
+ "i need to practice my english switch the language": {
+  "raw": "I need to practice my English. Switch the language",
+  "tokens": [
+   "i",
+   "need",
+   "to",
+   "practice",
+   "my",
+   "english",
+   "switch",
+   "the",
+   "language"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "English",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    6,
+    8
+   ],
+   "location": [],
+   "object": [
+    5
+   ]
+  },
+  "majority_found": true
+ },
+ "i need to practice my german switch the language": {
+  "raw": "I need to practice my German. Switch the language",
+  "tokens": [
+   "i",
+   "need",
+   "to",
+   "practice",
+   "my",
+   "german",
+   "switch",
+   "the",
+   "language"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "German",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    6,
+    8
+   ],
+   "location": [],
+   "object": [
+    5
+   ]
+  },
+  "majority_found": true
+ },
+ "i need to practice my korean switch the language": {
+  "raw": "I need to practice my Korean. Switch the language",
+  "tokens": [
+   "i",
+   "need",
+   "to",
+   "practice",
+   "my",
+   "korean",
+   "switch",
+   "the",
+   "language"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "Korean",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    6,
+    8
+   ],
+   "location": [],
+   "object": [
+    5
+   ]
+  },
+  "majority_found": true
+ },
+ "i need volume": {
+  "raw": "I need volume",
+  "tokens": [
+   "i",
+   "need",
+   "volume"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "increase the heating": {
+  "raw": "Increase the heating",
+  "tokens": [
+   "increase",
+   "the",
+   "heating"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "increase the heating in the bathroom": {
+  "raw": "Increase the heating in the bathroom",
+  "tokens": [
+   "increase",
+   "the",
+   "heating",
+   "in",
+   "the",
+   "bathroom"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "increase the heating in the bedroom": {
+  "raw": "Increase the heating in the bedroom",
+  "tokens": [
+   "increase",
+   "the",
+   "heating",
+   "in",
+   "the",
+   "bedroom"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "increase the heating in the kitchen": {
+  "raw": "Increase the heating in the kitchen",
+  "tokens": [
+   "increase",
+   "the",
+   "heating",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "increase the heating in the washroom": {
+  "raw": "Increase the heating in the washroom",
+  "tokens": [
+   "increase",
+   "the",
+   "heating",
+   "in",
+   "the",
+   "washroom"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "increase the sound": {
+  "raw": "Increase the sound",
+  "tokens": [
+   "increase",
+   "the",
+   "sound"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "increase the sound volume": {
+  "raw": "Increase the sound volume",
+  "tokens": [
+   "increase",
+   "the",
+   "sound",
+   "volume"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "increase the temperature": {
+  "raw": "Increase the temperature",
+  "tokens": [
+   "increase",
+   "the",
+   "temperature"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "increase the temperature in the bathroom": {
+  "raw": "Increase the temperature in the bathroom",
+  "tokens": [
+   "increase",
+   "the",
+   "temperature",
+   "in",
+   "the",
+   "bathroom"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "increase the temperature in the bedroom": {
+  "raw": "Increase the temperature in the bedroom",
+  "tokens": [
+   "increase",
+   "the",
+   "temperature",
+   "in",
+   "the",
+   "bedroom"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "increase the temperature in the kitchen": {
+  "raw": "Increase the temperature in the kitchen",
+  "tokens": [
+   "increase",
+   "the",
+   "temperature",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "increase the temperature in the washroom": {
+  "raw": "Increase the temperature in the washroom",
+  "tokens": [
+   "increase",
+   "the",
+   "temperature",
+   "in",
+   "the",
+   "washroom"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "increase the volume": {
+  "raw": "Increase the volume",
+  "tokens": [
+   "increase",
+   "the",
+   "volume"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "it's too loud turn it down": {
+  "raw": "It\u2019s too loud, turn it down",
+  "tokens": [
+   "it's",
+   "too",
+   "loud",
+   "turn",
+   "it",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    5
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "it's too loud turn the volume down": {
+  "raw": "It\u2019s too loud, turn the volume down",
+  "tokens": [
+   "it's",
+   "too",
+   "loud",
+   "turn",
+   "the",
+   "volume",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    6
+   ],
+   "location": [],
+   "object": [
+    5
+   ]
+  },
+  "majority_found": true
+ },
+ "kitchen heat down": {
+  "raw": "Kitchen heat down",
+  "tokens": [
+   "kitchen",
+   "heat",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "kitchen heat up": {
+  "raw": "Kitchen heat up",
+  "tokens": [
+   "kitchen",
+   "heat",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "kitchen lights off": {
+  "raw": "Kitchen lights off",
+  "tokens": [
+   "kitchen",
+   "lights",
+   "off"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "kitchen lights on": {
+  "raw": "Kitchen lights on",
+  "tokens": [
+   "kitchen",
+   "lights",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "lamp off": {
+  "raw": "Lamp off",
+  "tokens": [
+   "lamp",
+   "off"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lamp",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "lamp on": {
+  "raw": "Lamp on",
+  "tokens": [
+   "lamp",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lamp",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "language settings": {
+  "raw": "Language settings",
+  "tokens": [
+   "language",
+   "settings"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "none",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": []
+  },
+  "majority_found": true
+ },
+ "less heat": {
+  "raw": "Less heat",
+  "tokens": [
+   "less",
+   "heat"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "lights off": {
+  "raw": "Lights off",
+  "tokens": [
+   "lights",
+   "off"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "lights off in the bedroom": {
+  "raw": "Lights off in the bedroom",
+  "tokens": [
+   "lights",
+   "off",
+   "in",
+   "the",
+   "bedroom"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    4
+   ],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "lights off in the kitchen": {
+  "raw": "Lights off in the kitchen",
+  "tokens": [
+   "lights",
+   "off",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    4
+   ],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "lights off in the washroom": {
+  "raw": "Lights off in the washroom",
+  "tokens": [
+   "lights",
+   "off",
+   "in",
+   "the",
+   "washroom"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    4
+   ],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "lights on": {
+  "raw": "Lights on",
+  "tokens": [
+   "lights",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "lights on in the bathroom": {
+  "raw": "Lights on in the bathroom",
+  "tokens": [
+   "lights",
+   "on",
+   "in",
+   "the",
+   "bathroom"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    4
+   ],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "lights on in the bedroom": {
+  "raw": "Lights on in the bedroom",
+  "tokens": [
+   "lights",
+   "on",
+   "in",
+   "the",
+   "bedroom"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    4
+   ],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "lights on in the kitchen": {
+  "raw": "Lights on in the kitchen",
+  "tokens": [
+   "lights",
+   "on",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    4
+   ],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "lights on in the washroom": {
+  "raw": "Lights on in the washroom",
+  "tokens": [
+   "lights",
+   "on",
+   "in",
+   "the",
+   "washroom"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    4
+   ],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "louder": {
+  "raw": "Louder",
+  "tokens": [
+   "louder"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "louder phone": {
+  "raw": "Louder phone",
+  "tokens": [
+   "louder",
+   "phone"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "louder please": {
+  "raw": "Louder please",
+  "tokens": [
+   "louder",
+   "please"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "lower the volume": {
+  "raw": "Lower the volume",
+  "tokens": [
+   "lower",
+   "the",
+   "volume"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "make it cooler": {
+  "raw": "Make it cooler",
+  "tokens": [
+   "make",
+   "it",
+   "cooler"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "make it hotter": {
+  "raw": "Make it hotter",
+  "tokens": [
+   "make",
+   "it",
+   "hotter"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "make it louder": {
+  "raw": "Make it louder",
+  "tokens": [
+   "make",
+   "it",
+   "louder"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "make it quieter": {
+  "raw": "Make it quieter",
+  "tokens": [
+   "make",
+   "it",
+   "quieter"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "make the music louder": {
+  "raw": "Make the music louder",
+  "tokens": [
+   "make",
+   "the",
+   "music",
+   "louder"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "make the music softer": {
+  "raw": "Make the music softer",
+  "tokens": [
+   "make",
+   "the",
+   "music",
+   "softer"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "more heat": {
+  "raw": "More heat",
+  "tokens": [
+   "more",
+   "heat"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "ok now switch the main language to chinese": {
+  "raw": "OK now switch the main language to Chinese",
+  "tokens": [
+   "ok",
+   "now",
+   "switch",
+   "the",
+   "main",
+   "language",
+   "to",
+   "chinese"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "Chinese",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2,
+    5
+   ],
+   "location": [],
+   "object": [
+    7
+   ]
+  },
+  "majority_found": true
+ },
+ "ok now switch the main language to english": {
+  "raw": "OK now switch the main language to English",
+  "tokens": [
+   "ok",
+   "now",
+   "switch",
+   "the",
+   "main",
+   "language",
+   "to",
+   "english"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "English",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2,
+    5
+   ],
+   "location": [],
+   "object": [
+    7
+   ]
+  },
+  "majority_found": true
+ },
+ "ok now switch the main language to german": {
+  "raw": "OK now switch the main language to German",
+  "tokens": [
+   "ok",
+   "now",
+   "switch",
+   "the",
+   "main",
+   "language",
+   "to",
+   "german"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "German",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2,
+    5
+   ],
+   "location": [],
+   "object": [
+    7
+   ]
+  },
+  "majority_found": true
+ },
+ "ok now switch the main language to korean": {
+  "raw": "OK now switch the main language to Korean",
+  "tokens": [
+   "ok",
+   "now",
+   "switch",
+   "the",
+   "main",
+   "language",
+   "to",
+   "korean"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "Korean",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2,
+    5
+   ],
+   "location": [],
+   "object": [
+    7
+   ]
+  },
+  "majority_found": true
+ },
+ "open language settings": {
+  "raw": "Open language settings",
+  "tokens": [
+   "open",
+   "language",
+   "settings"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "none",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": []
+  },
+  "majority_found": true
+ },
+ "pause": {
+  "raw": "Pause",
+  "tokens": [
+   "pause"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "music",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": []
+  },
+  "majority_found": true
+ },
+ "pause music": {
+  "raw": "Pause music",
+  "tokens": [
+   "pause",
+   "music"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "music",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "pause the music": {
+  "raw": "Pause the music",
+  "tokens": [
+   "pause",
+   "the",
+   "music"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "music",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "play": {
+  "raw": "Play",
+  "tokens": [
+   "play"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "music",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "play music": {
+  "raw": "Play music",
+  "tokens": [
+   "play",
+   "music"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "music",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "play the music": {
+  "raw": "Play the music",
+  "tokens": [
+   "play",
+   "the",
+   "music"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "music",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "put on the music": {
+  "raw": "Put on the music",
+  "tokens": [
+   "put",
+   "on",
+   "the",
+   "music"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "music",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "quieter": {
+  "raw": "Quieter",
+  "tokens": [
+   "quieter"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "reduce audio volume": {
+  "raw": "Reduce audio volume",
+  "tokens": [
+   "reduce",
+   "audio",
+   "volume"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "resume": {
+  "raw": "Resume",
+  "tokens": [
+   "resume"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "music",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": []
+  },
+  "majority_found": true
+ },
+ "resume music": {
+  "raw": "Resume music",
+  "tokens": [
+   "resume",
+   "music"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "music",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "set language to chinese": {
+  "raw": "Set language to Chinese",
+  "tokens": [
+   "set",
+   "language",
+   "to",
+   "chinese"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "Chinese",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "set language to english": {
+  "raw": "Set language to English",
+  "tokens": [
+   "set",
+   "language",
+   "to",
+   "english"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "English",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "set language to german": {
+  "raw": "Set language to German",
+  "tokens": [
+   "set",
+   "language",
+   "to",
+   "german"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "German",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "set language to korean": {
+  "raw": "Set language to Korean",
+  "tokens": [
+   "set",
+   "language",
+   "to",
+   "korean"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "Korean",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "set my device to chinese": {
+  "raw": "Set my device to Chinese",
+  "tokens": [
+   "set",
+   "my",
+   "device",
+   "to",
+   "chinese"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "Chinese",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    2
+   ],
+   "location": [],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "set my phone's language to chinese": {
+  "raw": "Set my phone's language to Chinese",
+  "tokens": [
+   "set",
+   "my",
+   "phone's",
+   "language",
+   "to",
+   "chinese"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "Chinese",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    3
+   ],
+   "location": [],
+   "object": [
+    5
+   ]
+  },
+  "majority_found": true
+ },
+ "set my phone's language to english": {
+  "raw": "Set my phone's language to English",
+  "tokens": [
+   "set",
+   "my",
+   "phone's",
+   "language",
+   "to",
+   "english"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "English",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    3
+   ],
+   "location": [],
+   "object": [
+    5
+   ]
+  },
+  "majority_found": true
+ },
+ "set my phone's language to german": {
+  "raw": "Set my phone's language to German",
+  "tokens": [
+   "set",
+   "my",
+   "phone's",
+   "language",
+   "to",
+   "german"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "German",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    3
+   ],
+   "location": [],
+   "object": [
+    5
+   ]
+  },
+  "majority_found": true
+ },
+ "set my phone's language to korean": {
+  "raw": "Set my phone's language to Korean",
+  "tokens": [
+   "set",
+   "my",
+   "phone's",
+   "language",
+   "to",
+   "korean"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "Korean",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    3
+   ],
+   "location": [],
+   "object": [
+    5
+   ]
+  },
+  "majority_found": true
+ },
+ "set the language": {
+  "raw": "Set the language",
+  "tokens": [
+   "set",
+   "the",
+   "language"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "none",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    2
+   ],
+   "location": [],
+   "object": []
+  },
+  "majority_found": true
+ },
+ "start the music": {
+  "raw": "Start the music",
+  "tokens": [
+   "start",
+   "the",
+   "music"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "music",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "stop": {
+  "raw": "Stop",
+  "tokens": [
+   "stop"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "music",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": []
+  },
+  "majority_found": true
+ },
+ "stop music": {
+  "raw": "Stop music",
+  "tokens": [
+   "stop",
+   "music"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "music",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "stop the music": {
+  "raw": "Stop the music",
+  "tokens": [
+   "stop",
+   "the",
+   "music"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "music",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "switch language": {
+  "raw": "Switch language",
+  "tokens": [
+   "switch",
+   "language"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "none",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": []
+  },
+  "majority_found": true
+ },
+ "switch languages": {
+  "raw": "Switch languages",
+  "tokens": [
+   "switch",
+   "languages"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "none",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": []
+  },
+  "majority_found": true
+ },
+ "switch off the lamp": {
+  "raw": "Switch off the lamp",
+  "tokens": [
+   "switch",
+   "off",
+   "the",
+   "lamp"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lamp",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "switch off the lights": {
+  "raw": "Switch off the lights",
+  "tokens": [
+   "switch",
+   "off",
+   "the",
+   "lights"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "switch off the lights in the bedroom": {
+  "raw": "Switch off the lights in the bedroom",
+  "tokens": [
+   "switch",
+   "off",
+   "the",
+   "lights",
+   "in",
+   "the",
+   "bedroom"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "switch off the lights in the kitchen": {
+  "raw": "Switch off the lights in the kitchen",
+  "tokens": [
+   "switch",
+   "off",
+   "the",
+   "lights",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "switch off the washroom lights": {
+  "raw": "Switch off the washroom lights",
+  "tokens": [
+   "switch",
+   "off",
+   "the",
+   "washroom",
+   "lights"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "switch on the bathroom lights": {
+  "raw": "Switch on the bathroom lights",
+  "tokens": [
+   "switch",
+   "on",
+   "the",
+   "bathroom",
+   "lights"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "switch on the kitchen lights": {
+  "raw": "Switch on the kitchen lights",
+  "tokens": [
+   "switch",
+   "on",
+   "the",
+   "kitchen",
+   "lights"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "switch on the lamp": {
+  "raw": "Switch on the lamp",
+  "tokens": [
+   "switch",
+   "on",
+   "the",
+   "lamp"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lamp",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "switch on the lights": {
+  "raw": "Switch on the lights",
+  "tokens": [
+   "switch",
+   "on",
+   "the",
+   "lights"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "switch on the lights in the bedroom": {
+  "raw": "Switch on the lights in the bedroom",
+  "tokens": [
+   "switch",
+   "on",
+   "the",
+   "lights",
+   "in",
+   "the",
+   "bedroom"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "switch on the lights in the kitchen": {
+  "raw": "Switch on the lights in the kitchen",
+  "tokens": [
+   "switch",
+   "on",
+   "the",
+   "lights",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "switch on the washroom lights": {
+  "raw": "Switch on the washroom lights",
+  "tokens": [
+   "switch",
+   "on",
+   "the",
+   "washroom",
+   "lights"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "switch the bedroom lights off": {
+  "raw": "Switch the bedroom lights off",
+  "tokens": [
+   "switch",
+   "the",
+   "bedroom",
+   "lights",
+   "off"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    4
+   ],
+   "location": [
+    2
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "switch the bedroom lights on": {
+  "raw": "Switch the bedroom lights on",
+  "tokens": [
+   "switch",
+   "the",
+   "bedroom",
+   "lights",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    4
+   ],
+   "location": [
+    2
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "switch the kitchen lights on": {
+  "raw": "Switch the kitchen lights on",
+  "tokens": [
+   "switch",
+   "the",
+   "kitchen",
+   "lights",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    4
+   ],
+   "location": [
+    2
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "switch the language": {
+  "raw": "Switch the language",
+  "tokens": [
+   "switch",
+   "the",
+   "language"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "none",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    2
+   ],
+   "location": [],
+   "object": []
+  },
+  "majority_found": true
+ },
+ "switch the lights off": {
+  "raw": "Switch the lights off",
+  "tokens": [
+   "switch",
+   "the",
+   "lights",
+   "off"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "switch the lights off in the kitchen": {
+  "raw": "Switch the lights off in the kitchen",
+  "tokens": [
+   "switch",
+   "the",
+   "lights",
+   "off",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "switch the lights on": {
+  "raw": "Switch the lights on",
+  "tokens": [
+   "switch",
+   "the",
+   "lights",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "that's too loud": {
+  "raw": "That\u2019s too loud",
+  "tokens": [
+   "that's",
+   "too",
+   "loud"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1,
+    2
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "that's too quiet": {
+  "raw": "That's too quiet",
+  "tokens": [
+   "that's",
+   "too",
+   "quiet"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1,
+    2
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "this video sound is too low turn up the volume": {
+  "raw": "This video sound is too low, turn up the volume",
+  "tokens": [
+   "this",
+   "video",
+   "sound",
+   "is",
+   "too",
+   "low",
+   "turn",
+   "up",
+   "the",
+   "volume"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    7
+   ],
+   "location": [],
+   "object": [
+    9
+   ]
+  },
+  "majority_found": true
+ },
+ "too loud": {
+  "raw": "Too loud",
+  "tokens": [
+   "too",
+   "loud"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "too quiet": {
+  "raw": "Too quiet",
+  "tokens": [
+   "too",
+   "quiet"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "turn down the bathroom temperature": {
+  "raw": "Turn down the bathroom temperature",
+  "tokens": [
+   "turn",
+   "down",
+   "the",
+   "bathroom",
+   "temperature"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "turn down the bedroom heat": {
+  "raw": "Turn down the bedroom heat",
+  "tokens": [
+   "turn",
+   "down",
+   "the",
+   "bedroom",
+   "heat"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "turn down the heat": {
+  "raw": "Turn down the heat",
+  "tokens": [
+   "turn",
+   "down",
+   "the",
+   "heat"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn down the heat in the bathroom": {
+  "raw": "Turn down the heat in the bathroom",
+  "tokens": [
+   "turn",
+   "down",
+   "the",
+   "heat",
+   "in",
+   "the",
+   "bathroom"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn down the heat in the kitchen": {
+  "raw": "Turn down the heat in the kitchen",
+  "tokens": [
+   "turn",
+   "down",
+   "the",
+   "heat",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn down the heat in the washroom": {
+  "raw": "Turn down the heat in the washroom",
+  "tokens": [
+   "turn",
+   "down",
+   "the",
+   "heat",
+   "in",
+   "the",
+   "washroom"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn down the temperature": {
+  "raw": "Turn down the temperature",
+  "tokens": [
+   "turn",
+   "down",
+   "the",
+   "temperature"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn down the temperature in the bedroom": {
+  "raw": "Turn down the temperature in the bedroom",
+  "tokens": [
+   "turn",
+   "down",
+   "the",
+   "temperature",
+   "in",
+   "the",
+   "bedroom"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn down the temperature in the kitchen": {
+  "raw": "Turn down the temperature in the kitchen",
+  "tokens": [
+   "turn",
+   "down",
+   "the",
+   "temperature",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn down the volume": {
+  "raw": "Turn down the volume",
+  "tokens": [
+   "turn",
+   "down",
+   "the",
+   "volume"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn down the washroom temperature": {
+  "raw": "Turn down the washroom temperature",
+  "tokens": [
+   "turn",
+   "down",
+   "the",
+   "washroom",
+   "temperature"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "turn it down": {
+  "raw": "Turn it down",
+  "tokens": [
+   "turn",
+   "it",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn it up": {
+  "raw": "Turn it up",
+  "tokens": [
+   "turn",
+   "it",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn off the kitchen lights": {
+  "raw": "Turn off the kitchen lights",
+  "tokens": [
+   "turn",
+   "off",
+   "the",
+   "kitchen",
+   "lights"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "turn off the lamp": {
+  "raw": "Turn off the lamp",
+  "tokens": [
+   "turn",
+   "off",
+   "the",
+   "lamp"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lamp",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn off the lights": {
+  "raw": "Turn off the lights",
+  "tokens": [
+   "turn",
+   "off",
+   "the",
+   "lights"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn off the lights in the bedroom": {
+  "raw": "Turn off the lights in the bedroom",
+  "tokens": [
+   "turn",
+   "off",
+   "the",
+   "lights",
+   "in",
+   "the",
+   "bedroom"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn off the music": {
+  "raw": "Turn off the music",
+  "tokens": [
+   "turn",
+   "off",
+   "the",
+   "music"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "music",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn off the washroom lights": {
+  "raw": "Turn off the washroom lights",
+  "tokens": [
+   "turn",
+   "off",
+   "the",
+   "washroom",
+   "lights"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "turn on the bathroom lights": {
+  "raw": "Turn on the bathroom lights",
+  "tokens": [
+   "turn",
+   "on",
+   "the",
+   "bathroom",
+   "lights"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "turn on the kitchen lights": {
+  "raw": "Turn on the kitchen lights",
+  "tokens": [
+   "turn",
+   "on",
+   "the",
+   "kitchen",
+   "lights"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "turn on the lamp": {
+  "raw": "Turn on the lamp",
+  "tokens": [
+   "turn",
+   "on",
+   "the",
+   "lamp"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lamp",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn on the lights": {
+  "raw": "Turn on the lights",
+  "tokens": [
+   "turn",
+   "on",
+   "the",
+   "lights"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn on the lights in the bedroom": {
+  "raw": "Turn on the lights in the bedroom",
+  "tokens": [
+   "turn",
+   "on",
+   "the",
+   "lights",
+   "in",
+   "the",
+   "bedroom"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn on the washroom lights": {
+  "raw": "Turn on the washroom lights",
+  "tokens": [
+   "turn",
+   "on",
+   "the",
+   "washroom",
+   "lights"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "turn sound down": {
+  "raw": "Turn sound down",
+  "tokens": [
+   "turn",
+   "sound",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "turn sound up": {
+  "raw": "Turn sound up",
+  "tokens": [
+   "turn",
+   "sound",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the bathroom lights on": {
+  "raw": "Turn the bathroom lights on",
+  "tokens": [
+   "turn",
+   "the",
+   "bathroom",
+   "lights",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    4
+   ],
+   "location": [
+    2
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the bedroom heat down": {
+  "raw": "Turn the bedroom heat down",
+  "tokens": [
+   "turn",
+   "the",
+   "bedroom",
+   "heat",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    4
+   ],
+   "location": [
+    2
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the bedroom heat up": {
+  "raw": "Turn the bedroom heat up",
+  "tokens": [
+   "turn",
+   "the",
+   "bedroom",
+   "heat",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    0,
+    4
+   ],
+   "location": [
+    2
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the bedroom lights off": {
+  "raw": "Turn the bedroom lights off",
+  "tokens": [
+   "turn",
+   "the",
+   "bedroom",
+   "lights",
+   "off"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    4
+   ],
+   "location": [
+    2
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the bedroom lights on": {
+  "raw": "Turn the bedroom lights on",
+  "tokens": [
+   "turn",
+   "the",
+   "bedroom",
+   "lights",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    4
+   ],
+   "location": [
+    2
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the heat down": {
+  "raw": "Turn the heat down",
+  "tokens": [
+   "turn",
+   "the",
+   "heat",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the heat down in the bathroom": {
+  "raw": "Turn the heat down in the bathroom",
+  "tokens": [
+   "turn",
+   "the",
+   "heat",
+   "down",
+   "in",
+   "the",
+   "bathroom"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the heat down in the kitchen": {
+  "raw": "Turn the heat down in the kitchen",
+  "tokens": [
+   "turn",
+   "the",
+   "heat",
+   "down",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the heat down in the washroom": {
+  "raw": "Turn the heat down in the washroom",
+  "tokens": [
+   "turn",
+   "the",
+   "heat",
+   "down",
+   "in",
+   "the",
+   "washroom"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the heat up": {
+  "raw": "Turn the heat up",
+  "tokens": [
+   "turn",
+   "the",
+   "heat",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the heat up in the bathroom": {
+  "raw": "Turn the heat up in the bathroom",
+  "tokens": [
+   "turn",
+   "the",
+   "heat",
+   "up",
+   "in",
+   "the",
+   "bathroom"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the heat up in the kitchen": {
+  "raw": "Turn the heat up in the kitchen",
+  "tokens": [
+   "turn",
+   "the",
+   "heat",
+   "up",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the heat up in the washroom": {
+  "raw": "Turn the heat up in the washroom",
+  "tokens": [
+   "turn",
+   "the",
+   "heat",
+   "up",
+   "in",
+   "the",
+   "washroom"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the kitchen lights on": {
+  "raw": "Turn the kitchen lights on",
+  "tokens": [
+   "turn",
+   "the",
+   "kitchen",
+   "lights",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    4
+   ],
+   "location": [
+    2
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the kitchen temperature down": {
+  "raw": "Turn the kitchen temperature down",
+  "tokens": [
+   "turn",
+   "the",
+   "kitchen",
+   "temperature",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    4
+   ],
+   "location": [
+    2
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the kitchen temperature up": {
+  "raw": "Turn the kitchen temperature up",
+  "tokens": [
+   "turn",
+   "the",
+   "kitchen",
+   "temperature",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    4
+   ],
+   "location": [
+    2
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the lamp off": {
+  "raw": "Turn the lamp off",
+  "tokens": [
+   "turn",
+   "the",
+   "lamp",
+   "off"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lamp",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the lamp on": {
+  "raw": "Turn the lamp on",
+  "tokens": [
+   "turn",
+   "the",
+   "lamp",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lamp",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the lights off": {
+  "raw": "Turn the lights off",
+  "tokens": [
+   "turn",
+   "the",
+   "lights",
+   "off"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the lights off in the kitchen": {
+  "raw": "Turn the lights off in the kitchen",
+  "tokens": [
+   "turn",
+   "the",
+   "lights",
+   "off",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the lights on": {
+  "raw": "Turn the lights on",
+  "tokens": [
+   "turn",
+   "the",
+   "lights",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the lights on in the kitchen": {
+  "raw": "Turn the lights on in the kitchen",
+  "tokens": [
+   "turn",
+   "the",
+   "lights",
+   "on",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the sound up": {
+  "raw": "Turn the sound up",
+  "tokens": [
+   "turn",
+   "the",
+   "sound",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the temperature down": {
+  "raw": "Turn the temperature down",
+  "tokens": [
+   "turn",
+   "the",
+   "temperature",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the temperature down in the bathroom": {
+  "raw": "Turn the temperature down in the bathroom",
+  "tokens": [
+   "turn",
+   "the",
+   "temperature",
+   "down",
+   "in",
+   "the",
+   "bathroom"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the temperature down in the washroom": {
+  "raw": "Turn the temperature down in the washroom",
+  "tokens": [
+   "turn",
+   "the",
+   "temperature",
+   "down",
+   "in",
+   "the",
+   "washroom"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the temperature in the bedroom down": {
+  "raw": "Turn the temperature in the bedroom down",
+  "tokens": [
+   "turn",
+   "the",
+   "temperature",
+   "in",
+   "the",
+   "bedroom",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    6
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the temperature in the bedroom up": {
+  "raw": "Turn the temperature in the bedroom up",
+  "tokens": [
+   "turn",
+   "the",
+   "temperature",
+   "in",
+   "the",
+   "bedroom",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    6
+   ],
+   "location": [
+    5
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the temperature up": {
+  "raw": "Turn the temperature up",
+  "tokens": [
+   "turn",
+   "the",
+   "temperature",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the temperature up in the bathroom": {
+  "raw": "Turn the temperature up in the bathroom",
+  "tokens": [
+   "turn",
+   "the",
+   "temperature",
+   "up",
+   "in",
+   "the",
+   "bathroom"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the temperature up in the washroom": {
+  "raw": "Turn the temperature up in the washroom",
+  "tokens": [
+   "turn",
+   "the",
+   "temperature",
+   "up",
+   "in",
+   "the",
+   "washroom"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the volume down": {
+  "raw": "Turn the volume down",
+  "tokens": [
+   "turn",
+   "the",
+   "volume",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the volume up": {
+  "raw": "Turn the volume up",
+  "tokens": [
+   "turn",
+   "the",
+   "volume",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    3
+   ],
+   "location": [],
+   "object": [
+    2
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the washroom lights off": {
+  "raw": "Turn the washroom lights off",
+  "tokens": [
+   "turn",
+   "the",
+   "washroom",
+   "lights",
+   "off"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    4
+   ],
+   "location": [
+    2
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn the washroom lights on": {
+  "raw": "Turn the washroom lights on",
+  "tokens": [
+   "turn",
+   "the",
+   "washroom",
+   "lights",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    4
+   ],
+   "location": [
+    2
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn up the bathroom temperature": {
+  "raw": "Turn up the bathroom temperature",
+  "tokens": [
+   "turn",
+   "up",
+   "the",
+   "bathroom",
+   "temperature"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "turn up the bedroom heat": {
+  "raw": "Turn up the bedroom heat",
+  "tokens": [
+   "turn",
+   "up",
+   "the",
+   "bedroom",
+   "heat"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "turn up the heat": {
+  "raw": "Turn up the heat",
+  "tokens": [
+   "turn",
+   "up",
+   "the",
+   "heat"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn up the heat in the bathroom": {
+  "raw": "Turn up the heat in the bathroom",
+  "tokens": [
+   "turn",
+   "up",
+   "the",
+   "heat",
+   "in",
+   "the",
+   "bathroom"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn up the heat in the kitchen": {
+  "raw": "Turn up the heat in the kitchen",
+  "tokens": [
+   "turn",
+   "up",
+   "the",
+   "heat",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn up the heat in the washroom": {
+  "raw": "Turn up the heat in the washroom",
+  "tokens": [
+   "turn",
+   "up",
+   "the",
+   "heat",
+   "in",
+   "the",
+   "washroom"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn up the temperature": {
+  "raw": "Turn up the temperature",
+  "tokens": [
+   "turn",
+   "up",
+   "the",
+   "temperature"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn up the temperature in the bedroom": {
+  "raw": "Turn up the temperature in the bedroom",
+  "tokens": [
+   "turn",
+   "up",
+   "the",
+   "temperature",
+   "in",
+   "the",
+   "bedroom"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "bedroom"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn up the temperature in the kitchen": {
+  "raw": "Turn up the temperature in the kitchen",
+  "tokens": [
+   "turn",
+   "up",
+   "the",
+   "temperature",
+   "in",
+   "the",
+   "kitchen"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "kitchen"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [
+    6
+   ],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn up the volume": {
+  "raw": "Turn up the volume",
+  "tokens": [
+   "turn",
+   "up",
+   "the",
+   "volume"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    3
+   ]
+  },
+  "majority_found": true
+ },
+ "turn up the washroom temperature": {
+  "raw": "Turn up the washroom temperature",
+  "tokens": [
+   "turn",
+   "up",
+   "the",
+   "washroom",
+   "temperature"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    0,
+    1
+   ],
+   "location": [
+    3
+   ],
+   "object": [
+    4
+   ]
+  },
+  "majority_found": true
+ },
+ "turn volume down": {
+  "raw": "Turn volume down",
+  "tokens": [
+   "turn",
+   "volume",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "turn volume up": {
+  "raw": "Turn volume up",
+  "tokens": [
+   "turn",
+   "volume",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "use a different language": {
+  "raw": "Use a different language",
+  "tokens": [
+   "use",
+   "a",
+   "different",
+   "language"
+  ],
+  "labels": {
+   "action": "change language",
+   "object": "none",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    0,
+    3
+   ],
+   "location": [],
+   "object": []
+  },
+  "majority_found": true
+ },
+ "volume down": {
+  "raw": "Volume down",
+  "tokens": [
+   "volume",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "volume lower": {
+  "raw": "Volume lower",
+  "tokens": [
+   "volume",
+   "lower"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "volume max": {
+  "raw": "Volume max",
+  "tokens": [
+   "volume",
+   "max"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "volume mute": {
+  "raw": "Volume mute",
+  "tokens": [
+   "volume",
+   "mute"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "volume up": {
+  "raw": "Volume up",
+  "tokens": [
+   "volume",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "volume",
+   "location": "none"
+  },
+  "spans": {
+   "action": [
+    1
+   ],
+   "location": [],
+   "object": [
+    0
+   ]
+  },
+  "majority_found": true
+ },
+ "washroom heat down": {
+  "raw": "Washroom heat down",
+  "tokens": [
+   "washroom",
+   "heat",
+   "down"
+  ],
+  "labels": {
+   "action": "decrease",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "washroom heat up": {
+  "raw": "Washroom heat up",
+  "tokens": [
+   "washroom",
+   "heat",
+   "up"
+  ],
+  "labels": {
+   "action": "increase",
+   "object": "heat",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "washroom lights off": {
+  "raw": "Washroom lights off",
+  "tokens": [
+   "washroom",
+   "lights",
+   "off"
+  ],
+  "labels": {
+   "action": "deactivate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ },
+ "washroom lights on": {
+  "raw": "Washroom lights on",
+  "tokens": [
+   "washroom",
+   "lights",
+   "on"
+  ],
+  "labels": {
+   "action": "activate",
+   "object": "lights",
+   "location": "washroom"
+  },
+  "spans": {
+   "action": [
+    2
+   ],
+   "location": [
+    0
+   ],
+   "object": [
+    1
+   ]
+  },
+  "majority_found": true
+ }
+}

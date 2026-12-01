@@ -1,0 +1,249 @@
+intent,phrase,n_recordings,confidence,marked,action_words,object_words,location_words,action_idx,object_idx,location_idx,notes
+activate | lamp | none,lamp on,132,explicit,[lamp]O [on]A,on,lamp,,[1],[0],[],
+activate | lamp | none,switch on the lamp,128,explicit,switch [on]A the [lamp]O,on,lamp,,[1],[3],[],
+activate | lamp | none,turn on the lamp,133,explicit,turn [on]A the [lamp]O,on,lamp,,[1],[3],[],
+activate | lamp | none,turn the lamp on,127,explicit,turn the [lamp]O [on]A,on,lamp,,[3],[2],[],
+activate | lights | bedroom,bedroom lights on,125,explicit,[bedroom]L [lights]O [on]A,on,lights,bedroom,[2],[1],[0],
+activate | lights | bedroom,lights on in the bedroom,123,explicit,[lights]O [on]A in the [bedroom]L,on,lights,bedroom,[1],[0],[4],
+activate | lights | bedroom,switch on the lights in the bedroom,117,explicit,switch [on]A the [lights]O in the [bedroom]L,on,lights,bedroom,[1],[3],[6],
+activate | lights | bedroom,switch the bedroom lights on,121,explicit,switch the [bedroom]L [lights]O [on]A,on,lights,bedroom,[4],[3],[2],
+activate | lights | bedroom,turn on the lights in the bedroom,123,explicit,turn [on]A the [lights]O in the [bedroom]L,on,lights,bedroom,[1],[3],[6],
+activate | lights | bedroom,turn the bedroom lights on,114,explicit,turn the [bedroom]L [lights]O [on]A,on,lights,bedroom,[4],[3],[2],
+activate | lights | kitchen,kitchen lights on,135,explicit,[kitchen]L [lights]O [on]A,on,lights,kitchen,[2],[1],[0],
+activate | lights | kitchen,lights on in the kitchen,128,explicit,[lights]O [on]A in the [kitchen]L,on,lights,kitchen,[1],[0],[4],
+activate | lights | kitchen,switch on the kitchen lights,129,explicit,switch [on]A the [kitchen]L [lights]O,on,lights,kitchen,[1],[4],[3],
+activate | lights | kitchen,switch on the lights in the kitchen,114,explicit,switch [on]A the [lights]O in the [kitchen]L,on,lights,kitchen,[1],[3],[6],
+activate | lights | kitchen,switch the kitchen lights on,127,explicit,switch the [kitchen]L [lights]O [on]A,on,lights,kitchen,[4],[3],[2],
+activate | lights | kitchen,turn on the kitchen lights,125,explicit,turn [on]A the [kitchen]L [lights]O,on,lights,kitchen,[1],[4],[3],
+activate | lights | kitchen,turn the kitchen lights on,125,explicit,turn the [kitchen]L [lights]O [on]A,on,lights,kitchen,[4],[3],[2],
+activate | lights | kitchen,turn the lights on in the kitchen,134,explicit,turn the [lights]O [on]A in the [kitchen]L,on,lights,kitchen,[3],[2],[6],
+activate | lights | none,lights on,131,explicit,[lights]O [on]A,on,lights,,[1],[0],[],
+activate | lights | none,switch on the lights,132,explicit,switch [on]A the [lights]O,on,lights,,[1],[3],[],
+activate | lights | none,switch the lights on,132,explicit,switch the [lights]O [on]A,on,lights,,[3],[2],[],
+activate | lights | none,turn on the lights,116,explicit,turn [on]A the [lights]O,on,lights,,[1],[3],[],
+activate | lights | none,turn the lights on,136,explicit,turn the [lights]O [on]A,on,lights,,[3],[2],[],
+activate | lights | washroom,bathroom lights on,125,explicit,[bathroom]L [lights]O [on]A,on,lights,bathroom,[2],[1],[0],
+activate | lights | washroom,lights on in the bathroom,124,explicit,[lights]O [on]A in the [bathroom]L,on,lights,bathroom,[1],[0],[4],
+activate | lights | washroom,lights on in the washroom,119,explicit,[lights]O [on]A in the [washroom]L,on,lights,washroom,[1],[0],[4],
+activate | lights | washroom,switch on the bathroom lights,125,explicit,switch [on]A the [bathroom]L [lights]O,on,lights,bathroom,[1],[4],[3],
+activate | lights | washroom,switch on the washroom lights,122,explicit,switch [on]A the [washroom]L [lights]O,on,lights,washroom,[1],[4],[3],
+activate | lights | washroom,turn on the bathroom lights,126,explicit,turn [on]A the [bathroom]L [lights]O,on,lights,bathroom,[1],[4],[3],
+activate | lights | washroom,turn on the washroom lights,125,explicit,turn [on]A the [washroom]L [lights]O,on,lights,washroom,[1],[4],[3],
+activate | lights | washroom,turn the bathroom lights on,120,explicit,turn the [bathroom]L [lights]O [on]A,on,lights,bathroom,[4],[3],[2],
+activate | lights | washroom,turn the washroom lights on,119,explicit,turn the [washroom]L [lights]O [on]A,on,lights,washroom,[4],[3],[2],
+activate | lights | washroom,washroom lights on,123,explicit,[washroom]L [lights]O [on]A,on,lights,washroom,[2],[1],[0],
+activate | music | none,play,124,shared,[play]A+O,play,play,,[0],[0],[],manual review (slot_review_decisions_v2: A); word(s) shared across slots: play; object='music' expressed implicitly
+activate | music | none,play music,122,explicit,[play]A [music]O,play,music,,[0],[1],[],
+activate | music | none,play the music,130,explicit,[play]A the [music]O,play,music,,[0],[2],[],
+activate | music | none,put on the music,138,explicit,put [on]A the [music]O,on,music,,[1],[3],[],manual review (slot_review_decisions_v2: A)
+activate | music | none,resume,137,shared,[resume]A+O,resume,resume,,[0],[0],[],manual review (slot_review_decisions_v2: A); word(s) shared across slots: resume; object='music' expressed implicitly
+activate | music | none,resume music,121,explicit,[resume]A [music]O,resume,music,,[0],[1],[],
+activate | music | none,start the music,140,explicit,[start]A the [music]O,start,music,,[0],[2],[],
+bring | juice | none,bring juice,115,explicit,[bring]A [juice]O,bring,juice,,[0],[1],[],
+bring | juice | none,bring me some juice,118,explicit,[bring]A me some [juice]O,bring,juice,,[0],[3],[],
+bring | juice | none,bring some juice,116,explicit,[bring]A some [juice]O,bring,juice,,[0],[2],[],
+bring | juice | none,get me some juice,115,explicit,[get]A me some [juice]O,get,juice,,[0],[3],[],
+bring | juice | none,go get me some juice,119,explicit,go [get]A me some [juice]O,get,juice,,[1],[4],[],manual review (slot_review_decisions_v2: A)
+bring | newspaper | none,bring me the newspaper,120,explicit,[bring]A me the [newspaper]O,bring,newspaper,,[0],[3],[],
+bring | newspaper | none,bring newspaper,112,explicit,[bring]A [newspaper]O,bring,newspaper,,[0],[1],[],
+bring | newspaper | none,bring the newspaper,122,explicit,[bring]A the [newspaper]O,bring,newspaper,,[0],[2],[],
+bring | newspaper | none,fetch the newspaper,114,explicit,[fetch]A the [newspaper]O,fetch,newspaper,,[0],[2],[],
+bring | newspaper | none,get me the newspaper,117,explicit,[get]A me the [newspaper]O,get,newspaper,,[0],[3],[],
+bring | newspaper | none,go get the newspaper,108,explicit,go [get]A the [newspaper]O,get,newspaper,,[1],[3],[],manual review (slot_review_decisions_v2: A)
+bring | shoes | none,bring me my shoes,121,explicit,[bring]A me my [shoes]O,bring,shoes,,[0],[3],[],
+bring | shoes | none,bring my shoes,119,explicit,[bring]A my [shoes]O,bring,shoes,,[0],[2],[],
+bring | shoes | none,bring shoes,112,explicit,[bring]A [shoes]O,bring,shoes,,[0],[1],[],
+bring | shoes | none,fetch my shoes,115,explicit,[fetch]A my [shoes]O,fetch,shoes,,[0],[2],[],
+bring | shoes | none,get me my shoes,100,explicit,[get]A me my [shoes]O,get,shoes,,[0],[3],[],
+bring | shoes | none,go get me my shoes,118,explicit,go [get]A me my [shoes]O,get,shoes,,[1],[4],[],manual review (slot_review_decisions_v2: A)
+bring | socks | none,bring me my socks,112,explicit,[bring]A me my [socks]O,bring,socks,,[0],[3],[],
+bring | socks | none,bring my socks,114,explicit,[bring]A my [socks]O,bring,socks,,[0],[2],[],
+bring | socks | none,bring socks,111,explicit,[bring]A [socks]O,bring,socks,,[0],[1],[],
+bring | socks | none,fetch my socks,117,explicit,[fetch]A my [socks]O,fetch,socks,,[0],[2],[],
+bring | socks | none,get me my socks,109,explicit,[get]A me my [socks]O,get,socks,,[0],[3],[],
+bring | socks | none,go get me my socks,117,explicit,go [get]A me my [socks]O,get,socks,,[1],[4],[],manual review (slot_review_decisions_v2: A)
+change language | Chinese | none,i need to practice my chinese switch the language,113,explicit,i need to practice my [chinese]O [switch]A the [language]A,switch language,chinese,,"[6, 8]",[5],[],manual review (slot_review_decisions_v1: A)
+change language | Chinese | none,ok now switch the main language to chinese,117,explicit,ok now [switch]A the main [language]A to [chinese]O,switch language,chinese,,"[2, 5]",[7],[],manual review (slot_review_decisions_v1: A)
+change language | Chinese | none,set language to chinese,120,explicit,[set]A [language]A to [chinese]O,set language,chinese,,"[0, 1]",[3],[],manual review (slot_review_decisions_v2: A)
+change language | Chinese | none,set my device to chinese,115,shared,[set]A my device to [chinese]A+O,set chinese,chinese,,"[0, 4]",[4],[],manual review (slot_review_decisions_v2: A); word(s) shared across slots: chinese
+change language | Chinese | none,set my phone's language to chinese,111,explicit,[set]A my phone's [language]A to [chinese]O,set language,chinese,,"[0, 3]",[5],[],manual review (slot_review_decisions_v1: A)
+change language | English | none,i need to practice my english switch the language,112,explicit,i need to practice my [english]O [switch]A the [language]A,switch language,english,,"[6, 8]",[5],[],manual review (slot_review_decisions_v1: A)
+change language | English | none,ok now switch the main language to english,112,explicit,ok now [switch]A the main [language]A to [english]O,switch language,english,,"[2, 5]",[7],[],manual review (slot_review_decisions_v1: A)
+change language | English | none,set language to english,113,explicit,[set]A [language]A to [english]O,set language,english,,"[0, 1]",[3],[],manual review (slot_review_decisions_v2: A)
+change language | English | none,set my phone's language to english,109,explicit,[set]A my phone's [language]A to [english]O,set language,english,,"[0, 3]",[5],[],manual review (slot_review_decisions_v1: A)
+change language | German | none,i need to practice my german switch the language,109,explicit,i need to practice my [german]O [switch]A the [language]A,switch language,german,,"[6, 8]",[5],[],manual review (slot_review_decisions_v1: A)
+change language | German | none,ok now switch the main language to german,101,explicit,ok now [switch]A the main [language]A to [german]O,switch language,german,,"[2, 5]",[7],[],manual review (slot_review_decisions_v1: A)
+change language | German | none,set language to german,116,explicit,[set]A [language]A to [german]O,set language,german,,"[0, 1]",[3],[],manual review (slot_review_decisions_v2: A)
+change language | German | none,set my phone's language to german,115,explicit,[set]A my phone's [language]A to [german]O,set language,german,,"[0, 3]",[5],[],manual review (slot_review_decisions_v2: A)
+change language | Korean | none,i need to practice my korean switch the language,103,explicit,i need to practice my [korean]O [switch]A the [language]A,switch language,korean,,"[6, 8]",[5],[],manual review (slot_review_decisions_v1: A)
+change language | Korean | none,ok now switch the main language to korean,111,explicit,ok now [switch]A the main [language]A to [korean]O,switch language,korean,,"[2, 5]",[7],[],manual review (slot_review_decisions_v1: A)
+change language | Korean | none,set language to korean,117,explicit,[set]A [language]A to [korean]O,set language,korean,,"[0, 1]",[3],[],manual review (slot_review_decisions_v2: A)
+change language | Korean | none,set my phone's language to korean,112,explicit,[set]A my phone's [language]A to [korean]O,set language,korean,,"[0, 3]",[5],[],manual review (slot_review_decisions_v1: A)
+change language | none | none,allow a different language,116,explicit,[allow]A a different [language]A,allow language,,,"[0, 3]",[],[],manual review (slot_review_decisions_v2: B)
+change language | none | none,change language,132,explicit,[change]A [language]A,change language,,,"[0, 1]",[],[],
+change language | none | none,change system language,115,explicit,[change]A system [language]A,change language,,,"[0, 2]",[],[],manual review (slot_review_decisions_v1: A)
+change language | none | none,change the language,119,explicit,[change]A the [language]A,change language,,,"[0, 2]",[],[],
+change language | none | none,language settings,110,explicit,[language]A settings,language,,,[0],[],[],manual review (slot_review_decisions_v2: C)
+change language | none | none,open language settings,110,explicit,open [language]A settings,language,,,[1],[],[],manual review (slot_review_decisions_v3: custom)
+change language | none | none,set the language,111,explicit,[set]A the [language]A,set language,,,"[0, 2]",[],[],manual review (slot_review_decisions_v2: A)
+change language | none | none,switch language,116,explicit,[switch]A [language]A,switch language,,,"[0, 1]",[],[],
+change language | none | none,switch languages,114,explicit,[switch]A [languages]A,switch languages,,,"[0, 1]",[],[],manual review (slot_review_decisions_v2: A)
+change language | none | none,switch the language,113,explicit,[switch]A the [language]A,switch language,,,"[0, 2]",[],[],manual review (slot_review_decisions_v1: A)
+change language | none | none,use a different language,117,explicit,[use]A a different [language]A,use language,,,"[0, 3]",[],[],manual review (slot_review_decisions_v2: B)
+deactivate | lamp | none,lamp off,129,explicit,[lamp]O [off]A,off,lamp,,[1],[0],[],
+deactivate | lamp | none,switch off the lamp,132,explicit,switch [off]A the [lamp]O,off,lamp,,[1],[3],[],
+deactivate | lamp | none,turn off the lamp,138,explicit,turn [off]A the [lamp]O,off,lamp,,[1],[3],[],
+deactivate | lamp | none,turn the lamp off,135,explicit,turn the [lamp]O [off]A,off,lamp,,[3],[2],[],
+deactivate | lights | bedroom,bedroom lights off,120,explicit,[bedroom]L [lights]O [off]A,off,lights,bedroom,[2],[1],[0],
+deactivate | lights | bedroom,lights off in the bedroom,125,explicit,[lights]O [off]A in the [bedroom]L,off,lights,bedroom,[1],[0],[4],
+deactivate | lights | bedroom,switch off the lights in the bedroom,124,explicit,switch [off]A the [lights]O in the [bedroom]L,off,lights,bedroom,[1],[3],[6],
+deactivate | lights | bedroom,switch the bedroom lights off,123,explicit,switch the [bedroom]L [lights]O [off]A,off,lights,bedroom,[4],[3],[2],
+deactivate | lights | bedroom,turn off the lights in the bedroom,123,explicit,turn [off]A the [lights]O in the [bedroom]L,off,lights,bedroom,[1],[3],[6],
+deactivate | lights | bedroom,turn the bedroom lights off,122,explicit,turn the [bedroom]L [lights]O [off]A,off,lights,bedroom,[4],[3],[2],
+deactivate | lights | kitchen,kitchen lights off,125,explicit,[kitchen]L [lights]O [off]A,off,lights,kitchen,[2],[1],[0],
+deactivate | lights | kitchen,lights off in the kitchen,116,explicit,[lights]O [off]A in the [kitchen]L,off,lights,kitchen,[1],[0],[4],
+deactivate | lights | kitchen,switch off the lights in the kitchen,122,explicit,switch [off]A the [lights]O in the [kitchen]L,off,lights,kitchen,[1],[3],[6],
+deactivate | lights | kitchen,switch the lights off in the kitchen,126,explicit,switch the [lights]O [off]A in the [kitchen]L,off,lights,kitchen,[3],[2],[6],
+deactivate | lights | kitchen,turn off the kitchen lights,120,explicit,turn [off]A the [kitchen]L [lights]O,off,lights,kitchen,[1],[4],[3],
+deactivate | lights | kitchen,turn the lights off in the kitchen,123,explicit,turn the [lights]O [off]A in the [kitchen]L,off,lights,kitchen,[3],[2],[6],
+deactivate | lights | none,lights off,127,explicit,[lights]O [off]A,off,lights,,[1],[0],[],
+deactivate | lights | none,switch off the lights,136,explicit,switch [off]A the [lights]O,off,lights,,[1],[3],[],
+deactivate | lights | none,switch the lights off,128,explicit,switch the [lights]O [off]A,off,lights,,[3],[2],[],
+deactivate | lights | none,turn off the lights,118,explicit,turn [off]A the [lights]O,off,lights,,[1],[3],[],
+deactivate | lights | none,turn the lights off,128,explicit,turn the [lights]O [off]A,off,lights,,[3],[2],[],
+deactivate | lights | washroom,lights off in the washroom,111,explicit,[lights]O [off]A in the [washroom]L,off,lights,washroom,[1],[0],[4],
+deactivate | lights | washroom,switch off the washroom lights,128,explicit,switch [off]A the [washroom]L [lights]O,off,lights,washroom,[1],[4],[3],
+deactivate | lights | washroom,turn off the washroom lights,122,explicit,turn [off]A the [washroom]L [lights]O,off,lights,washroom,[1],[4],[3],
+deactivate | lights | washroom,turn the washroom lights off,111,explicit,turn the [washroom]L [lights]O [off]A,off,lights,washroom,[4],[3],[2],
+deactivate | lights | washroom,washroom lights off,124,explicit,[washroom]L [lights]O [off]A,off,lights,washroom,[2],[1],[0],
+deactivate | music | none,pause,64,shared,[pause]A+O,pause,pause,,[0],[0],[],manual review (slot_review_decisions_v2: A); word(s) shared across slots: pause; object='music' expressed implicitly
+deactivate | music | none,pause music,120,explicit,[pause]A [music]O,pause,music,,[0],[1],[],
+deactivate | music | none,pause the music,131,explicit,[pause]A the [music]O,pause,music,,[0],[2],[],
+deactivate | music | none,stop,119,shared,[stop]A+O,stop,stop,,[0],[0],[],manual review (slot_review_decisions_v2: A); word(s) shared across slots: stop; object='music' expressed implicitly
+deactivate | music | none,stop music,121,explicit,[stop]A [music]O,stop,music,,[0],[1],[],
+deactivate | music | none,stop the music,131,explicit,[stop]A the [music]O,stop,music,,[0],[2],[],
+deactivate | music | none,turn off the music,139,explicit,turn [off]A the [music]O,off,music,,[1],[3],[],
+decrease | heat | bedroom,bedroom heat down,118,explicit,[bedroom]L [heat]O [down]A,down,heat,bedroom,[2],[1],[0],
+decrease | heat | bedroom,decrease the heating in the bedroom,119,explicit,[decrease]A the [heating]O in the [bedroom]L,decrease,heating,bedroom,[0],[2],[5],
+decrease | heat | bedroom,decrease the temperature in the bedroom,132,explicit,[decrease]A the [temperature]O in the [bedroom]L,decrease,temperature,bedroom,[0],[2],[5],manual review (slot_review_decisions_v1: A)
+decrease | heat | bedroom,turn down the bedroom heat,109,explicit,turn [down]A the [bedroom]L [heat]O,down,heat,bedroom,[1],[4],[3],manual review (slot_review_decisions_v2: A)
+decrease | heat | bedroom,turn down the temperature in the bedroom,119,explicit,turn [down]A the [temperature]O in the [bedroom]L,down,temperature,bedroom,[1],[3],[6],manual review (slot_review_decisions_v2: A)
+decrease | heat | bedroom,turn the bedroom heat down,118,explicit,turn the [bedroom]L [heat]O [down]A,down,heat,bedroom,[4],[3],[2],manual review (slot_review_decisions_v1: B)
+decrease | heat | bedroom,turn the temperature in the bedroom down,116,explicit,turn the [temperature]O in the [bedroom]L [down]A,down,temperature,bedroom,[6],[2],[5],manual review (slot_review_decisions_v1: custom)
+decrease | heat | kitchen,decrease the heating in the kitchen,121,explicit,[decrease]A the [heating]O in the [kitchen]L,decrease,heating,kitchen,[0],[2],[5],
+decrease | heat | kitchen,decrease the temperature in the kitchen,123,explicit,[decrease]A the [temperature]O in the [kitchen]L,decrease,temperature,kitchen,[0],[2],[5],
+decrease | heat | kitchen,kitchen heat down,116,explicit,[kitchen]L [heat]O [down]A,down,heat,kitchen,[2],[1],[0],
+decrease | heat | kitchen,turn down the heat in the kitchen,111,explicit,turn [down]A the [heat]O in the [kitchen]L,down,heat,kitchen,[1],[3],[6],manual review (slot_review_decisions_v2: A)
+decrease | heat | kitchen,turn down the temperature in the kitchen,114,explicit,turn [down]A the [temperature]O in the [kitchen]L,down,temperature,kitchen,[1],[3],[6],manual review (slot_review_decisions_v2: A)
+decrease | heat | kitchen,turn the heat down in the kitchen,119,explicit,turn the [heat]O [down]A in the [kitchen]L,down,heat,kitchen,[3],[2],[6],
+decrease | heat | kitchen,turn the kitchen temperature down,114,explicit,turn the [kitchen]L [temperature]O [down]A,down,temperature,kitchen,[4],[3],[2],
+decrease | heat | none,could you decrease the heating,119,explicit,could you [decrease]A the [heating]O,decrease,heating,,[2],[4],[],
+decrease | heat | none,could you decrease the heating please,112,explicit,could you [decrease]A the [heating]O please,decrease,heating,,[2],[4],[],
+decrease | heat | none,decrease the heating,121,explicit,[decrease]A the [heating]O,decrease,heating,,[0],[2],[],
+decrease | heat | none,decrease the temperature,124,explicit,[decrease]A the [temperature]O,decrease,temperature,,[0],[2],[],manual review (slot_review_decisions_v1: A)
+decrease | heat | none,heat down,124,explicit,[heat]O [down]A,down,heat,,[1],[0],[],
+decrease | heat | none,less heat,118,explicit,[less]A [heat]O,less,heat,,[0],[1],[],
+decrease | heat | none,make it cooler,117,shared,make it [cooler]A+O,cooler,cooler,,[2],[2],[],manual review (slot_review_decisions_v1: A); word(s) shared across slots: cooler; object='heat' expressed implicitly
+decrease | heat | none,turn down the heat,132,explicit,turn [down]A the [heat]O,down,heat,,[1],[3],[],
+decrease | heat | none,turn down the temperature,130,explicit,turn [down]A the [temperature]O,down,temperature,,[1],[3],[],manual review (slot_review_decisions_v2: A)
+decrease | heat | none,turn the heat down,131,explicit,turn the [heat]O [down]A,down,heat,,[3],[2],[],
+decrease | heat | none,turn the temperature down,137,explicit,turn the [temperature]O [down]A,down,temperature,,[3],[2],[],
+decrease | heat | washroom,bathroom heat down,115,explicit,[bathroom]L [heat]O [down]A,down,heat,bathroom,[2],[1],[0],
+decrease | heat | washroom,decrease the heating in the bathroom,121,explicit,[decrease]A the [heating]O in the [bathroom]L,decrease,heating,bathroom,[0],[2],[5],
+decrease | heat | washroom,decrease the heating in the washroom,120,explicit,[decrease]A the [heating]O in the [washroom]L,decrease,heating,washroom,[0],[2],[5],
+decrease | heat | washroom,decrease the temperature in the bathroom,117,explicit,[decrease]A the [temperature]O in the [bathroom]L,decrease,temperature,bathroom,[0],[2],[5],manual review (slot_review_decisions_v1: A)
+decrease | heat | washroom,decrease the temperature in the washroom,119,explicit,[decrease]A the [temperature]O in the [washroom]L,decrease,temperature,washroom,[0],[2],[5],manual review (slot_review_decisions_v1: A)
+decrease | heat | washroom,turn down the bathroom temperature,120,explicit,turn [down]A the [bathroom]L [temperature]O,down,temperature,bathroom,[1],[4],[3],manual review (slot_review_decisions_v2: A)
+decrease | heat | washroom,turn down the heat in the bathroom,114,explicit,turn [down]A the [heat]O in the [bathroom]L,down,heat,bathroom,[1],[3],[6],manual review (slot_review_decisions_v2: A)
+decrease | heat | washroom,turn down the heat in the washroom,114,explicit,turn [down]A the [heat]O in the [washroom]L,down,heat,washroom,[1],[3],[6],manual review (slot_review_decisions_v2: A)
+decrease | heat | washroom,turn down the washroom temperature,114,explicit,turn [down]A the [washroom]L [temperature]O,down,temperature,washroom,[1],[4],[3],manual review (slot_review_decisions_v1: custom)
+decrease | heat | washroom,turn the heat down in the bathroom,116,explicit,turn the [heat]O [down]A in the [bathroom]L,down,heat,bathroom,[3],[2],[6],manual review (slot_review_decisions_v1: custom)
+decrease | heat | washroom,turn the heat down in the washroom,116,explicit,turn the [heat]O [down]A in the [washroom]L,down,heat,washroom,[3],[2],[6],
+decrease | heat | washroom,turn the temperature down in the bathroom,104,explicit,turn the [temperature]O [down]A in the [bathroom]L,down,temperature,bathroom,[3],[2],[6],manual review (slot_review_decisions_v1: custom)
+decrease | heat | washroom,turn the temperature down in the washroom,121,explicit,turn the [temperature]O [down]A in the [washroom]L,down,temperature,washroom,[3],[2],[6],
+decrease | heat | washroom,washroom heat down,114,explicit,[washroom]L [heat]O [down]A,down,heat,washroom,[2],[1],[0],
+decrease | volume | none,decrease audio volume,123,explicit,[decrease]A audio [volume]O,decrease,volume,,[0],[2],[],manual review (slot_review_decisions_v1: B)
+decrease | volume | none,decrease sound levels,123,explicit,[decrease]A [sound]O levels,decrease,sound,,[0],[1],[],manual review (slot_review_decisions_v2: custom)
+decrease | volume | none,decrease the volume,123,explicit,[decrease]A the [volume]O,decrease,volume,,[0],[2],[],
+decrease | volume | none,decrease volume,107,explicit,[decrease]A [volume]O,decrease,volume,,[0],[1],[],
+decrease | volume | none,far too loud,120,pragmatic,far [too]A [loud]A+O,too loud,loud,,"[1, 2]",[2],[],action: hand-annotated (pragmatic); manual review (slot_review_decisions_v2: A); word(s) shared across slots: loud; object='volume' expressed implicitly
+decrease | volume | none,it's too loud turn it down,121,shared,it's too loud turn it [down]A+O,down,down,,[5],[5],[],manual review (slot_review_decisions_v3: custom); word(s) shared across slots: down; object='volume' expressed implicitly
+decrease | volume | none,it's too loud turn the volume down,125,explicit,it's too loud turn the [volume]O [down]A,down,volume,,[6],[5],[],manual review (slot_review_decisions_v2: B)
+decrease | volume | none,lower the volume,121,explicit,[lower]A the [volume]O,lower,volume,,[0],[2],[],
+decrease | volume | none,make it quieter,116,shared,make it [quieter]A+O,quieter,quieter,,[2],[2],[],manual review (slot_review_decisions_v1: A); word(s) shared across slots: quieter; object='volume' expressed implicitly
+decrease | volume | none,make the music softer,133,shared,make the [music]O [softer]A+O,softer,music softer,,[3],"[2, 3]",[],manual review (slot_review_decisions_v2: A); word(s) shared across slots: softer; object='volume' expressed implicitly
+decrease | volume | none,quieter,132,shared,[quieter]A+O,quieter,quieter,,[0],[0],[],manual review (slot_review_decisions_v1: A); word(s) shared across slots: quieter; object='volume' expressed implicitly
+decrease | volume | none,reduce audio volume,123,explicit,[reduce]A audio [volume]O,reduce,volume,,[0],[2],[],manual review (slot_review_decisions_v1: B)
+decrease | volume | none,that's too loud,129,pragmatic,that's [too]A [loud]A+O,too loud,loud,,"[1, 2]",[2],[],action: hand-annotated (pragmatic); manual review (slot_review_decisions_v1: A); word(s) shared across slots: loud; object='volume' expressed implicitly
+decrease | volume | none,too loud,117,pragmatic,[too]A [loud]A+O,too loud,loud,,"[0, 1]",[1],[],action: hand-annotated (pragmatic); manual review (slot_review_decisions_v2: A); word(s) shared across slots: loud; object='volume' expressed implicitly
+decrease | volume | none,turn down the volume,135,explicit,turn [down]A the [volume]O,down,volume,,[1],[3],[],
+decrease | volume | none,turn it down,123,shared,turn it [down]A+O,down,down,,[2],[2],[],manual review (slot_review_decisions_v2: B); word(s) shared across slots: down
+decrease | volume | none,turn sound down,126,explicit,turn [sound]O [down]A,down,sound,,[2],[1],[],manual review (slot_review_decisions_v1: B)
+decrease | volume | none,turn the volume down,131,explicit,turn the [volume]O [down]A,down,volume,,[3],[2],[],
+decrease | volume | none,turn volume down,118,explicit,turn [volume]O [down]A,down,volume,,[2],[1],[],
+decrease | volume | none,volume down,132,explicit,[volume]O [down]A,down,volume,,[1],[0],[],
+decrease | volume | none,volume lower,126,explicit,[volume]O [lower]A,lower,volume,,[1],[0],[],
+decrease | volume | none,volume mute,127,explicit,[volume]O [mute]A,mute,volume,,[1],[0],[],
+increase | heat | bedroom,bedroom heat up,119,explicit,[bedroom]L [heat]O [up]A,up,heat,bedroom,[2],[1],[0],manual review (slot_review_decisions_v2: B)
+increase | heat | bedroom,increase the heating in the bedroom,116,explicit,[increase]A the [heating]O in the [bedroom]L,increase,heating,bedroom,[0],[2],[5],
+increase | heat | bedroom,increase the temperature in the bedroom,125,explicit,[increase]A the [temperature]O in the [bedroom]L,increase,temperature,bedroom,[0],[2],[5],manual review (slot_review_decisions_v1: A)
+increase | heat | bedroom,turn the bedroom heat up,121,explicit,turn the [bedroom]L [heat]O [up]A,up,heat,bedroom,[4],[3],[2],manual review (slot_review_decisions_v2: A)
+increase | heat | bedroom,turn the temperature in the bedroom up,119,explicit,turn the [temperature]O in the [bedroom]L [up]A,up,temperature,bedroom,[6],[2],[5],
+increase | heat | bedroom,turn up the bedroom heat,115,explicit,turn [up]A the [bedroom]L [heat]O,up,heat,bedroom,[1],[4],[3],
+increase | heat | bedroom,turn up the temperature in the bedroom,125,explicit,turn [up]A the [temperature]O in the [bedroom]L,up,temperature,bedroom,[1],[3],[6],manual review (slot_review_decisions_v2: A)
+increase | heat | kitchen,increase the heating in the kitchen,124,explicit,[increase]A the [heating]O in the [kitchen]L,increase,heating,kitchen,[0],[2],[5],
+increase | heat | kitchen,increase the temperature in the kitchen,116,explicit,[increase]A the [temperature]O in the [kitchen]L,increase,temperature,kitchen,[0],[2],[5],
+increase | heat | kitchen,kitchen heat up,118,explicit,[kitchen]L [heat]O [up]A,up,heat,kitchen,[2],[1],[0],manual review (slot_review_decisions_v2: B)
+increase | heat | kitchen,turn the heat up in the kitchen,122,explicit,turn the [heat]O [up]A in the [kitchen]L,up,heat,kitchen,[3],[2],[6],
+increase | heat | kitchen,turn the kitchen temperature up,116,explicit,turn the [kitchen]L [temperature]O [up]A,up,temperature,kitchen,[4],[3],[2],
+increase | heat | kitchen,turn up the heat in the kitchen,122,explicit,turn [up]A the [heat]O in the [kitchen]L,up,heat,kitchen,[1],[3],[6],manual review (slot_review_decisions_v2: A)
+increase | heat | kitchen,turn up the temperature in the kitchen,118,explicit,turn [up]A the [temperature]O in the [kitchen]L,up,temperature,kitchen,[1],[3],[6],manual review (slot_review_decisions_v2: A)
+increase | heat | none,could you increase the heating,119,explicit,could you [increase]A the [heating]O,increase,heating,,[2],[4],[],
+increase | heat | none,could you increase the heating please,121,explicit,could you [increase]A the [heating]O please,increase,heating,,[2],[4],[],
+increase | heat | none,heat up,124,explicit,[heat]O [up]A,up,heat,,[1],[0],[],manual review (slot_review_decisions_v3: custom)
+increase | heat | none,increase the heating,126,explicit,[increase]A the [heating]O,increase,heating,,[0],[2],[],
+increase | heat | none,increase the temperature,123,explicit,[increase]A the [temperature]O,increase,temperature,,[0],[2],[],manual review (slot_review_decisions_v1: A)
+increase | heat | none,make it hotter,118,shared,make it [hotter]A+O,hotter,hotter,,[2],[2],[],manual review (slot_review_decisions_v1: A); word(s) shared across slots: hotter; object='heat' expressed implicitly
+increase | heat | none,more heat,123,explicit,[more]A [heat]O,more,heat,,[0],[1],[],
+increase | heat | none,turn the heat up,134,explicit,turn the [heat]O [up]A,up,heat,,[3],[2],[],
+increase | heat | none,turn the temperature up,128,explicit,turn the [temperature]O [up]A,up,temperature,,[3],[2],[],
+increase | heat | none,turn up the heat,132,explicit,turn [up]A the [heat]O,up,heat,,[1],[3],[],
+increase | heat | none,turn up the temperature,133,explicit,turn [up]A the [temperature]O,up,temperature,,[1],[3],[],manual review (slot_review_decisions_v2: A)
+increase | heat | washroom,bathroom heat up,114,explicit,[bathroom]L [heat]O [up]A,up,heat,bathroom,[2],[1],[0],manual review (slot_review_decisions_v2: B)
+increase | heat | washroom,increase the heating in the bathroom,124,explicit,[increase]A the [heating]O in the [bathroom]L,increase,heating,bathroom,[0],[2],[5],
+increase | heat | washroom,increase the heating in the washroom,125,explicit,[increase]A the [heating]O in the [washroom]L,increase,heating,washroom,[0],[2],[5],
+increase | heat | washroom,increase the temperature in the bathroom,126,explicit,[increase]A the [temperature]O in the [bathroom]L,increase,temperature,bathroom,[0],[2],[5],manual review (slot_review_decisions_v1: A)
+increase | heat | washroom,increase the temperature in the washroom,130,explicit,[increase]A the [temperature]O in the [washroom]L,increase,temperature,washroom,[0],[2],[5],manual review (slot_review_decisions_v1: A)
+increase | heat | washroom,turn the heat up in the bathroom,117,explicit,turn the [heat]O [up]A in the [bathroom]L,up,heat,bathroom,[3],[2],[6],
+increase | heat | washroom,turn the heat up in the washroom,125,explicit,turn the [heat]O [up]A in the [washroom]L,up,heat,washroom,[3],[2],[6],
+increase | heat | washroom,turn the temperature up in the bathroom,112,explicit,turn the [temperature]O [up]A in the [bathroom]L,up,temperature,bathroom,[3],[2],[6],manual review (slot_review_decisions_v1: custom)
+increase | heat | washroom,turn the temperature up in the washroom,122,explicit,turn the [temperature]O [up]A in the [washroom]L,up,temperature,washroom,[3],[2],[6],manual review (slot_review_decisions_v1: custom)
+increase | heat | washroom,turn up the bathroom temperature,125,explicit,turn [up]A the [bathroom]L [temperature]O,up,temperature,bathroom,[1],[4],[3],manual review (slot_review_decisions_v2: A)
+increase | heat | washroom,turn up the heat in the bathroom,110,explicit,turn [up]A the [heat]O in the [bathroom]L,up,heat,bathroom,[1],[3],[6],manual review (slot_review_decisions_v2: A)
+increase | heat | washroom,turn up the heat in the washroom,116,explicit,turn [up]A the [heat]O in the [washroom]L,up,heat,washroom,[1],[3],[6],manual review (slot_review_decisions_v2: A)
+increase | heat | washroom,turn up the washroom temperature,115,explicit,turn [up]A the [washroom]L [temperature]O,up,temperature,washroom,[1],[4],[3],manual review (slot_review_decisions_v2: A)
+increase | heat | washroom,washroom heat up,117,explicit,[washroom]L [heat]O [up]A,up,heat,washroom,[2],[1],[0],manual review (slot_review_decisions_v2: B)
+increase | volume | none,far too quiet,123,pragmatic,far [too]A [quiet]A+O,too quiet,quiet,,"[1, 2]",[2],[],action: hand-annotated (pragmatic); manual review (slot_review_decisions_v2: A); word(s) shared across slots: quiet; object='volume' expressed implicitly
+increase | volume | none,i can't hear that,120,pragmatic,i [can't]A [hear]A+O that,can't hear,hear,,"[1, 2]",[2],[],action: hand-annotated (pragmatic); object: hand-annotated (pragmatic); manual review (slot_review_decisions_v2: A); word(s) shared across slots: hear
+increase | volume | none,i couldn't hear anything turn up the volume,126,explicit,i couldn't hear anything turn [up]A the [volume]O,up,volume,,[5],[7],[],manual review (slot_review_decisions_v2: A)
+increase | volume | none,i need to hear this increase the volume,123,explicit,i need to hear this [increase]A the [volume]O,increase,volume,,[5],[7],[],
+increase | volume | none,i need volume,124,pragmatic,i [need]A [volume]O,need,volume,,[1],[2],[],action: hand-annotated (pragmatic); manual review (slot_review_decisions_v2: A)
+increase | volume | none,increase the sound,123,explicit,[increase]A the [sound]O,increase,sound,,[0],[2],[],manual review (slot_review_decisions_v1: A)
+increase | volume | none,increase the sound volume,123,explicit,[increase]A the sound [volume]O,increase,volume,,[0],[3],[],manual review (slot_review_decisions_v2: B)
+increase | volume | none,increase the volume,119,explicit,[increase]A the [volume]O,increase,volume,,[0],[2],[],
+increase | volume | none,louder,128,shared,[louder]A+O,louder,louder,,[0],[0],[],manual review (slot_review_decisions_v1: A); word(s) shared across slots: louder; object='volume' expressed implicitly
+increase | volume | none,louder phone,127,shared,[louder]A+O phone,louder,louder,,[0],[0],[],manual review (slot_review_decisions_v1: A); word(s) shared across slots: louder; object='volume' expressed implicitly
+increase | volume | none,louder please,131,shared,[louder]A+O please,louder,louder,,[0],[0],[],manual review (slot_review_decisions_v1: A); word(s) shared across slots: louder; object='volume' expressed implicitly
+increase | volume | none,make it louder,129,shared,make it [louder]A+O,louder,louder,,[2],[2],[],manual review (slot_review_decisions_v1: A); word(s) shared across slots: louder; object='volume' expressed implicitly
+increase | volume | none,make the music louder,130,shared,make the [music]O [louder]A+O,louder,music louder,,[3],"[2, 3]",[],manual review (slot_review_decisions_v3: custom); word(s) shared across slots: louder; object='volume' expressed implicitly
+increase | volume | none,that's too quiet,122,pragmatic,that's [too]A [quiet]A+O,too quiet,quiet,,"[1, 2]",[2],[],action: hand-annotated (pragmatic); manual review (slot_review_decisions_v1: A); word(s) shared across slots: quiet; object='volume' expressed implicitly
+increase | volume | none,this video sound is too low turn up the volume,118,explicit,this video sound is too low turn [up]A the [volume]O,up,volume,,[7],[9],[],manual review (slot_review_decisions_v2: C)
+increase | volume | none,too quiet,118,pragmatic,[too]A [quiet]A+O,too quiet,quiet,,"[0, 1]",[1],[],action: hand-annotated (pragmatic); manual review (slot_review_decisions_v2: A); word(s) shared across slots: quiet; object='volume' expressed implicitly
+increase | volume | none,turn it up,128,shared,turn it [up]A+O,up,up,,[2],[2],[],manual review (slot_review_decisions_v2: B); word(s) shared across slots: up
+increase | volume | none,turn sound up,120,explicit,turn [sound]O [up]A,up,sound,,[2],[1],[],manual review (slot_review_decisions_v1: custom)
+increase | volume | none,turn the sound up,121,explicit,turn the [sound]O [up]A,up,sound,,[3],[2],[],manual review (slot_review_decisions_v1: custom)
+increase | volume | none,turn the volume up,135,explicit,turn the [volume]O [up]A,up,volume,,[3],[2],[],
+increase | volume | none,turn up the volume,126,explicit,turn [up]A the [volume]O,up,volume,,[1],[3],[],
+increase | volume | none,turn volume up,127,explicit,turn [volume]O [up]A,up,volume,,[2],[1],[],
+increase | volume | none,volume max,130,explicit,[volume]O [max]A,max,volume,,[1],[0],[],
+increase | volume | none,volume up,139,explicit,[volume]O [up]A,up,volume,,[1],[0],[],

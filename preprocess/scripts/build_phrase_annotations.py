@@ -1,0 +1,130 @@
+"""Rule-based phrase -> slot words: annotations/phrase_spans.json + review table.
+
+  python -I scripts/build_phrase_annotations.py --fsc-data data/raw/fluent_speech_commands_dataset/data \
+      --lexicon annotations/slot_lexicon.yaml --overrides annotations/overrides.yaml \
+      --manual annotations/manual_slot_review/slot_review_decisions_v{1,2,3}.csv \
+      --out-json annotations/phrase_spans.json --out-report reports/phrase_matching_table
+"""
+import argparse
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+import pandas as pd
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from aaft_prep.annotate import SLOTS, annotate_phrase  # noqa: E402
+from aaft_prep.text import normalize  # noqa: E402
+
+CONF_ORDER = {"missing": 0, "pragmatic": 1, "shared": 2, "explicit": 3}
+
+
+def load_manual(paths: list[Path]) -> dict:
+    """Review decision CSVs -> {phrase: {"decision", "spans"}}; later files win, undecided rows are skipped."""
+    out = {}
+    for path in paths:
+        df = pd.read_csv(path, encoding="utf-8-sig", dtype=str).fillna("")
+        out.update({r.phrase: {"decision": f"{path.stem}: {r.decision}",
+                               "spans": {s: sorted(int(i) for i in getattr(r, s).split()) for s in SLOTS}}
+                    for r in df.itertuples() if r.decision})
+    return out
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--fsc-data", type=Path, required=True)
+    ap.add_argument("--lexicon", type=Path, required=True)
+    ap.add_argument("--overrides", type=Path, required=True)
+    ap.add_argument("--manual", type=Path, nargs="*", default=[],
+                    help="manual review decision CSVs, applied in order (later wins)")
+    ap.add_argument("--out-json", type=Path, required=True)
+    ap.add_argument("--out-report", type=Path, required=True, help="path stem; writes .csv and .md")
+    args = ap.parse_args()
+
+    lexicon = yaml.safe_load(args.lexicon.read_text(encoding="utf-8"))
+    overrides = yaml.safe_load(args.overrides.read_text(encoding="utf-8")) or {}
+    df = pd.concat(pd.read_csv(args.fsc_data / f"{s}_data.csv", index_col=0)
+                   for s in ("train", "valid", "test"))
+    df["norm"] = df.transcription.map(normalize)
+
+    # phrase-only keys are valid only if each normalized phrase has one intent
+    n_intents = df.groupby("norm")[list(SLOTS)].nunique().max(axis=1)
+    bad = n_intents[n_intents > 1]
+    if len(bad):
+        sys.exit(f"normalized phrases with conflicting labels: {list(bad.index)}")
+
+    phrases = df.groupby("norm").agg(raw=("transcription", "first"), n=("path", "size"),
+                                     **{s: (s, "first") for s in SLOTS}).reset_index()
+    manual = load_manual(args.manual)
+    unused = (set(overrides) | set(manual)) - set(phrases.norm)
+    if unused:
+        sys.exit(f"overrides / manual decisions for unknown phrases: {sorted(unused)}")
+
+    anns, rows, reproduced = {}, [], []
+    for r in phrases.itertuples():
+        labels = {s: getattr(r, s) for s in SLOTS}
+        a = annotate_phrase(r.raw, labels, lexicon, overrides, manual)
+        if a.phrase in manual:
+            rules_only = annotate_phrase(r.raw, labels, lexicon, overrides).spans
+            reproduced.append(all(rules_only[s] == a.spans[s] for s in SLOTS if labels[s] != "none"))
+        anns[a.phrase] = a.to_json()
+        rows.append({
+            "intent": f"{r.action} | {r.object} | {r.location}",
+            "phrase": a.phrase, "n_recordings": r.n, "confidence": a.confidence,
+            "marked": a.render(),
+            **{f"{s}_words": " ".join(a.tokens[i] for i in a.spans[s]) for s in SLOTS},
+            **{f"{s}_idx": json.dumps(a.spans[s]) for s in SLOTS},
+            "notes": "; ".join(a.notes),
+        })
+
+    args.out_json.parent.mkdir(parents=True, exist_ok=True)
+    args.out_json.write_text(json.dumps(dict(sorted(anns.items())), indent=1), encoding="utf-8")
+
+    table = pd.DataFrame(rows).sort_values(["intent", "phrase"])
+    stem = args.out_report
+    stem.parent.mkdir(parents=True, exist_ok=True)
+    table.to_csv(stem.with_suffix(".csv"), index=False)
+    write_markdown(table, stem.with_suffix(".md"))
+
+    counts = Counter(table.confidence)
+    rec = table.groupby("confidence").n_recordings.sum()
+    print(f"{len(table)} phrases annotated -> {args.out_json}")
+    if manual:
+        print(f"manual decisions: {len(manual)}; reproduced by the rules alone: {sum(reproduced)}")
+    for c in sorted(counts, key=CONF_ORDER.get):
+        print(f"  {c:10s} phrases={counts[c]:3d} recordings={rec[c]:5d}")
+
+
+def write_markdown(table: pd.DataFrame, path: Path) -> None:
+    counts = table.groupby("confidence").agg(phrases=("phrase", "size"), recordings=("n_recordings", "sum"))
+    counts = counts.loc[sorted(counts.index, key=CONF_ORDER.get)]
+    L = ["# Phrase → slot word matching (review table)", "",
+         "Generated by `scripts/build_phrase_annotations.py` from `annotations/slot_lexicon.yaml`"
+         " and `annotations/overrides.yaml`. Do not edit by hand — change the rules and regenerate.", "",
+         "**Notation:** `[word]A` = action, `O` = object, `L` = location; `A+O` = word marks both slots."
+         " Unbracketed words get no attention target.", "",
+         "**Confidence:** `explicit` = each slot has its own dedicated word(s); "
+         "`shared` = one word expresses several slots or the object is implied by an adjective/verb; "
+         "`pragmatic` = no lexical cue, hand-annotated; `missing` = a labeled slot has no word "
+         "(attention loss would be skipped for that slot).", "",
+         "| confidence | phrases | recordings |", "|---|---:|---:|"]
+    L += [f"| {c} | {r.phrases} | {r.recordings} |" for c, r in counts.iterrows()]
+    L += ["", "## Needs attention (not `explicit`)", "",
+          "| intent | marked phrase | conf. | notes |", "|---|---|---|---|"]
+    flagged = table[table.confidence != "explicit"].sort_values(
+        ["confidence", "intent"], key=lambda s: s.map(CONF_ORDER) if s.name == "confidence" else s)
+    L += [f"| {r.intent} | {r.marked} | {r.confidence} | {r.notes} |" for r in flagged.itertuples()]
+    L += ["", "## All phrases by intent", ""]
+    for intent, sub in table.groupby("intent", sort=True):
+        L += [f"### {intent}", "", "| marked phrase | action | object | location | conf. | recs |",
+              "|---|---|---|---|---|---:|"]
+        L += [f"| {r.marked} | {r.action_words} | {r.object_words} | {r.location_words} | "
+              f"{r.confidence} | {r.n_recordings} |" for r in sub.itertuples()]
+        L.append("")
+    path.write_text("\n".join(L), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

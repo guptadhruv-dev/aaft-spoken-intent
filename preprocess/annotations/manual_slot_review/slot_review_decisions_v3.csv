@@ -1,0 +1,5 @@
+﻿id,phrase,decision,action,object,location,marked,notes
+1,heat up,custom,1,0,,[heat]O [up]A,heat is object only (also as in kitchen/bedroom heat up)
+2,it's too loud turn it down,custom,5,5,,it's too loud turn it [down]A+O,minimum rule; same as turn it down
+3,make the music louder,custom,3,2 3,,make the [music]O [louder]A+O,music is marked as object in both make the music louder/softer
+4,open language settings,custom,1,,,open [language]A settings,settings is never marked

@@ -1,0 +1,52 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 1.95 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0 
+        xmax = 1.95 
+        intervals: size = 7 
+        intervals [1]:
+            xmin = 0 
+            xmax = 0.2360367521035387 
+            text = "" 
+        intervals [2]:
+            xmin = 0.2360367521035387 
+            xmax = 0.5918113083867484 
+            text = "switch" 
+        intervals [3]:
+            xmin = 0.5918113083867484 
+            xmax = 0.6917206015895676 
+            text = "the" 
+        intervals [4]:
+            xmin = 0.6917206015895676 
+            xmax = 0.9841380451100139 
+            text = "kitchen" 
+        intervals [5]:
+            xmin = 0.9841380451100139 
+            xmax = 1.1961406916623376 
+            text = "lights" 
+        intervals [6]:
+            xmin = 1.1961406916623376 
+            xmax = 1.415453774302672 
+            text = "on" 
+        intervals [7]:
+            xmin = 1.415453774302672 
+            xmax = 1.95 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "transcript" 
+        xmin = 0 
+        xmax = 1.95 
+        intervals: size = 1 
+        intervals [1]:
+            xmin = 0 
+            xmax = 1.95 
+            text = "switch the kitchen lights on" 

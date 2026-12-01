@@ -1,0 +1,52 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 1.877 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0 
+        xmax = 1.877 
+        intervals: size = 7 
+        intervals [1]:
+            xmin = 0 
+            xmax = 0.21750418183146975 
+            text = "" 
+        intervals [2]:
+            xmin = 0.21750418183146975 
+            xmax = 0.3169656837869508 
+            text = "could" 
+        intervals [3]:
+            xmin = 0.3169656837869508 
+            xmax = 0.49630965187990483 
+            text = "you" 
+        intervals [4]:
+            xmin = 0.49630965187990483 
+            xmax = 1.047550736556195 
+            text = "decrease" 
+        intervals [5]:
+            xmin = 1.047550736556195 
+            xmax = 1.1806819387120657 
+            text = "the" 
+        intervals [6]:
+            xmin = 1.1806819387120657 
+            xmax = 1.6059255801882557 
+            text = "heating" 
+        intervals [7]:
+            xmin = 1.6059255801882557 
+            xmax = 1.877 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "transcript" 
+        xmin = 0 
+        xmax = 1.877 
+        intervals: size = 1 
+        intervals [1]:
+            xmin = 0 
+            xmax = 1.877 
+            text = "could you decrease the heating" 

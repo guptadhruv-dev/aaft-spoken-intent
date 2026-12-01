@@ -1,0 +1,7 @@
+data/
+*.tar.gz
+*.wav
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+reports/qc/*/per_recording_qc.csv

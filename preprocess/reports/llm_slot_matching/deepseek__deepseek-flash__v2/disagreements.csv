@@ -1,0 +1,22 @@
+phrase,labels,confidence,rules,llm,runs_agreeing,recordings
+allow a different language,change language/none/none,explicit,[allow]A a different [language]A,[allow]A a [different]A [language]A,0.6,116
+decrease sound levels,decrease/volume/none,explicit,[decrease]A [sound]O levels,[decrease]A [sound]O [levels]O,1.0,123
+far too loud,decrease/volume/none,pragmatic,far [too]A [loud]A+O,[far]A too [loud]A+O,0.6,120
+far too quiet,increase/volume/none,pragmatic,far [too]A [quiet]A+O,[far]A [too]A [quiet]A+O,1.0,123
+go get me my shoes,bring/shoes/none,explicit,go [get]A me my [shoes]O,[go]A [get]A me my [shoes]O,0.6,118
+go get me my socks,bring/socks/none,explicit,go [get]A me my [socks]O,[go]A [get]A me my [socks]O,1.0,117
+go get me some juice,bring/juice/none,explicit,go [get]A me some [juice]O,[go]A [get]A me some [juice]O,1.0,119
+go get the newspaper,bring/newspaper/none,explicit,go [get]A the [newspaper]O,[go]A [get]A the [newspaper]O,1.0,108
+i can't hear that,increase/volume/none,pragmatic,i [can't]A [hear]A+O that,i can't hear that,1.0,120
+i need volume,increase/volume/none,pragmatic,i [need]A [volume]O,i need [volume]O,1.0,124
+it's too loud turn it down,decrease/volume/none,shared,it's too loud turn it [down]A+O,it's too [loud]O turn it [down]A,1.0,121
+language settings,change language/none/none,explicit,[language]A settings,language settings,0.6,110
+make the music louder,increase/volume/none,shared,make the [music]O [louder]A+O,make the music [louder]A+O,1.0,130
+make the music softer,decrease/volume/none,shared,make the [music]O [softer]A+O,make the music [softer]A+O,1.0,133
+open language settings,change language/none/none,explicit,open [language]A settings,[open]A language settings,1.0,110
+pause,deactivate/music/none,shared,[pause]A+O,[pause]A,1.0,64
+resume,activate/music/none,shared,[resume]A+O,[resume]A,1.0,137
+set my device to chinese,change language/Chinese/none,shared,[set]A my device to [chinese]A+O,[set]A my device to [chinese]O,1.0,115
+stop,deactivate/music/none,shared,[stop]A+O,[stop]A,1.0,119
+this video sound is too low turn up the volume,increase/volume/none,explicit,this video sound is too low turn [up]A the [volume]O,this video sound is too low [turn]A [up]A the [volume]O,1.0,118
+use a different language,change language/none/none,explicit,[use]A a different [language]A,[use]A a [different]A [language]A,1.0,117

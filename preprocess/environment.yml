@@ -1,0 +1,16 @@
+name: aaft-prep
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - montreal-forced-aligner
+  - pandas
+  - pyyaml
+  - praatio
+  - pysoundfile
+  - librosa
+  - matplotlib
+  - pytest
+  - pip
+  - pip:
+      - openai>=1.40          # LLM slot matching (OpenAI / DeepSeek via OpenAI-compatible API)

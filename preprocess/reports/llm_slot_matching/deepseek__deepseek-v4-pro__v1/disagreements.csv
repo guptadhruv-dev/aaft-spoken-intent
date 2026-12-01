@@ -1,0 +1,45 @@
+phrase,labels,confidence,rules,llm,runs_agreeing,recordings
+bedroom heat up,increase/heat/bedroom,explicit,[bedroom]L [heat]O [up]A,[bedroom]L [heat]A+O [up]A,1.0,119
+change system language,change language/none/none,explicit,[change]A system [language]A,[change]A [system]A [language]A,1.0,115
+decrease audio volume,decrease/volume/none,explicit,[decrease]A [audio]O [volume]O,[decrease]A audio [volume]O,1.0,123
+far too loud,decrease/volume/none,pragmatic,far [too]A [loud]A+O,[far]A [too]A [loud]A,1.0,120
+far too quiet,increase/volume/none,pragmatic,far [too]A [quiet]A+O,[far]A [too]A [quiet]A,1.0,123
+heat up,increase/heat/none,explicit,[heat]O [up]A,[heat]A+O up,1.0,124
+i can't hear that,increase/volume/none,pragmatic,i [can't]A [hear]A+O that,i [can't]A [hear]A that,1.0,120
+i need to practice my chinese switch the language,change language/Chinese/none,explicit,i need to practice my [chinese]O [switch]A the [language]A,i need to practice my [chinese]O [switch]A the [language]O,0.6,113
+i need to practice my english switch the language,change language/English/none,explicit,i need to practice my [english]O [switch]A the [language]A,i need to practice my [english]O [switch]A the [language]O,1.0,112
+i need to practice my german switch the language,change language/German/none,explicit,i need to practice my [german]O [switch]A the [language]A,i need to practice my [german]O [switch]A the language,0.8,109
+i need to practice my korean switch the language,change language/Korean/none,explicit,i need to practice my [korean]O [switch]A the [language]A,i need to practice my [korean]O [switch]A the language,1.0,103
+i need volume,increase/volume/none,pragmatic,i [need]A [volume]O,i need [volume]O,0.8,124
+increase the sound volume,increase/volume/none,explicit,[increase]A the [sound]O [volume]O,[increase]A the sound [volume]O,0.6,123
+it's too loud turn it down,decrease/volume/none,shared,it's too [loud]O [turn]A it [down]A,it's too loud [turn]A it [down]A,1.0,121
+kitchen heat up,increase/heat/kitchen,explicit,[kitchen]L [heat]O [up]A,[kitchen]L [heat]A+O [up]A,1.0,118
+louder,increase/volume/none,shared,[louder]A+O,[louder]A,1.0,128
+louder phone,increase/volume/none,shared,[louder]A+O phone,[louder]A phone,1.0,127
+louder please,increase/volume/none,shared,[louder]A+O please,[louder]A please,1.0,131
+make it cooler,decrease/heat/none,shared,make it [cooler]A+O,[make]A it [cooler]A,1.0,117
+make it hotter,increase/heat/none,shared,make it [hotter]A+O,[make]A it [hotter]A+O,0.6,118
+make it louder,increase/volume/none,shared,make it [louder]A+O,[make]A it [louder]A,1.0,129
+make it quieter,decrease/volume/none,shared,make it [quieter]A+O,[make]A it [quieter]A,1.0,116
+make the music louder,increase/volume/none,shared,make the music [louder]A+O,[make]A the music [louder]A,0.8,130
+make the music softer,decrease/volume/none,shared,make the music [softer]A+O,[make]A the music [softer]A,1.0,133
+ok now switch the main language to chinese,change language/Chinese/none,explicit,ok now [switch]A the main [language]A to [chinese]O,ok now [switch]A the main [language]A [to]A [chinese]O,1.0,117
+ok now switch the main language to english,change language/English/none,explicit,ok now [switch]A the main [language]A to [english]O,ok now [switch]A the main [language]A [to]A [english]O,1.0,112
+ok now switch the main language to german,change language/German/none,explicit,ok now [switch]A the main [language]A to [german]O,ok now [switch]A the main [language]A [to]A [german]O,1.0,101
+ok now switch the main language to korean,change language/Korean/none,explicit,ok now [switch]A the main [language]A to [korean]O,ok now [switch]A the main [language]A [to]A [korean]O,1.0,111
+pause,deactivate/music/none,shared,[pause]A+O,[pause]A,1.0,64
+play,activate/music/none,shared,[play]A+O,[play]A,1.0,124
+quieter,decrease/volume/none,shared,[quieter]A+O,[quieter]A,1.0,132
+reduce audio volume,decrease/volume/none,explicit,[reduce]A [audio]O [volume]O,[reduce]A audio [volume]O,1.0,123
+resume,activate/music/none,shared,[resume]A+O,[resume]A,1.0,137
+set my phone's language to chinese,change language/Chinese/none,explicit,[set]A my phone's [language]A to [chinese]O,[set]A my phone's [language]A [to]A [chinese]O,1.0,111
+set my phone's language to english,change language/English/none,explicit,[set]A my phone's [language]A to [english]O,[set]A my phone's [language]A [to]A [english]O,1.0,109
+set my phone's language to german,change language/German/none,explicit,[set]A my phone's [language]A to [german]O,[set]A my phone's [language]A [to]A [german]O,1.0,115
+set my phone's language to korean,change language/Korean/none,explicit,[set]A my phone's [language]A to [korean]O,[set]A my phone's [language]A [to]A [korean]O,1.0,112
+stop,deactivate/music/none,shared,[stop]A+O,[stop]A,1.0,119
+switch the language,change language/none/none,explicit,[switch]A the [language]A,[switch]A [the]A [language]A,0.8,113
+that's too loud,decrease/volume/none,pragmatic,that's [too]A [loud]A+O,that's [too]A [loud]A,1.0,129
+that's too quiet,increase/volume/none,pragmatic,that's [too]A [quiet]A+O,that's [too]A [quiet]A,1.0,122
+this video sound is too low turn up the volume,increase/volume/none,explicit,this video [sound]O is too low [turn]A [up]A the [volume]O,this video sound is too low [turn]A [up]A the [volume]O,1.0,118
+too loud,decrease/volume/none,pragmatic,[too]A [loud]A+O,[too]A [loud]A,1.0,117
+too quiet,increase/volume/none,pragmatic,[too]A [quiet]A+O,[too]A [quiet]A,1.0,118

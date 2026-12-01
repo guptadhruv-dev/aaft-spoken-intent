@@ -1,0 +1,24 @@
+phrase,labels,confidence,rules,llm,runs_agreeing,recordings
+decrease audio volume,decrease/volume/none,explicit,[decrease]A [audio]O [volume]O,[decrease]A audio [volume]O,0.8,123
+far too loud,decrease/volume/none,pragmatic,far [too]A [loud]A+O,[far]A [too]A [loud]A+O,1.0,120
+far too quiet,increase/volume/none,pragmatic,far [too]A [quiet]A+O,[far]A [too]A [quiet]A+O,0.8,123
+heat up,increase/heat/none,explicit,[heat]O [up]A,[heat]A+O [up]A,1.0,124
+i need volume,increase/volume/none,pragmatic,i [need]A [volume]O,i need [volume]O,1.0,124
+increase the temperature in the washroom,increase/heat/washroom,explicit,[increase]A the [temperature]O in the [washroom]L,[increase]A+O the [temperature]O in the [washroom]L,1.0,130
+it's too loud turn it down,decrease/volume/none,shared,it's too [loud]O [turn]A it [down]A,it's too [loud]O [turn]A it [down]A+O,1.0,121
+kitchen heat up,increase/heat/kitchen,explicit,[kitchen]L [heat]O [up]A,[kitchen]L [heat]A+O [up]A,1.0,118
+make it hotter,increase/heat/none,shared,make it [hotter]A+O,[make]O it [hotter]A+O,0.6,118
+make the music louder,increase/volume/none,shared,make the music [louder]A+O,[make]A the [music]O [louder]A+O,1.0,130
+make the music softer,decrease/volume/none,shared,make the music [softer]A+O,[make]A the [music]O [softer]A+O,1.0,133
+ok now switch the main language to english,change language/English/none,explicit,ok now [switch]A the main [language]A to [english]O,ok now [switch]A the main [language]A to [english]A+O,0.6,112
+pause,deactivate/music/none,shared,[pause]A+O,[pause]A,1.0,64
+reduce audio volume,decrease/volume/none,explicit,[reduce]A [audio]O [volume]O,[reduce]A audio [volume]O,1.0,123
+set my device to chinese,change language/Chinese/none,explicit,[set]A my device to [chinese]O,[set]A my device to [chinese]A+O,1.0,115
+stop,deactivate/music/none,shared,[stop]A+O,[stop]A,1.0,119
+too loud,decrease/volume/none,pragmatic,[too]A [loud]A+O,[too]O [loud]A+O,1.0,117
+too quiet,increase/volume/none,pragmatic,[too]A [quiet]A+O,[too]A [quiet]A,1.0,118
+turn down the temperature,decrease/heat/none,explicit,[turn]A [down]A the [temperature]O,turn [down]A the [temperature]O,0.8,130
+turn sound down,decrease/volume/none,explicit,[turn]A [sound]O [down]A,turn [sound]O [down]A,1.0,126
+turn sound up,increase/volume/none,explicit,[turn]A [sound]O [up]A,[turn]A [sound]O [up]A+O,1.0,120
+turn the bedroom heat down,decrease/heat/bedroom,explicit,[turn]A the [bedroom]L [heat]O [down]A,turn the [bedroom]L [heat]O [down]A,1.0,118
+turn the sound up,increase/volume/none,explicit,[turn]A the [sound]O [up]A,[turn]A the [sound]O [up]A+O,1.0,121

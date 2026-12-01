@@ -1,0 +1,64 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 2.645 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0 
+        xmax = 2.645 
+        intervals: size = 10 
+        intervals [1]:
+            xmin = 0 
+            xmax = 0.25304719520752483 
+            text = "" 
+        intervals [2]:
+            xmin = 0.25304719520752483 
+            xmax = 0.6538566920904231 
+            text = "decrease" 
+        intervals [3]:
+            xmin = 0.6538566920904231 
+            xmax = 0.8007714708684106 
+            text = "the" 
+        intervals [4]:
+            xmin = 0.8007714708684106 
+            xmax = 1.0214566135364032 
+            text = "<x>" 
+        intervals [5]:
+            xmin = 1.0214566135364032 
+            xmax = 1.390916856025425 
+            text = "temperature" 
+        intervals [6]:
+            xmin = 1.390916856025425 
+            xmax = 1.4645823414734696 
+            text = " in" 
+        intervals [7]:
+            xmin = 1.4645823414734696 
+            xmax = 1.5981613965917951 
+            text = "the" 
+        intervals [8]:
+            xmin = 1.5981613965917951 
+            xmax = 1.6446494255727264 
+            text = "" 
+        intervals [9]:
+            xmin = 1.6446494255727264 
+            xmax = 2.0411962477496135 
+            text = "kitchen" 
+        intervals [10]:
+            xmin = 2.0411962477496135 
+            xmax = 2.645 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "transcript" 
+        xmin = 0 
+        xmax = 2.645 
+        intervals: size = 1 
+        intervals [1]:
+            xmin = 0 
+            xmax = 2.645 
+            text = "decrease the temperature in the kitchen" 

@@ -1,0 +1,33 @@
+# All paths are relative to the repo root.
+paths:
+  fsc_root: data/raw/fluent_speech_commands_dataset
+  mase_root: data/raw/mase_splits           # optional; skipped if missing
+  phrase_spans: annotations/phrase_spans.json
+  custom_dict: annotations/custom_dict.txt
+  interim: data/interim                     # MFA corpus, merged dictionary, alignments
+  processed: data/processed                 # final JSONL manifests
+  reports: reports
+
+mfa:
+  dictionary: english_us_arpa               # pretrained name (mfa model download dictionary ...)
+  acoustic_model: english_us_arpa
+  num_jobs: 12
+  beam: 10
+  retry_beam: 40
+
+subsets:
+  pilot:
+    n: 100
+    seed: 533
+
+qc:
+  min_word_dur: 0.05          # s; target words shorter than this are suspicious
+  min_phone_dur: 0.031        # s; MFA floor is 3 frames = 30 ms per phone; target words at the floor are suspicious
+  word_dur_robust_z: 4.0      # flag word durations this far (MAD units) from the word's median
+  max_lead_sil: 3.0           # s of silence before first word
+  max_trail_sil: 3.0          # s of silence after last word
+  min_speech_ratio: 0.15      # speech duration / clip duration
+  dropout_min_s: 0.9          # single internal digital-zero run this long = audio dropout
+  manual_n_random: 10         # manual inspection pack: random recordings
+  manual_n_suspicious: 10     #   + most suspicious (most flags, lowest MFA likelihood)
+  seed: 533

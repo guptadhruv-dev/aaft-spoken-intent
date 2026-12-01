@@ -1,0 +1,11 @@
+utt_id,speaker_id,transcription,labels,targets,duration
+af344d60-44e9-11e9-a1ea-79ca03012c0e,5o9BvRGEGvhaeBwA,turn sound down,decrease/volume/none,action: turn down; object: sound,1.95
+574bd420-45e7-11e9-b578-494a5b19ab8b,G3QxQd7qGRuXAZda,decrease the temperature in the kitchen,decrease/heat/kitchen,action: decrease; object: temperature; location: kitchen,2.645
+7ce50980-4561-11e9-9600-8f19ade2128c,ZebMRl5Z7dhrPKRD,increase the heating in the kitchen,increase/heat/kitchen,action: increase; object: heating; location: kitchen,3.065
+6994ecf0-4562-11e9-9600-8f19ade2128c,W7LeKXje7QhZlLKe,could you decrease the heating,decrease/heat/none,action: decrease; object: heating,1.877
+4b54d350-453e-11e9-b1e4-e5985dca719e,eLQ3mNg27GHLkDej,bring the newspaper,bring/newspaper/none,action: bring; object: newspaper,1.621
+89c6cb60-45fd-11e9-bc65-55b32b211b66,BvyakyrDmQfWEABb,switch the kitchen lights on,activate/lights/kitchen,action: switch on; object: lights; location: kitchen,1.95
+2be08190-45ed-11e9-aa19-e96346c3828f,kNnmb7MdArswxLYw,turn it up,increase/volume/none,action: turn up,2.475
+5aad2140-451b-11e9-9035-7943ec3b842a,jgxq52DoPpsR9ZRx,stop music,deactivate/music/none,action: stop; object: music,2.136
+fe4eb450-4528-11e9-a843-8db76f4b5e29,mj4BWeRbp7ildyB9d,make it hotter,increase/heat/none,action: hotter; object: hotter,1.877
+58a271d0-4597-11e9-bf4b-216bfa333ac2,gvKeNY2D3Rs2jRdL,bedroom heat down,decrease/heat/bedroom,action: down; object: heat; location: bedroom,2.389

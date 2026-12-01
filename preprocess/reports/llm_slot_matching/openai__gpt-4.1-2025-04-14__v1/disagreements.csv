@@ -1,0 +1,54 @@
+phrase,labels,confidence,rules,llm,runs_agreeing,recordings
+decrease audio volume,decrease/volume/none,explicit,[decrease]A [audio]O [volume]O,[decrease]A audio [volume]O,1.0,123
+decrease the temperature,decrease/heat/none,explicit,[decrease]A the [temperature]O,[decrease]A the temperature,1.0,124
+decrease the temperature in the bathroom,decrease/heat/washroom,explicit,[decrease]A the [temperature]O in the [bathroom]L,[decrease]A the temperature in the [bathroom]L,1.0,117
+decrease the temperature in the bedroom,decrease/heat/bedroom,explicit,[decrease]A the [temperature]O in the [bedroom]L,[decrease]A the temperature in the [bedroom]L,0.8,132
+decrease the temperature in the washroom,decrease/heat/washroom,explicit,[decrease]A the [temperature]O in the [washroom]L,[decrease]A the temperature in the [washroom]L,1.0,119
+far too loud,decrease/volume/none,pragmatic,far [too]A [loud]A+O,[far]A [too]A [loud]A,0.8,120
+far too quiet,increase/volume/none,pragmatic,far [too]A [quiet]A+O,[far]A [too]A quiet,1.0,123
+go get me my shoes,bring/shoes/none,explicit,[go]A [get]A me my [shoes]O,go [get]A me my [shoes]O,1.0,118
+go get me my socks,bring/socks/none,explicit,[go]A [get]A me my [socks]O,go [get]A me my [socks]O,1.0,117
+go get me some juice,bring/juice/none,explicit,[go]A [get]A me some [juice]O,go [get]A me some [juice]O,1.0,119
+go get the newspaper,bring/newspaper/none,explicit,[go]A [get]A the [newspaper]O,go [get]A the [newspaper]O,1.0,108
+heat up,increase/heat/none,explicit,[heat]O [up]A,[heat]A+O [up]A,1.0,124
+i can't hear that,increase/volume/none,pragmatic,i [can't]A [hear]A+O that,i can't hear that,1.0,120
+i need volume,increase/volume/none,pragmatic,i [need]A [volume]O,i need [volume]O,1.0,124
+increase the sound,increase/volume/none,explicit,[increase]A the [sound]O,[increase]A the sound,1.0,123
+increase the sound volume,increase/volume/none,explicit,[increase]A the [sound]O [volume]O,[increase]A the sound [volume]O,1.0,123
+increase the temperature,increase/heat/none,explicit,[increase]A the [temperature]O,[increase]A the temperature,0.8,123
+increase the temperature in the bathroom,increase/heat/washroom,explicit,[increase]A the [temperature]O in the [bathroom]L,[increase]A the temperature in the [bathroom]L,1.0,126
+increase the temperature in the bedroom,increase/heat/bedroom,explicit,[increase]A the [temperature]O in the [bedroom]L,[increase]A the temperature in the [bedroom]L,1.0,125
+it's too loud turn it down,decrease/volume/none,shared,it's too [loud]O [turn]A it [down]A,it's too loud [turn]A it [down]A,1.0,121
+kitchen heat up,increase/heat/kitchen,explicit,[kitchen]L [heat]O [up]A,[kitchen]L [heat]A+O [up]A,0.8,118
+louder phone,increase/volume/none,shared,[louder]A+O phone,[louder]A phone,1.0,127
+louder please,increase/volume/none,shared,[louder]A+O please,[louder]A please,0.8,131
+make it cooler,decrease/heat/none,shared,make it [cooler]A+O,make it [cooler]A,0.6,117
+make it hotter,increase/heat/none,shared,make it [hotter]A+O,[make]A it [hotter]A+O,1.0,118
+make it louder,increase/volume/none,shared,make it [louder]A+O,[make]A it [louder]A,1.0,129
+make it quieter,decrease/volume/none,shared,make it [quieter]A+O,[make]A it [quieter]A,1.0,116
+make the music louder,increase/volume/none,shared,make the music [louder]A+O,[make]A the music [louder]A,1.0,130
+make the music softer,decrease/volume/none,shared,make the music [softer]A+O,[make]A the music [softer]A,1.0,133
+open language settings,change language/none/none,explicit,[open]A [language]A [settings]A,[open]A [language]A settings,1.0,110
+pause,deactivate/music/none,shared,[pause]A+O,[pause]A,1.0,64
+play,activate/music/none,shared,[play]A+O,[play]A,1.0,124
+reduce audio volume,decrease/volume/none,explicit,[reduce]A [audio]O [volume]O,[reduce]A audio [volume]O,1.0,123
+resume,activate/music/none,shared,[resume]A+O,[resume]A,1.0,137
+stop,deactivate/music/none,shared,[stop]A+O,[stop]A,1.0,119
+that's too loud,decrease/volume/none,pragmatic,that's [too]A [loud]A+O,that's [too]A [loud]A,1.0,129
+that's too quiet,increase/volume/none,pragmatic,that's [too]A [quiet]A+O,that's [too]A [quiet]O,0.6,122
+this video sound is too low turn up the volume,increase/volume/none,explicit,this video [sound]O is too low [turn]A [up]A the [volume]O,this video sound is too low [turn]A [up]A the [volume]O,1.0,118
+too loud,decrease/volume/none,pragmatic,[too]A [loud]A+O,[too]A [loud]A,1.0,117
+too quiet,increase/volume/none,pragmatic,[too]A [quiet]A+O,[too]A quiet,0.8,118
+turn down the bathroom temperature,decrease/heat/washroom,explicit,[turn]A [down]A the [bathroom]L [temperature]O,[turn]A [down]A the [bathroom]L temperature,1.0,120
+turn down the heat in the bathroom,decrease/heat/washroom,explicit,[turn]A [down]A the [heat]O in the [bathroom]L,[turn]A [down]A the [heat]O in the bathroom,1.0,114
+turn down the temperature,decrease/heat/none,explicit,[turn]A [down]A the [temperature]O,[turn]A [down]A the temperature,1.0,130
+turn down the temperature in the bedroom,decrease/heat/bedroom,explicit,[turn]A [down]A the [temperature]O in the [bedroom]L,[turn]A [down]A the temperature in the [bedroom]L,1.0,119
+turn down the washroom temperature,decrease/heat/washroom,explicit,[turn]A [down]A the [washroom]L [temperature]O,[turn]A [down]A the [washroom]L temperature,0.6,114
+turn the heat down in the bathroom,decrease/heat/washroom,explicit,[turn]A the [heat]O [down]A in the [bathroom]L,[turn]A the [heat]O [down]A in the bathroom,0.6,116
+turn the temperature down in the bathroom,decrease/heat/washroom,explicit,[turn]A the [temperature]O [down]A in the [bathroom]L,[turn]A the temperature [down]A in the [bathroom]L,1.0,104
+turn the temperature in the bedroom down,decrease/heat/bedroom,explicit,[turn]A the [temperature]O in the [bedroom]L [down]A,[turn]A the temperature in the [bedroom]L [down]A,0.6,116
+turn the temperature up in the bathroom,increase/heat/washroom,explicit,[turn]A the [temperature]O [up]A in the [bathroom]L,[turn]A the temperature [up]A in the [bathroom]L,1.0,112
+turn the temperature up in the washroom,increase/heat/washroom,explicit,[turn]A the [temperature]O [up]A in the [washroom]L,[turn]A the temperature [up]A in the [washroom]L,1.0,122
+turn up the bathroom temperature,increase/heat/washroom,explicit,[turn]A [up]A the [bathroom]L [temperature]O,[turn]A [up]A the [bathroom]L temperature,0.6,125
+turn up the temperature,increase/heat/none,explicit,[turn]A [up]A the [temperature]O,[turn]A [up]A the temperature,1.0,133
+turn up the temperature in the bedroom,increase/heat/bedroom,explicit,[turn]A [up]A the [temperature]O in the [bedroom]L,[turn]A [up]A the temperature in the [bedroom]L,0.8,125

@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slot Word Review</title>
+<style>
+:root {
+  --bg: #f6f6f3; --card: #ffffff; --ink: #1d1d1b; --muted: #6b6b66; --line: #e2e1dc;
+  --sel: #fff7d6; --sel-line: #d9a400;
+  --A: #e4572e; --O: #2e86ab; --L: #3f8f4f;
+  --A-bg: #fbe2da; --O-bg: #d9ecf4; --L-bg: #dcefdf;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161615; --card: #20201e; --ink: #ecebe6; --muted: #9a9a93; --line: #34342f;
+    --sel: #3a3215; --sel-line: #d9a400;
+    --A: #ff8a65; --O: #64b5f6; --L: #81c784;
+    --A-bg: #4a2419; --O-bg: #173445; --L-bg: #1d3b23;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header { position: sticky; top: 0; z-index: 5; background: var(--card); border-bottom: 1px solid var(--line); padding: 10px 16px; }
+.bar { max-width: 980px; margin: auto; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+h1 { font-size: 17px; margin: 0 8px 0 0; }
+.progress { font-variant-numeric: tabular-nums; color: var(--muted); }
+.progress b { color: var(--ink); }
+button, select { font: inherit; padding: 5px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink); cursor: pointer; }
+button.primary { background: var(--ink); color: var(--card); border-color: var(--ink); }
+.legend { display: flex; gap: 10px; font-size: 13px; color: var(--muted); margin-left: auto; }
+main { max-width: 980px; margin: auto; padding: 16px; }
+.help { color: var(--muted); font-size: 13.5px; margin: 0 0 14px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 14px; }
+.card.done { border-left: 4px solid var(--L); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-bottom: 8px; }
+.head .id { color: var(--muted); font-variant-numeric: tabular-nums; }
+.head .phrase { font-size: 18px; font-weight: 600; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; font-size: 13px; }
+.chip { border: 1px solid var(--line); border-radius: 99px; padding: 1px 9px; color: var(--muted); }
+.chip b { color: var(--ink); font-weight: 600; }
+.opt { display: grid; grid-template-columns: 34px 1fr; gap: 4px 10px; align-items: start; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; margin-top: 6px; cursor: pointer; }
+.opt:hover { border-color: var(--muted); }
+.opt.sel { background: var(--sel); border-color: var(--sel-line); }
+.letter { font-weight: 700; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--line); }
+.opt.sel .letter { background: var(--sel-line); color: #000; border-color: var(--sel-line); }
+.toks { display: flex; flex-wrap: wrap; gap: 6px; }
+.tok { display: inline-flex; flex-direction: column; align-items: center; padding: 2px 6px; border-radius: 5px; min-width: 24px; }
+.tok .w { font-size: 16px; }
+.tok .t { font-size: 11px; font-weight: 700; letter-spacing: .5px; min-height: 14px; }
+.tok.none .w { color: var(--muted); }
+.tok.diff { outline: 2px dashed var(--sel-line); outline-offset: 1px; }
+.by { grid-column: 2; font-size: 12.5px; color: var(--muted); }
+.by .model { white-space: nowrap; }
+.custom .toggles { display: flex; gap: 2px; margin-top: 2px; }
+.custom .toggles span { font-size: 11px; font-weight: 700; border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; cursor: pointer; color: var(--muted); }
+.custom .toggles span.on-A { background: var(--A); color: #fff; border-color: var(--A); }
+.custom .toggles span.on-O { background: var(--O); color: #fff; border-color: var(--O); }
+.custom .toggles span.on-L { background: var(--L); color: #fff; border-color: var(--L); }
+textarea { width: 100%; margin-top: 8px; font: inherit; font-size: 13.5px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink); resize: vertical; min-height: 34px; }
+.hidden { display: none; }
+@media (max-width: 600px) { .legend { margin-left: 0; } .head .phrase { font-size: 16px; } }
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <h1>Slot word review</h1>
+  <span class="progress"><b id="ndone">0</b> / <span id="ntotal">0</span> decided</span>
+  <select id="filter"><option value="all">all phrases</option><option value="open">undecided only</option></select>
+  <button class="primary" id="export">Export decisions (CSV)</button>
+  <button id="importBtn">Import CSV</button><input type="file" id="importFile" accept=".csv" class="hidden">
+  <span class="legend"><span style="color:var(--A)">■ action</span><span style="color:var(--O)">■ object</span><span style="color:var(--L)">■ location</span></span>
+</div></header>
+<main>
+<p class="help">Click the option you agree with. <b>A</b> is the current labels; the other options are
+LLM answers, with the models that gave them (<i>4/5</i> = only 4 of 5 runs). Dashed outline = word marked
+differently from A. Only labeled slots are shown. For something else, use <b>custom</b> and toggle the
+slot letters under each word. Choices save in this browser automatically; use <b>Export</b> to get the CSV.</p>
+<div id="list"></div>
+</main>
+<script>
+const DATA = __DATA__;
+const KEY = "slot-review-__PAGE__";
+const TAG = { action: "A", object: "O", location: "L" };
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
+
+function slotsOf(item) { return Object.keys(TAG).filter(s => item.labels[s] !== "none"); }
+function tagsAt(spans, slots, i) { return slots.filter(s => (spans[s] || []).includes(i)); }
+function bg(tags) {
+  if (!tags.length) return "";
+  if (tags.length === 1) return `var(--${TAG[tags[0]]}-bg)`;
+  const n = tags.length;
+  return "linear-gradient(90deg," + tags.map((s, k) => `var(--${TAG[s]}-bg) ${k * 100 / n}% ${(k + 1) * 100 / n}%`).join(",") + ")";
+}
+function tokHTML(item, spans, i, slots) {
+  const tags = tagsAt(spans, slots, i);
+  const ref = tagsAt(item.options[0].spans, slots, i).join();
+  const diff = tags.join() !== ref ? " diff" : "";
+  const letters = tags.map(s => `<span style="color:var(--${TAG[s]})">${TAG[s]}</span>`).join("+");
+  return `<span class="tok${tags.length ? "" : " none"}${diff}" style="background:${bg(tags)}"><span class="w">${esc(item.tokens[i])}</span><span class="t">${letters}</span></span>`;
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+function customSpans(item) {
+  const st = state[item.id] || {};
+  if (st.custom) return st.custom;
+  return JSON.parse(JSON.stringify(item.options[0].spans));
+}
+
+function render() {
+  const filter = document.getElementById("filter").value;
+  const list = document.getElementById("list");
+  list.innerHTML = "";
+  let done = 0;
+  for (const item of DATA) {
+    const st = state[item.id] || {};
+    if (st.choice) done++;
+    if (filter === "open" && st.choice) continue;
+    const slots = slotsOf(item);
+    const card = document.createElement("section");
+    card.className = "card" + (st.choice ? " done" : "");
+    const labels = slots.map(s => `<span class="chip">${s}: <b>${esc(item.labels[s])}</b></span>`).join("");
+    let html = `<div class="head"><span class="id">#${item.id}</span><span class="phrase">${esc(item.phrase)}</span></div>
+      <div class="meta">${labels}<span class="chip"><b>${item.recordings}</b> recordings</span>
+      <span class="chip">${esc(item.confidence)}</span><span class="chip">${item.agree}/${item.n_models} models agree with A</span></div>`;
+    item.options.forEach(o => {
+      const toks = item.tokens.map((_, i) => tokHTML(item, o.spans, i, slots)).join("");
+      const by = o.by.map(b => `<span class="model">${esc(b)}</span>`).join(", ");
+      html += `<div class="opt${st.choice === o.letter ? " sel" : ""}" data-choice="${o.letter}">
+        <span class="letter">${o.letter}</span><div class="toks">${toks}</div><div class="by">${by}</div></div>`;
+    });
+    const cs = customSpans(item);
+    const ctoks = item.tokens.map((w, i) => {
+      const tg = slots.map(s => `<span data-tok="${i}" data-slot="${s}" class="${(cs[s] || []).includes(i) ? "on-" + TAG[s] : ""}">${TAG[s]}</span>`).join("");
+      return `<span class="tok${tagsAt(cs, slots, i).length ? "" : " none"}" style="background:${bg(tagsAt(cs, slots, i))}"><span class="w">${esc(w)}</span><span class="toggles">${tg}</span></span>`;
+    }).join("");
+    html += `<div class="opt custom${st.choice === "custom" ? " sel" : ""}" data-choice="custom">
+      <span class="letter">✎</span><div class="toks">${ctoks}</div><div class="by">custom: toggle letters under words</div></div>
+      <textarea placeholder="notes (optional)">${esc(st.notes || "")}</textarea>`;
+    card.innerHTML = html;
+    card.querySelectorAll(".opt").forEach(el => el.addEventListener("click", ev => {
+      const t = ev.target.closest("[data-tok]");
+      const s = state[item.id] = state[item.id] || {};
+      if (t) {
+        const c = s.custom = customSpans(item);
+        const i = +t.dataset.tok, slot = t.dataset.slot;
+        c[slot] = c[slot] || [];
+        c[slot] = c[slot].includes(i) ? c[slot].filter(x => x !== i) : [...c[slot], i].sort((a, b) => a - b);
+        s.choice = "custom";
+      } else {
+        s.choice = s.choice === el.dataset.choice ? undefined : el.dataset.choice;
+      }
+      save(); render();
+    }));
+    card.querySelector("textarea").addEventListener("change", ev => {
+      (state[item.id] = state[item.id] || {}).notes = ev.target.value; save();
+    });
+    list.appendChild(card);
+  }
+  document.getElementById("ndone").textContent = done;
+  document.getElementById("ntotal").textContent = DATA.length;
+}
+
+function finalSpans(item, st) {
+  if (st.choice === "custom") return customSpans(item);
+  return item.options.find(o => o.letter === st.choice).spans;
+}
+function csvCell(v) { v = String(v ?? ""); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+document.getElementById("export").addEventListener("click", () => {
+  const rows = [["id", "phrase", "decision", "action", "object", "location", "marked", "notes"]];
+  for (const item of DATA) {
+    const st = state[item.id] || {};
+    if (!st.choice) { rows.push([item.id, item.phrase, "", "", "", "", "", st.notes || ""]); continue; }
+    const sp = finalSpans(item, st), slots = slotsOf(item);
+    const marked = item.tokens.map((w, i) => { const t = tagsAt(sp, slots, i).map(s => TAG[s]).join("+"); return t ? `[${w}]${t}` : w; }).join(" ");
+    rows.push([item.id, item.phrase, st.choice, ...Object.keys(TAG).map(s => slots.includes(s) ? (sp[s] || []).join(" ") : ""), marked, st.notes || ""]);
+  }
+  const blob = new Blob(["﻿" + rows.map(r => r.map(csvCell).join(",")).join("\n")], { type: "text/csv" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = "slot_review_decisions.csv"; a.click();
+});
+
+function parseCSV(text) {
+  const rows = []; let row = [], cell = "", q = false;
+  text = text.replace(/^﻿/, "");
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === "\r") { if (c === "\r" && text[i + 1] === "\n") i++; row.push(cell); rows.push(row); row = []; cell = ""; }
+    else cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  return rows;
+}
+document.getElementById("importBtn").addEventListener("click", () => document.getElementById("importFile").click());
+document.getElementById("importFile").addEventListener("change", async ev => {
+  const f = ev.target.files[0]; if (!f) return;
+  const [head, ...rows] = parseCSV(await f.text());
+  const col = n => head.indexOf(n);
+  for (const r of rows) {
+    const id = +r[col("id")], item = DATA.find(d => d.id === id);
+    if (!item) continue;
+    const s = state[id] = {};
+    s.notes = r[col("notes")] || "";
+    const choice = r[col("decision")];
+    if (choice === "custom") {
+      s.custom = {};
+      for (const slot of Object.keys(TAG)) s.custom[slot] = (r[col(slot)] || "").split(" ").filter(Boolean).map(Number);
+    }
+    if (choice) s.choice = choice;
+  }
+  save(); render(); ev.target.value = "";
+});
+document.getElementById("filter").addEventListener("change", render);
+render();
+</script>
+</body>
+</html>

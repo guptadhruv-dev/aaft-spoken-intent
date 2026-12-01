@@ -1,0 +1,14 @@
+# Hand-written spans for phrases whose slot is expressed only pragmatically
+# (no lexical cue word). Keys are normalized phrases; values are word lists
+# (each listed word must occur exactly once in the phrase).
+# These are tagged confidence=pragmatic in the review table.
+
+"too loud":            {action: [too, loud]}
+"far too loud":        {action: [too, loud]}
+"that's too loud":     {action: [too, loud]}
+"too quiet":           {action: [too, quiet]}
+"far too quiet":       {action: [too, quiet]}
+"that's too quiet":    {action: [too, quiet]}
+"i can't hear that":   {action: [can't, hear], object: [hear]}
+"i need volume":       {action: [need]}
+

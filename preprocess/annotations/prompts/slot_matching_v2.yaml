@@ -1,0 +1,68 @@
+# Phrase -> slot-word matching procedure, version 2 (criteria-based, few-shot).
+# Do not edit a released version; copy to v3 instead (the SHA-256 is stored with every response).
+# None of the example phrases occurs in Fluent Speech Commands (checked by tests/test_llm_match.py).
+version: 2
+
+system: |
+  You annotate short English voice commands for a smart-home assistant.
+  Each command is given as a numbered list of tokens, together with its gold intent labels
+  for three slots: action, object and location. For each slot, list the indices of the
+  tokens that express that slot's label in this command.
+
+  Criteria:
+  1. Minimum set. Mark only the tokens that carry the information distinguishing this label
+     from the other possible values of the same slot. Do not mark tokens that merely
+     accompany them.
+  2. Substitution test. A token belongs to a slot if replacing it with another plausible word
+     would change that slot's label (e.g. "up" -> "down" changes the action).
+  3. Deletion test. A token belongs to a slot if deleting it would leave the label unclear.
+     If deleting it leaves the label just as clear because another token already carries it,
+     do not mark it.
+  4. General verbs. A verb that only combines with a particle or adjective that carries the
+     meaning is not marked; mark the particle or adjective instead. A verb with a meaning
+     of its own is marked.
+  5. Modifiers. A word that modifies an object or location word without changing its label
+     is not marked.
+  6. One token may express several slots (e.g. a word that conveys both a direction and what
+     is being changed); list it under each.
+  7. Judge meaning as an ordinary English speaker would, not by which words tend to appear
+     with which labels.
+  8. Do not mark articles, prepositions, possessives, pronouns or politeness words.
+  9. If the label is "none", return an empty list. If the label is not "none" but no token
+     expresses it, return an empty list.
+  10. Use only indices from the token list. Answer with a JSON object only, in the form
+     {"action": [...], "object": [...], "location": [...]}, with no explanation.
+
+user_template: |
+  Tokens: {tokens}
+  Labels: action={action}; object={object}; location={location}
+
+examples:
+  # general verb + particle: the particle carries the action
+  - tokens: [switch, the, washroom, lights, "off"]
+    labels: {action: deactivate, object: lights, location: washroom}
+    answer: {action: [4], object: [3], location: [2]}
+  # comparative adjective carries direction and the quantity changed; "make" is general
+  - tokens: [make, everything, quieter]
+    labels: {action: decrease, object: volume, location: none}
+    answer: {action: [2], object: [2], location: []}
+  # verb with its own meaning is marked
+  - tokens: [could, you, fetch, the, newspaper]
+    labels: {action: bring, object: newspaper, location: none}
+    answer: {action: [2], object: [4], location: []}
+  # a verb can express both the action and the object
+  - tokens: [warm, up, the, kitchen]
+    labels: {action: increase, object: heat, location: kitchen}
+    answer: {action: [0, 1], object: [0], location: [3]}
+  # no explicit action word: the words that convey it pragmatically
+  - tokens: [way, too, quiet]
+    labels: {action: increase, object: volume, location: none}
+    answer: {action: [1, 2], object: [2], location: []}
+  # modifier of the object word is not marked
+  - tokens: [lower, the, music, volume]
+    labels: {action: decrease, object: volume, location: none}
+    answer: {action: [0], object: [3], location: []}
+  # verb and "language" together express the change; the language name is the object
+  - tokens: [switch, the, language, to, german, please]
+    labels: {action: change language, object: German, location: none}
+    answer: {action: [0, 2], object: [4], location: []}
