@@ -1,0 +1,78 @@
+{
+  "experiment": "full_ft_aaft",
+  "attention_lambda": 1.0,
+  "seed": 13,
+  "run_dir": "outputs/heldout_combination/seed13/full_ft_aaft_lambda1",
+  "valid": {
+    "action_accuracy": 0.9829931855201721,
+    "object_accuracy": 0.9943310618400574,
+    "location_accuracy": 0.9920634627342224,
+    "joint_accuracy": 0.9756235827664399,
+    "attention_mass": 0.9873098134994507,
+    "uniform_mass": 0.16992518305778503,
+    "mass_gain_pp": 81.73846435546875,
+    "epoch": 2
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.6828326838096543,
+      "action_accuracy": 0.9577664136886597,
+      "object_accuracy": 0.9909297227859497,
+      "location_accuracy": 0.9920634627342224,
+      "joint_accuracy": 0.947562358276644,
+      "attention_mass": 0.9815387725830078,
+      "uniform_mass": 0.16992518305778503,
+      "mass_gain_pp": 81.16136932373047
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.12755211759862994,
+      "action_accuracy": 0.9829931855201721,
+      "object_accuracy": 0.9943310618400574,
+      "location_accuracy": 0.9920634627342224,
+      "joint_accuracy": 0.9756235827664399,
+      "attention_mass": 0.9873098134994507,
+      "uniform_mass": 0.16992518305778503,
+      "mass_gain_pp": 81.73846435546875
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.07425405233818623,
+      "action_accuracy": 0.975907027721405,
+      "object_accuracy": 0.9946145415306091,
+      "location_accuracy": 0.990646243095398,
+      "joint_accuracy": 0.9665532879818595,
+      "attention_mass": 0.9877090454101562,
+      "uniform_mass": 0.16992518305778503,
+      "mass_gain_pp": 81.77839660644531
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.05688973466092956,
+      "action_accuracy": 0.9849773049354553,
+      "object_accuracy": 0.9965986609458923,
+      "location_accuracy": 0.9243197441101074,
+      "joint_accuracy": 0.9101473922902494,
+      "attention_mass": 0.9875884056091309,
+      "uniform_mass": 0.16992518305778503,
+      "mass_gain_pp": 81.76631927490234
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.047735819157291734,
+      "action_accuracy": 0.9736394286155701,
+      "object_accuracy": 0.9971655607223511,
+      "location_accuracy": 0.831916093826294,
+      "joint_accuracy": 0.8100907029478458,
+      "attention_mass": 0.9797270894050598,
+      "uniform_mass": 0.16992518305778503,
+      "mass_gain_pp": 80.98019409179688
+    }
+  ],
+  "trainable_parameters": 90191259,
+  "total_parameters": 94391707,
+  "peak_memory_gb": 9.790669918060303,
+  "training_minutes": 2.3481870726216583,
+  "epochs_trained": 5
+}

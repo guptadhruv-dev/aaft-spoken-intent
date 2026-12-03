@@ -1,0 +1,14 @@
+/data
+/logs
+/outputs/**/model.pt
+/outputs/*/eval_*/figures/
+/outputs/cross_benchmark_aaft_gains.*
+/outputs/notebooks/experiments_executed.ipynb
+/outputs/notebooks/experiments_mase_challenge_speaker_test.ipynb
+/.agent/
+/AGENTS.md
+/references/AAFT_Notebook_Review_for_Claude.md
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
